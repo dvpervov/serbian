@@ -1,6 +1,6 @@
 {
   "text": {
-    "ru": "Сегодня утром выпало столько снега, что мы еле открыли дверь. Школы не работают, магазины закрыты, а на улице ни одной машины. Нам бы злиться, но все на улице, как будто праздник. Надеюсь, до завтра он не растает.",
+    "ru": "Сегодня утром выпало столько снега, что мы еле открыли дверь. Школы не работают, магазины закрыты, а на улице ни одной машины. По идее, мы должны злиться, но все на улице, как будто праздник. Надеюсь, до завтра он не растает.",
     "sr": "Jutros je palo toliko snega da smo jedva otvorili vrata. Škole ne rade, prodavnice su zatvorene, a na ulici nema nijednog auta. Trebalo bi da budemo ljuti, ali svi su napolju, kao da je praznik. Nadam se da se neće otopiti do sutra."
   },
   "ladder": [
@@ -134,14 +134,14 @@
         },
         {
           "sr": "trebalo bi da idemo",
-          "ru": "нам бы пойти"
+          "ru": "по идее, мы должны пойти"
         }
       ],
-      "ru": "нам бы злиться",
+      "ru": "по идее, мы должны злиться",
       "sr": "trebalo bi da budemo ljuti"
     },
     {
-      "ru": "нам бы злиться, но все на улице, как будто праздник",
+      "ru": "по идее, мы должны злиться, но все на улице, как будто праздник",
       "sr": "trebalo bi da budemo ljuti, ali svi su napolju, kao da je praznik"
     },
     {

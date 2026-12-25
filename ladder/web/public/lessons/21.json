@@ -1,7 +1,7 @@
 {
   "text": {
     "ru": "Каждое лето мы проводили у дедушки в деревне. Утром мы собирали черешню, а после обеда купались в реке. Не было ни интернета, ни телефона, а день всегда был слишком коротким. Сегодня у меня всё это есть, только времени нет.",
-    "sr": "Svako leto smo provodili kod dede na selu. Ujutru bismo brali trešnje, a po podne se kupali u reci. Nije bilo ni interneta ni telefona, a dan je uvek bio prekratak. Danas imam sve to, samo nemam vremena."
+    "sr": "Svako leto smo provodili kod dede na selu. Ujutru smo brali trešnje, a po podne se kupali u reci. Nije bilo ni interneta ni telefona, a dan je uvek bio prekratak. Danas imam sve to, samo nemam vremena."
   },
   "ladder": [
     {
@@ -65,14 +65,10 @@
         {
           "sr": "ujutru",
           "ru": "утром"
-        },
-        {
-          "sr": "ujutru bismo spavali",
-          "ru": "утром мы, бывало, спали"
         }
       ],
-      "ru": "утром мы, бывало, собирали черешню",
-      "sr": "ujutru bismo brali trešnje"
+      "ru": "утром мы собирали черешню",
+      "sr": "ujutru smo brali trešnje"
     },
     {
       "new": [
@@ -96,7 +92,7 @@
         }
       ],
       "ru": "утром мы собирали черешню, а после обеда купались в реке",
-      "sr": "ujutru bismo brali trešnje, a po podne se kupali u reci"
+      "sr": "ujutru smo brali trešnje, a po podne se kupali u reci"
     },
     {
       "new": [

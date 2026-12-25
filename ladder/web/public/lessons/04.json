@@ -1,22 +1,22 @@
 {
   "text": {
-    "ru": "Когда-то люди спали два раза. Ложились, как только стемнеет, а около полуночи просыпались. Разговаривали, читали, даже ходили к соседям, а потом опять спали до утра. Так что, если ты проснёшься в три часа ночи, возможно, это совершенно нормально.",
-    "sr": "Ljudi su nekad spavali dva puta. Legli bi čim padne mrak, a oko ponoći bi se probudili. Razgovarali su, čitali, čak su išli kod komšija, pa su opet spavali do jutra. Tako da, ako se probudiš u tri noću, možda je to sasvim normalno."
+    "ru": "Когда-то люди просыпались каждую ночь. Ложились, как только стемнеет, а вставали около полуночи. Разговаривали, читали, даже ходили к соседям, а потом опять спали до утра. Так что, если ты проснёшься в три часа ночи, возможно, это совершенно нормально.",
+    "sr": "Nekad su se ljudi budili svake noći. Legali su čim padne mrak, a ustajali oko ponoći. Razgovarali su, čitali, čak su išli kod komšija, pa su opet spavali do jutra. Tako da, ako se probudiš u tri noću, možda je to sasvim normalno."
   },
   "ladder": [
     {
       "new": [
         {
-          "sr": "spavali su",
-          "ru": "они спали"
+          "sr": "budili su se",
+          "ru": "они просыпались"
         },
         {
-          "sr": "dva puta",
-          "ru": "два раза"
+          "sr": "svake noći",
+          "ru": "каждую ночь"
         }
       ],
-      "ru": "они спали два раза",
-      "sr": "spavali su dva puta"
+      "ru": "они просыпались каждую ночь",
+      "sr": "budili su se svake noći"
     },
     {
       "new": [
@@ -25,17 +25,17 @@
           "ru": "люди"
         },
         {
-          "sr": "ljudi su nekad radili",
+          "sr": "nekad su ljudi radili",
           "ru": "когда-то люди работали"
         }
       ],
-      "ru": "когда-то люди спали два раза",
-      "sr": "ljudi su nekad spavali dva puta"
+      "ru": "когда-то люди просыпались каждую ночь",
+      "sr": "nekad su se ljudi budili svake noći"
     },
     {
       "new": [
         {
-          "sr": "legli bi",
+          "sr": "legali su",
           "ru": "ложились"
         },
         {
@@ -48,7 +48,7 @@
         }
       ],
       "ru": "ложились около полуночи",
-      "sr": "legli bi oko ponoći"
+      "sr": "legali su oko ponoći"
     },
     {
       "new": [
@@ -66,21 +66,17 @@
         }
       ],
       "ru": "ложились, как только стемнеет",
-      "sr": "legli bi čim padne mrak"
+      "sr": "legali su čim padne mrak"
     },
     {
       "new": [
         {
-          "sr": "probudili bi se",
-          "ru": "просыпались"
-        },
-        {
-          "sr": "u sedam bi se probudili",
-          "ru": "в семь просыпались"
+          "sr": "ustajali su",
+          "ru": "вставали"
         }
       ],
-      "ru": "около полуночи просыпались",
-      "sr": "oko ponoći bi se probudili"
+      "ru": "вставали около полуночи",
+      "sr": "ustajali su oko ponoći"
     },
     {
       "new": [
@@ -93,12 +89,12 @@
           "ru": "он работает, а я жду"
         }
       ],
-      "ru": "ложились в семь, а около полуночи просыпались",
-      "sr": "legli bi u sedam, a oko ponoći bi se probudili"
+      "ru": "ложились в семь, а вставали около полуночи",
+      "sr": "legali su u sedam, a ustajali oko ponoći"
     },
     {
-      "ru": "ложились, как только стемнеет, а около полуночи просыпались",
-      "sr": "legli bi čim padne mrak, a oko ponoći bi se probudili"
+      "ru": "ложились, как только стемнеет, а вставали около полуночи",
+      "sr": "legali su čim padne mrak, a ustajali oko ponoći"
     },
     {
       "new": [
@@ -152,6 +148,10 @@
     },
     {
       "new": [
+        {
+          "sr": "spavali su",
+          "ru": "они спали"
+        },
         {
           "sr": "do jutra",
           "ru": "до утра"
