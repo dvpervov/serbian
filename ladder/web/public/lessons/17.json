@@ -1,0 +1,148 @@
+{
+  "text": {
+    "ru": "Если бы в то утро я успел на автобус, я бы никогда с ней не познакомился. Следующий приходил только через час, поэтому я зашёл в первое кафе. Внутри было только одно свободное место, прямо рядом с ней. С тех пор я больше не бегаю за автобусом.",
+    "sr": "Da sam tog jutra stigao na autobus, nikad je ne bih upoznao. Sledeći je dolazio tek za sat vremena, pa sam ušao u prvi kafić. Unutra je bilo samo jedno slobodno mesto, baš pored nje. Od tada više ne trčim za autobusom."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "tog jutra",
+          "ru": "в то утро"
+        }
+      ],
+      "ru": "в то утро я успел на автобус",
+      "sr": "tog jutra sam stigao na autobus"
+    },
+    {
+      "new": [
+        {
+          "sr": "upoznao sam je",
+          "ru": "я с ней познакомился"
+        },
+        {
+          "sr": "nikad je ne bih video",
+          "ru": "я бы никогда её не увидел"
+        }
+      ],
+      "ru": "я бы никогда с ней не познакомился",
+      "sr": "nikad je ne bih upoznao"
+    },
+    {
+      "new": [
+        {
+          "sr": "da sam …, ne bih …",
+          "ru": "если бы я …, я бы не …"
+        },
+        {
+          "sr": "da sam znao, ne bih došao",
+          "ru": "если бы я знал, я бы не пришёл"
+        }
+      ],
+      "ru": "если бы я успел, я бы с ней не познакомился",
+      "sr": "da sam stigao, ne bih je upoznao"
+    },
+    {
+      "ru": "если бы в то утро я успел на автобус, я бы никогда с ней не познакомился",
+      "sr": "da sam tog jutra stigao na autobus, nikad je ne bih upoznao"
+    },
+    {
+      "new": [
+        {
+          "sr": "dolazio je",
+          "ru": "он приходил"
+        },
+        {
+          "sr": "sledeći",
+          "ru": "следующий"
+        }
+      ],
+      "ru": "следующий приходил",
+      "sr": "sledeći je dolazio"
+    },
+    {
+      "new": [
+        {
+          "sr": "ušao sam",
+          "ru": "я зашёл"
+        },
+        {
+          "sr": "u kafić",
+          "ru": "в кафе"
+        }
+      ],
+      "ru": "я зашёл в первое кафе",
+      "sr": "ušao sam u prvi kafić"
+    },
+    {
+      "ru": "следующий приходил только через час, поэтому я зашёл в первое кафе",
+      "sr": "sledeći je dolazio tek za sat vremena, pa sam ušao u prvi kafić"
+    },
+    {
+      "new": [
+        {
+          "sr": "mesto",
+          "ru": "место"
+        },
+        {
+          "sr": "slobodno mesto",
+          "ru": "свободное место"
+        },
+        {
+          "sr": "bilo je jedno mesto",
+          "ru": "было одно место"
+        }
+      ],
+      "ru": "было одно свободное место",
+      "sr": "bilo je jedno slobodno mesto"
+    },
+    {
+      "new": [
+        {
+          "sr": "unutra",
+          "ru": "внутри"
+        }
+      ],
+      "ru": "внутри было только одно свободное место",
+      "sr": "unutra je bilo samo jedno slobodno mesto"
+    },
+    {
+      "new": [
+        {
+          "sr": "nje",
+          "ru": "неё, ней"
+        },
+        {
+          "sr": "baš tu",
+          "ru": "прямо тут"
+        }
+      ],
+      "ru": "внутри было только одно свободное место, прямо рядом с ней",
+      "sr": "unutra je bilo samo jedno slobodno mesto, baš pored nje"
+    },
+    {
+      "new": [
+        {
+          "sr": "trčim",
+          "ru": "я бегаю"
+        },
+        {
+          "sr": "za autobusom",
+          "ru": "за автобусом"
+        }
+      ],
+      "ru": "я не бегаю за автобусом",
+      "sr": "ne trčim za autobusom"
+    },
+    {
+      "new": [
+        {
+          "sr": "od tada",
+          "ru": "с тех пор"
+        }
+      ],
+      "ru": "с тех пор я больше не бегаю за автобусом",
+      "sr": "od tada više ne trčim za autobusom"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "text": {
+    "ru": "В парке каждый день собираются одни и те же люди и играют в шахматы. Они ссорятся из-за каждого хода и постоянно грозятся, что больше не придут. Когда один заболел, партия стояла нетронутой две недели. Его ждали, потому что была его очередь.",
+    "sr": "U parku se svakog dana okupljaju isti ljudi i igraju šah. Svađaju se oko svakog poteza i stalno prete da više neće doći. Kad se jedan razboleo, partija je stajala netaknuta dve nedelje. Čekali su ga, jer je bio njegov red."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "okupljaju se",
+          "ru": "они собираются"
+        },
+        {
+          "sr": "u parku",
+          "ru": "в парке"
+        }
+      ],
+      "ru": "в парке собираются люди",
+      "sr": "u parku se okupljaju ljudi"
+    },
+    {
+      "new": [
+        {
+          "sr": "isti",
+          "ru": "те же, одни и те же"
+        },
+        {
+          "sr": "svakog jutra",
+          "ru": "каждое утро"
+        }
+      ],
+      "ru": "в парке каждый день собираются одни и те же люди",
+      "sr": "u parku se svakog dana okupljaju isti ljudi"
+    },
+    {
+      "new": [
+        {
+          "sr": "šah",
+          "ru": "шахматы"
+        },
+        {
+          "sr": "igraju",
+          "ru": "они играют"
+        }
+      ],
+      "ru": "они играют в шахматы",
+      "sr": "igraju šah"
+    },
+    {
+      "ru": "в парке каждый день собираются одни и те же люди и играют в шахматы",
+      "sr": "u parku se svakog dana okupljaju isti ljudi i igraju šah"
+    },
+    {
+      "new": [
+        {
+          "sr": "svađaju se",
+          "ru": "они ссорятся"
+        },
+        {
+          "sr": "potez",
+          "ru": "ход"
+        },
+        {
+          "sr": "poteza",
+          "ru": "хода"
+        }
+      ],
+      "ru": "они ссорятся из-за каждого хода",
+      "sr": "svađaju se oko svakog poteza"
+    },
+    {
+      "new": [
+        {
+          "sr": "doći",
+          "ru": "прийти"
+        }
+      ],
+      "ru": "они больше не придут",
+      "sr": "više neće doći"
+    },
+    {
+      "new": [
+        {
+          "sr": "prete",
+          "ru": "они грозятся"
+        },
+        {
+          "sr": "stalno",
+          "ru": "постоянно"
+        }
+      ],
+      "ru": "они постоянно грозятся, что не придут",
+      "sr": "stalno prete da neće doći"
+    },
+    {
+      "ru": "они ссорятся из-за каждого хода и постоянно грозятся, что больше не придут",
+      "sr": "svađaju se oko svakog poteza i stalno prete da više neće doći"
+    },
+    {
+      "new": [
+        {
+          "sr": "partija",
+          "ru": "партия"
+        },
+        {
+          "sr": "netaknuta",
+          "ru": "нетронутая"
+        }
+      ],
+      "ru": "партия стояла нетронутой две недели",
+      "sr": "partija je stajala netaknuta dve nedelje"
+    },
+    {
+      "new": [
+        {
+          "sr": "razboleo se",
+          "ru": "он заболел"
+        },
+        {
+          "sr": "jedan",
+          "ru": "один"
+        }
+      ],
+      "ru": "когда один заболел, партия стояла нетронутой две недели",
+      "sr": "kad se jedan razboleo, partija je stajala netaknuta dve nedelje"
+    },
+    {
+      "new": [
+        {
+          "sr": "red",
+          "ru": "очередь"
+        },
+        {
+          "sr": "njegov",
+          "ru": "его"
+        }
+      ],
+      "ru": "была его очередь",
+      "sr": "bio je njegov red"
+    },
+    {
+      "ru": "его ждали, потому что была его очередь",
+      "sr": "čekali su ga, jer je bio njegov red"
+    }
+  ]
+}

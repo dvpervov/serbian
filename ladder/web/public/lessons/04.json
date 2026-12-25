@@ -1,0 +1,264 @@
+{
+  "text": {
+    "ru": "Когда-то люди спали два раза. Ложились, как только стемнеет, а около полуночи просыпались. Разговаривали, читали, даже ходили к соседям, а потом опять спали до утра. Так что, если ты проснёшься в три часа ночи, возможно, это совершенно нормально.",
+    "sr": "Ljudi su nekad spavali dva puta. Legli bi čim padne mrak, a oko ponoći bi se probudili. Razgovarali su, čitali, čak su išli kod komšija, pa su opet spavali do jutra. Tako da, ako se probudiš u tri noću, možda je to sasvim normalno."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "spavali su",
+          "ru": "они спали"
+        },
+        {
+          "sr": "dva puta",
+          "ru": "два раза"
+        }
+      ],
+      "ru": "они спали два раза",
+      "sr": "spavali su dva puta"
+    },
+    {
+      "new": [
+        {
+          "sr": "ljudi",
+          "ru": "люди"
+        },
+        {
+          "sr": "ljudi su nekad radili",
+          "ru": "когда-то люди работали"
+        }
+      ],
+      "ru": "когда-то люди спали два раза",
+      "sr": "ljudi su nekad spavali dva puta"
+    },
+    {
+      "new": [
+        {
+          "sr": "legli bi",
+          "ru": "ложились"
+        },
+        {
+          "sr": "ponoć",
+          "ru": "полночь"
+        },
+        {
+          "sr": "oko ponoći",
+          "ru": "около полуночи"
+        }
+      ],
+      "ru": "ложились около полуночи",
+      "sr": "legli bi oko ponoći"
+    },
+    {
+      "new": [
+        {
+          "sr": "padne mrak",
+          "ru": "стемнеет"
+        },
+        {
+          "sr": "… čim …",
+          "ru": "…, как только …"
+        },
+        {
+          "sr": "zovi me čim stigneš",
+          "ru": "позвони мне, как только приедешь"
+        }
+      ],
+      "ru": "ложились, как только стемнеет",
+      "sr": "legli bi čim padne mrak"
+    },
+    {
+      "new": [
+        {
+          "sr": "probudili bi se",
+          "ru": "просыпались"
+        },
+        {
+          "sr": "u sedam bi se probudili",
+          "ru": "в семь просыпались"
+        }
+      ],
+      "ru": "около полуночи просыпались",
+      "sr": "oko ponoći bi se probudili"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, a …",
+          "ru": "…, а …"
+        },
+        {
+          "sr": "on radi, a ja čekam",
+          "ru": "он работает, а я жду"
+        }
+      ],
+      "ru": "ложились в семь, а около полуночи просыпались",
+      "sr": "legli bi u sedam, a oko ponoći bi se probudili"
+    },
+    {
+      "ru": "ложились, как только стемнеет, а около полуночи просыпались",
+      "sr": "legli bi čim padne mrak, a oko ponoći bi se probudili"
+    },
+    {
+      "new": [
+        {
+          "sr": "razgovarali su",
+          "ru": "разговаривали"
+        },
+        {
+          "sr": "čitali su",
+          "ru": "читали"
+        },
+        {
+          "sr": "čitali su, radili",
+          "ru": "читали, работали"
+        }
+      ],
+      "ru": "разговаривали, читали",
+      "sr": "razgovarali su, čitali"
+    },
+    {
+      "new": [
+        {
+          "sr": "išli su",
+          "ru": "ходили"
+        },
+        {
+          "sr": "komšije",
+          "ru": "соседи"
+        },
+        {
+          "sr": "kod komšija",
+          "ru": "к соседям"
+        }
+      ],
+      "ru": "ходили к соседям",
+      "sr": "išli su kod komšija"
+    },
+    {
+      "new": [
+        {
+          "sr": "čak",
+          "ru": "даже"
+        },
+        {
+          "sr": "čak su radili",
+          "ru": "даже работали"
+        }
+      ],
+      "ru": "даже ходили к соседям",
+      "sr": "čak su išli kod komšija"
+    },
+    {
+      "new": [
+        {
+          "sr": "do jutra",
+          "ru": "до утра"
+        },
+        {
+          "sr": "opet",
+          "ru": "опять"
+        },
+        {
+          "sr": "opet su čitali",
+          "ru": "опять читали"
+        }
+      ],
+      "ru": "опять спали до утра",
+      "sr": "opet su spavali do jutra"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, pa …",
+          "ru": "…, а потом …"
+        },
+        {
+          "sr": "čitali su, pa su opet radili",
+          "ru": "читали, а потом опять работали"
+        }
+      ],
+      "ru": "ходили к соседям, а потом опять спали",
+      "sr": "išli su kod komšija, pa su opet spavali"
+    },
+    {
+      "ru": "разговаривали, читали, даже ходили к соседям, а потом опять спали до утра",
+      "sr": "razgovarali su, čitali, čak su išli kod komšija, pa su opet spavali do jutra"
+    },
+    {
+      "new": [
+        {
+          "sr": "to je normalno",
+          "ru": "это нормально"
+        },
+        {
+          "sr": "sasvim",
+          "ru": "совершенно"
+        }
+      ],
+      "ru": "это совершенно нормально",
+      "sr": "to je sasvim normalno"
+    },
+    {
+      "new": [
+        {
+          "sr": "možda",
+          "ru": "возможно"
+        },
+        {
+          "sr": "možda je to problem",
+          "ru": "возможно, это проблема"
+        }
+      ],
+      "ru": "возможно, это совершенно нормально",
+      "sr": "možda je to sasvim normalno"
+    },
+    {
+      "new": [
+        {
+          "sr": "ako …, …",
+          "ru": "если …, …"
+        },
+        {
+          "sr": "ako kasniš, zovi me",
+          "ru": "если опаздываешь, позвони мне"
+        },
+        {
+          "sr": "ako se probudiš",
+          "ru": "если проснёшься"
+        },
+        {
+          "sr": "noću",
+          "ru": "ночью"
+        }
+      ],
+      "ru": "если проснёшься ночью, позвони мне",
+      "sr": "ako se probudiš noću, zovi me"
+    },
+    {
+      "new": [
+        {
+          "sr": "u tri noću",
+          "ru": "в три часа ночи"
+        }
+      ],
+      "ru": "если ты проснёшься в три часа ночи, возможно, это совершенно нормально",
+      "sr": "ako se probudiš u tri noću, možda je to sasvim normalno"
+    },
+    {
+      "new": [
+        {
+          "sr": "tako da …",
+          "ru": "так что …"
+        },
+        {
+          "sr": "tako da čekam",
+          "ru": "так что я жду"
+        }
+      ],
+      "ru": "так что, если ты проснёшься в три часа ночи, возможно, это совершенно нормально",
+      "sr": "tako da, ako se probudiš u tri noću, možda je to sasvim normalno"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "text": {
+    "ru": "Мы заблудились в лесу, потому что каждый думал, что другой знает дорогу. Телефоны не работали, а уже темнело. Вместо того чтобы ссориться, мы сели на один камень и разделили последнюю шоколадку. Потом мы услышали музыку: в ста метрах дальше был ресторан, полный людей.",
+    "sr": "Izgubili smo se u šumi jer je svako mislio da onaj drugi zna put. Telefoni nisu radili, a već je padao mrak. Umesto da se svađamo, seli smo na jedan kamen i podelili poslednju čokoladu. Onda smo čuli muziku: sto metara dalje bio je restoran pun ljudi."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "izgubili smo se",
+          "ru": "мы заблудились"
+        },
+        {
+          "sr": "u šumi",
+          "ru": "в лесу"
+        }
+      ],
+      "ru": "мы заблудились в лесу",
+      "sr": "izgubili smo se u šumi"
+    },
+    {
+      "new": [
+        {
+          "sr": "onaj drugi",
+          "ru": "тот другой"
+        }
+      ],
+      "ru": "другой знает дорогу",
+      "sr": "onaj drugi zna put"
+    },
+    {
+      "new": [
+        {
+          "sr": "mislio je",
+          "ru": "он думал"
+        }
+      ],
+      "ru": "каждый думал, что другой знает дорогу",
+      "sr": "svako je mislio da onaj drugi zna put"
+    },
+    {
+      "ru": "мы заблудились в лесу, потому что каждый думал, что другой знает дорогу",
+      "sr": "izgubili smo se u šumi jer je svako mislio da onaj drugi zna put"
+    },
+    {
+      "new": [
+        {
+          "sr": "telefoni",
+          "ru": "телефоны"
+        }
+      ],
+      "ru": "телефоны не работали",
+      "sr": "telefoni nisu radili"
+    },
+    {
+      "new": [
+        {
+          "sr": "padao je sneg",
+          "ru": "шёл снег"
+        }
+      ],
+      "ru": "уже темнело",
+      "sr": "već je padao mrak"
+    },
+    {
+      "ru": "телефоны не работали, а уже темнело",
+      "sr": "telefoni nisu radili, a već je padao mrak"
+    },
+    {
+      "new": [
+        {
+          "sr": "kamen",
+          "ru": "камень"
+        },
+        {
+          "sr": "seli smo",
+          "ru": "мы сели"
+        }
+      ],
+      "ru": "мы сели на один камень",
+      "sr": "seli smo na jedan kamen"
+    },
+    {
+      "new": [
+        {
+          "sr": "čokoladu",
+          "ru": "шоколадку"
+        },
+        {
+          "sr": "podelili smo",
+          "ru": "мы разделили"
+        },
+        {
+          "sr": "poslednju",
+          "ru": "последнюю"
+        }
+      ],
+      "ru": "мы сели и разделили последнюю шоколадку",
+      "sr": "seli smo i podelili poslednju čokoladu"
+    },
+    {
+      "new": [
+        {
+          "sr": "svađamo se",
+          "ru": "мы ссоримся"
+        }
+      ],
+      "ru": "вместо того чтобы ссориться, мы сели на один камень и разделили последнюю шоколадку",
+      "sr": "umesto da se svađamo, seli smo na jedan kamen i podelili poslednju čokoladu"
+    },
+    {
+      "new": [
+        {
+          "sr": "čuli smo",
+          "ru": "мы услышали"
+        }
+      ],
+      "ru": "потом мы услышали музыку",
+      "sr": "onda smo čuli muziku"
+    },
+    {
+      "new": [
+        {
+          "sr": "pun vode",
+          "ru": "полный воды"
+        }
+      ],
+      "ru": "был ресторан, полный людей",
+      "sr": "bio je restoran pun ljudi"
+    },
+    {
+      "new": [
+        {
+          "sr": "sto",
+          "ru": "сто"
+        },
+        {
+          "sr": "metara",
+          "ru": "метров"
+        }
+      ],
+      "ru": "потом мы услышали музыку: в ста метрах дальше был ресторан, полный людей",
+      "sr": "onda smo čuli muziku: sto metara dalje bio je restoran pun ljudi"
+    }
+  ]
+}

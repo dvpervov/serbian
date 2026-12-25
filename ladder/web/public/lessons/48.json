@@ -1,0 +1,148 @@
+{
+  "text": {
+    "ru": "Буря длилась всю ночь. Утром мы нашли в своём дворе чужой стул, а наш стол был напротив, у соседа. Люди ходили по улице и возвращали друг другу вещи. Кто-то сварил кофе для всех. Было много убытков, но такое утро я и сегодня вспоминаю с радостью.",
+    "sr": "Oluja je trajala celu noć. Ujutru smo našli tuđu stolicu u svom dvorištu, dok je naš sto bio preko puta, kod komšije. Ljudi su išli ulicom i vraćali jedni drugima stvari. Neko je skuvao kafu za sve. Bilo je mnogo štete, ali se takvog jutra i danas rado sećam."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "oluja",
+          "ru": "буря"
+        },
+        {
+          "sr": "trajala je",
+          "ru": "она длилась"
+        },
+        {
+          "sr": "celu",
+          "ru": "всю"
+        }
+      ],
+      "ru": "буря длилась всю ночь",
+      "sr": "oluja je trajala celu noć"
+    },
+    {
+      "new": [
+        {
+          "sr": "našli smo",
+          "ru": "мы нашли"
+        },
+        {
+          "sr": "stolicu",
+          "ru": "стул"
+        }
+      ],
+      "ru": "мы нашли чужой стул",
+      "sr": "našli smo tuđu stolicu"
+    },
+    {
+      "new": [
+        {
+          "sr": "dvorište",
+          "ru": "двор"
+        },
+        {
+          "sr": "u svom dvorištu",
+          "ru": "в своём дворе"
+        }
+      ],
+      "ru": "утром мы нашли в своём дворе чужой стул",
+      "sr": "ujutru smo našli tuđu stolicu u svom dvorištu"
+    },
+    {
+      "new": [
+        {
+          "sr": "naš sto",
+          "ru": "наш стол"
+        }
+      ],
+      "ru": "наш стол был напротив, у соседа",
+      "sr": "naš sto je bio preko puta, kod komšije"
+    },
+    {
+      "new": [
+        {
+          "sr": "on spava, dok ja radim",
+          "ru": "он спит, а я работаю"
+        }
+      ],
+      "ru": "утром мы нашли в своём дворе чужой стул, а наш стол был напротив, у соседа",
+      "sr": "ujutru smo našli tuđu stolicu u svom dvorištu, dok je naš sto bio preko puta, kod komšije"
+    },
+    {
+      "new": [
+        {
+          "sr": "ulicom",
+          "ru": "по улице"
+        }
+      ],
+      "ru": "люди ходили по улице",
+      "sr": "ljudi su išli ulicom"
+    },
+    {
+      "new": [
+        {
+          "sr": "stvari",
+          "ru": "вещи"
+        },
+        {
+          "sr": "vraćali su",
+          "ru": "они возвращали"
+        }
+      ],
+      "ru": "они возвращали друг другу вещи",
+      "sr": "vraćali su jedni drugima stvari"
+    },
+    {
+      "ru": "люди ходили по улице и возвращали друг другу вещи",
+      "sr": "ljudi su išli ulicom i vraćali jedni drugima stvari"
+    },
+    {
+      "new": [
+        {
+          "sr": "skuvao je",
+          "ru": "он сварил"
+        }
+      ],
+      "ru": "кто-то сварил кофе для всех",
+      "sr": "neko je skuvao kafu za sve"
+    },
+    {
+      "new": [
+        {
+          "sr": "šteta",
+          "ru": "убыток, ущерб"
+        },
+        {
+          "sr": "štete",
+          "ru": "убытков"
+        }
+      ],
+      "ru": "было много убытков",
+      "sr": "bilo je mnogo štete"
+    },
+    {
+      "new": [
+        {
+          "sr": "sećam se",
+          "ru": "я вспоминаю"
+        },
+        {
+          "sr": "takvog dana",
+          "ru": "такой день"
+        },
+        {
+          "sr": "rado",
+          "ru": "с радостью"
+        }
+      ],
+      "ru": "такое утро я вспоминаю с радостью",
+      "sr": "takvog jutra se rado sećam"
+    },
+    {
+      "ru": "было много убытков, но такое утро я и сегодня вспоминаю с радостью",
+      "sr": "bilo je mnogo štete, ali se takvog jutra i danas rado sećam"
+    }
+  ]
+}

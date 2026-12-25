@@ -1,0 +1,168 @@
+{
+  "text": {
+    "ru": "Акулы старше деревьев. Они плавали в море задолго до того, как на земле вырос первый лес. Они пережили все большие катастрофы, даже ту, которая уничтожила динозавров. И всё же сегодня их самый большой враг — кто-то, кто появился на планете среди последних. Нетрудно угадать кто.",
+    "sr": "Ajkule su starije od drveća. Plivale su u moru mnogo pre nego što je na zemlji porasla prva šuma. Preživele su sve velike katastrofe, čak i onu koja je uništila dinosauruse. Ipak, danas im je najveći neprijatelj neko ko je na planetu stigao među poslednjima. Nije teško pogoditi ko."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "ajkule",
+          "ru": "акулы"
+        },
+        {
+          "sr": "starije su od nas",
+          "ru": "они старше нас"
+        },
+        {
+          "sr": "drveća",
+          "ru": "деревьев"
+        }
+      ],
+      "ru": "акулы старше деревьев",
+      "sr": "ajkule su starije od drveća"
+    },
+    {
+      "new": [
+        {
+          "sr": "plivale su",
+          "ru": "они плавали"
+        },
+        {
+          "sr": "u moru",
+          "ru": "в море"
+        }
+      ],
+      "ru": "они плавали в море",
+      "sr": "plivale su u moru"
+    },
+    {
+      "new": [
+        {
+          "sr": "porasla je",
+          "ru": "он вырос"
+        }
+      ],
+      "ru": "вырос первый лес",
+      "sr": "porasla je prva šuma"
+    },
+    {
+      "new": [
+        {
+          "sr": "mnogo pre",
+          "ru": "задолго до"
+        }
+      ],
+      "ru": "они плавали в море задолго до того, как на земле вырос первый лес",
+      "sr": "plivale su u moru mnogo pre nego što je na zemlji porasla prva šuma"
+    },
+    {
+      "new": [
+        {
+          "sr": "katastrofe",
+          "ru": "катастрофы"
+        },
+        {
+          "sr": "velike",
+          "ru": "большие"
+        },
+        {
+          "sr": "preživele su",
+          "ru": "они пережили"
+        }
+      ],
+      "ru": "они пережили все большие катастрофы",
+      "sr": "preživele su sve velike katastrofe"
+    },
+    {
+      "new": [
+        {
+          "sr": "uništila je",
+          "ru": "она уничтожила"
+        },
+        {
+          "sr": "dinosauruse",
+          "ru": "динозавров"
+        }
+      ],
+      "ru": "она уничтожила динозавров",
+      "sr": "uništila je dinosauruse"
+    },
+    {
+      "new": [
+        {
+          "sr": "žena koja je došla",
+          "ru": "женщина, которая пришла"
+        },
+        {
+          "sr": "čak i onu",
+          "ru": "даже ту"
+        }
+      ],
+      "ru": "они пережили все большие катастрофы, даже ту, которая уничтожила динозавров",
+      "sr": "preživele su sve velike katastrofe, čak i onu koja je uništila dinosauruse"
+    },
+    {
+      "new": [
+        {
+          "sr": "najveći",
+          "ru": "самый большой"
+        },
+        {
+          "sr": "neprijatelj",
+          "ru": "враг"
+        }
+      ],
+      "ru": "это их самый большой враг",
+      "sr": "to im je najveći neprijatelj"
+    },
+    {
+      "new": [
+        {
+          "sr": "planeta",
+          "ru": "планета"
+        },
+        {
+          "sr": "na planetu",
+          "ru": "на планету"
+        }
+      ],
+      "ru": "он появился на планете",
+      "sr": "stigao je na planetu"
+    },
+    {
+      "new": [
+        {
+          "sr": "među prvima",
+          "ru": "среди первых"
+        },
+        {
+          "sr": "poslednjima",
+          "ru": "последними"
+        }
+      ],
+      "ru": "кто-то, кто появился среди последних",
+      "sr": "neko ko je stigao među poslednjima"
+    },
+    {
+      "new": [
+        {
+          "sr": "ipak",
+          "ru": "всё же"
+        }
+      ],
+      "ru": "и всё же сегодня их самый большой враг, кто-то, кто появился на планете среди последних",
+      "sr": "ipak, danas im je najveći neprijatelj neko ko je na planetu stigao među poslednjima"
+    },
+    {
+      "new": [
+        {
+          "sr": "pogoditi",
+          "ru": "угадать"
+        }
+      ],
+      "ru": "нетрудно угадать кто",
+      "sr": "nije teško pogoditi ko"
+    }
+  ]
+}

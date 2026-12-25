@@ -1,0 +1,192 @@
+{
+  "text": {
+    "ru": "Песок из пустыни каждый год перелетает весь океан. Ветер несёт его тысячи километров, до самых джунглей на другой стороне. Там он кормит деревья, потому что в нём есть то, чего этой земле не хватает. Так одно из самых сухих мест на свете помогает одному из самых зелёных.",
+    "sr": "Pesak iz pustinje svake godine preleti ceo okean. Vetar ga nosi hiljadama kilometara, sve do prašume na drugoj strani. Tamo hrani drveće, jer u njemu ima onoga što toj zemlji nedostaje. Tako jedno od najsuvljih mesta na svetu pomaže jednom od najzelenijih."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "pesak",
+          "ru": "песок"
+        },
+        {
+          "sr": "preleti",
+          "ru": "перелетает"
+        },
+        {
+          "sr": "okean",
+          "ru": "океан"
+        }
+      ],
+      "ru": "песок перелетает океан",
+      "sr": "pesak preleti okean"
+    },
+    {
+      "new": [
+        {
+          "sr": "pustinja",
+          "ru": "пустыня"
+        },
+        {
+          "sr": "iz pustinje",
+          "ru": "из пустыни"
+        },
+        {
+          "sr": "ceo",
+          "ru": "весь"
+        }
+      ],
+      "ru": "песок из пустыни перелетает весь океан",
+      "sr": "pesak iz pustinje preleti ceo okean"
+    },
+    {
+      "new": [
+        {
+          "sr": "godine",
+          "ru": "года"
+        }
+      ],
+      "ru": "песок из пустыни каждый год перелетает весь океан",
+      "sr": "pesak iz pustinje svake godine preleti ceo okean"
+    },
+    {
+      "new": [
+        {
+          "sr": "vetar",
+          "ru": "ветер"
+        },
+        {
+          "sr": "nosi",
+          "ru": "несёт"
+        }
+      ],
+      "ru": "ветер несёт его",
+      "sr": "vetar ga nosi"
+    },
+    {
+      "new": [
+        {
+          "sr": "kilometara",
+          "ru": "километров"
+        },
+        {
+          "sr": "hiljadama",
+          "ru": "тысячи, тысячами"
+        }
+      ],
+      "ru": "ветер несёт его тысячи километров",
+      "sr": "vetar ga nosi hiljadama kilometara"
+    },
+    {
+      "new": [
+        {
+          "sr": "sve do kraja",
+          "ru": "до самого конца"
+        },
+        {
+          "sr": "do prašume",
+          "ru": "до джунглей"
+        },
+        {
+          "sr": "na drugoj strani",
+          "ru": "на другой стороне"
+        }
+      ],
+      "ru": "ветер несёт его тысячи километров, до самых джунглей на другой стороне",
+      "sr": "vetar ga nosi hiljadama kilometara, sve do prašume na drugoj strani"
+    },
+    {
+      "new": [
+        {
+          "sr": "drveće",
+          "ru": "деревья"
+        },
+        {
+          "sr": "hrani",
+          "ru": "кормит"
+        }
+      ],
+      "ru": "там он кормит деревья",
+      "sr": "tamo hrani drveće"
+    },
+    {
+      "new": [
+        {
+          "sr": "nedostaje mi",
+          "ru": "мне не хватает"
+        },
+        {
+          "sr": "zemlja",
+          "ru": "земля"
+        },
+        {
+          "sr": "toj zemlji",
+          "ru": "этой земле"
+        }
+      ],
+      "ru": "этой земле не хватает песка",
+      "sr": "toj zemlji nedostaje pesak"
+    },
+    {
+      "new": [
+        {
+          "sr": "ono što …",
+          "ru": "то, что …; то, чего …"
+        },
+        {
+          "sr": "ono što čeka",
+          "ru": "то, что ждёт"
+        }
+      ],
+      "ru": "то, чего этой земле не хватает",
+      "sr": "ono što toj zemlji nedostaje"
+    },
+    {
+      "new": [
+        {
+          "sr": "u njemu",
+          "ru": "в нём"
+        },
+        {
+          "sr": "ima onoga",
+          "ru": "есть то"
+        }
+      ],
+      "ru": "в нём есть то, чего этой земле не хватает",
+      "sr": "u njemu ima onoga što toj zemlji nedostaje"
+    },
+    {
+      "ru": "там он кормит деревья, потому что в нём есть то, чего этой земле не хватает",
+      "sr": "tamo hrani drveće, jer u njemu ima onoga što toj zemlji nedostaje"
+    },
+    {
+      "new": [
+        {
+          "sr": "jedno od mesta",
+          "ru": "одно из мест"
+        },
+        {
+          "sr": "najsuvljih",
+          "ru": "самых сухих"
+        }
+      ],
+      "ru": "одно из самых сухих мест на свете",
+      "sr": "jedno od najsuvljih mesta na svetu"
+    },
+    {
+      "new": [
+        {
+          "sr": "pomaže",
+          "ru": "помогает"
+        },
+        {
+          "sr": "najzelenijih",
+          "ru": "самых зелёных"
+        }
+      ],
+      "ru": "так одно из самых сухих мест на свете помогает одному из самых зелёных",
+      "sr": "tako jedno od najsuvljih mesta na svetu pomaže jednom od najzelenijih"
+    }
+  ]
+}

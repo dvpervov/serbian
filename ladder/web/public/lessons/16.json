@@ -1,0 +1,164 @@
+{
+  "text": {
+    "ru": "Я люблю ездить на поезде, особенно ночью. Не надо вести, не надо ни с кем разговаривать, просто смотришь, как проплывают огни. Некоторые говорят, что это медленно и что лучше летать. Может, они и правы, но я никуда не спешу.",
+    "sr": "Volim da putujem vozom, pogotovo noću. Ne moraš da voziš, ne moraš ni sa kim da pričaš, samo gledaš kako svetla prolaze. Neki kažu da je sporo i da je bolje leteti. Možda su u pravu, ali meni se nikud ne žuri."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "volim",
+          "ru": "я люблю"
+        },
+        {
+          "sr": "putujem",
+          "ru": "я езжу, путешествую"
+        }
+      ],
+      "ru": "я люблю путешествовать",
+      "sr": "volim da putujem"
+    },
+    {
+      "new": [
+        {
+          "sr": "voz",
+          "ru": "поезд"
+        },
+        {
+          "sr": "vozom",
+          "ru": "на поезде"
+        }
+      ],
+      "ru": "я люблю ездить на поезде",
+      "sr": "volim da putujem vozom"
+    },
+    {
+      "new": [
+        {
+          "sr": "pogotovo sutra",
+          "ru": "особенно завтра"
+        }
+      ],
+      "ru": "я люблю ездить на поезде, особенно ночью",
+      "sr": "volim da putujem vozom, pogotovo noću"
+    },
+    {
+      "new": [
+        {
+          "sr": "ne moraš",
+          "ru": "тебе не надо"
+        },
+        {
+          "sr": "voziš",
+          "ru": "ты ведёшь"
+        }
+      ],
+      "ru": "не надо вести",
+      "sr": "ne moraš da voziš"
+    },
+    {
+      "new": [
+        {
+          "sr": "pričaš",
+          "ru": "ты разговариваешь"
+        },
+        {
+          "sr": "sa kim?",
+          "ru": "с кем?"
+        }
+      ],
+      "ru": "не надо ни с кем разговаривать",
+      "sr": "ne moraš ni sa kim da pričaš"
+    },
+    {
+      "new": [
+        {
+          "sr": "svetlo",
+          "ru": "свет"
+        },
+        {
+          "sr": "svetla",
+          "ru": "огни"
+        },
+        {
+          "sr": "prolaze",
+          "ru": "проходят, проплывают"
+        }
+      ],
+      "ru": "огни проплывают",
+      "sr": "svetla prolaze"
+    },
+    {
+      "new": [
+        {
+          "sr": "gledaš",
+          "ru": "ты смотришь"
+        }
+      ],
+      "ru": "просто смотришь, как проплывают огни",
+      "sr": "samo gledaš kako svetla prolaze"
+    },
+    {
+      "ru": "не надо вести, не надо ни с кем разговаривать, просто смотришь, как проплывают огни",
+      "sr": "ne moraš da voziš, ne moraš ni sa kim da pričaš, samo gledaš kako svetla prolaze"
+    },
+    {
+      "new": [
+        {
+          "sr": "sporo je",
+          "ru": "это медленно"
+        }
+      ],
+      "ru": "говорят, что это медленно",
+      "sr": "kažu da je sporo"
+    },
+    {
+      "new": [
+        {
+          "sr": "leteti",
+          "ru": "летать"
+        }
+      ],
+      "ru": "говорят, что лучше летать",
+      "sr": "kažu da je bolje leteti"
+    },
+    {
+      "new": [
+        {
+          "sr": "neki",
+          "ru": "некоторые"
+        }
+      ],
+      "ru": "некоторые говорят, что это медленно и что лучше летать",
+      "sr": "neki kažu da je sporo i da je bolje leteti"
+    },
+    {
+      "new": [
+        {
+          "sr": "u pravu su",
+          "ru": "они правы"
+        }
+      ],
+      "ru": "может, они и правы",
+      "sr": "možda su u pravu"
+    },
+    {
+      "new": [
+        {
+          "sr": "nikud",
+          "ru": "никуда"
+        },
+        {
+          "sr": "meni se ne spava",
+          "ru": "мне не хочется спать"
+        }
+      ],
+      "ru": "я никуда не спешу",
+      "sr": "meni se nikud ne žuri"
+    },
+    {
+      "ru": "может, они и правы, но я никуда не спешу",
+      "sr": "možda su u pravu, ali meni se nikud ne žuri"
+    }
+  ]
+}

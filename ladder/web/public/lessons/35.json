@@ -1,0 +1,150 @@
+{
+  "text": {
+    "ru": "Каждое воскресенье я пеку хлеб. Это не быстрее и не дешевле, мне нужно целое утро. Но пока тесто растёт, мне некуда спешить, а весь дом пахнет. Если бы у меня было больше терпения, я бы подождал, пока он остынет, прежде чем его съесть.",
+    "sr": "Svake nedelje mesim hleb. Nije ni brže ni jeftinije, treba mi celo jutro. Ali dok testo raste, nemam kud da žurim, a cela kuća miriše. Kad bih imao više strpljenja, sačekao bih da se ohladi pre nego što ga pojedem."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "mesim",
+          "ru": "я замешиваю, пеку"
+        }
+      ],
+      "ru": "я пеку хлеб",
+      "sr": "mesim hleb"
+    },
+    {
+      "new": [
+        {
+          "sr": "nedelja",
+          "ru": "неделя; воскресенье"
+        }
+      ],
+      "ru": "каждое воскресенье я пеку хлеб",
+      "sr": "svake nedelje mesim hleb"
+    },
+    {
+      "new": [
+        {
+          "sr": "brže",
+          "ru": "быстрее"
+        }
+      ],
+      "ru": "это не быстрее и не дешевле",
+      "sr": "nije ni brže ni jeftinije"
+    },
+    {
+      "new": [
+        {
+          "sr": "celo",
+          "ru": "целое"
+        }
+      ],
+      "ru": "мне нужно целое утро",
+      "sr": "treba mi celo jutro"
+    },
+    {
+      "ru": "это не быстрее и не дешевле, мне нужно целое утро",
+      "sr": "nije ni brže ni jeftinije, treba mi celo jutro"
+    },
+    {
+      "new": [
+        {
+          "sr": "žurim",
+          "ru": "я спешу"
+        },
+        {
+          "sr": "kud",
+          "ru": "куда"
+        }
+      ],
+      "ru": "мне некуда спешить",
+      "sr": "nemam kud da žurim"
+    },
+    {
+      "new": [
+        {
+          "sr": "testo",
+          "ru": "тесто"
+        },
+        {
+          "sr": "raste",
+          "ru": "растёт"
+        }
+      ],
+      "ru": "пока тесто растёт, мне некуда спешить",
+      "sr": "dok testo raste, nemam kud da žurim"
+    },
+    {
+      "new": [
+        {
+          "sr": "miriše",
+          "ru": "пахнет"
+        }
+      ],
+      "ru": "весь дом пахнет",
+      "sr": "cela kuća miriše"
+    },
+    {
+      "ru": "но пока тесто растёт, мне некуда спешить, а весь дом пахнет",
+      "sr": "ali dok testo raste, nemam kud da žurim, a cela kuća miriše"
+    },
+    {
+      "new": [
+        {
+          "sr": "sačekao bih",
+          "ru": "я бы подождал"
+        },
+        {
+          "sr": "ohladi se",
+          "ru": "остынет"
+        }
+      ],
+      "ru": "я бы подождал, пока он остынет",
+      "sr": "sačekao bih da se ohladi"
+    },
+    {
+      "new": [
+        {
+          "sr": "pojedem",
+          "ru": "я съем"
+        },
+        {
+          "sr": "pre nego što …",
+          "ru": "прежде чем …"
+        },
+        {
+          "sr": "zovi pre nego što dođeš",
+          "ru": "позвони, прежде чем прийти"
+        }
+      ],
+      "ru": "я бы подождал, прежде чем его съесть",
+      "sr": "sačekao bih pre nego što ga pojedem"
+    },
+    {
+      "new": [
+        {
+          "sr": "kad bih …, … bih",
+          "ru": "если бы я …, я бы …"
+        },
+        {
+          "sr": "kad bih imao vremena, spavao bih",
+          "ru": "если бы у меня было время, я бы поспал"
+        }
+      ],
+      "ru": "если бы у меня был хлеб, я бы подождал, пока он остынет",
+      "sr": "kad bih imao hleb, sačekao bih da se ohladi"
+    },
+    {
+      "new": [
+        {
+          "sr": "strpljenja",
+          "ru": "терпения"
+        }
+      ],
+      "ru": "если бы у меня было больше терпения, я бы подождал, пока он остынет, прежде чем его съесть",
+      "sr": "kad bih imao više strpljenja, sačekao bih da se ohladi pre nego što ga pojedem"
+    }
+  ]
+}

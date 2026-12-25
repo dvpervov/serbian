@@ -1,0 +1,166 @@
+{
+  "text": {
+    "ru": "Мы продали дом, в котором я выросла. В последний день я прошла через все комнаты и на двери кухни нашла чёрточки: тут папа измерял, насколько мы выросли. Я спросила новых хозяев, могу ли я взять эту дверь. Они попросили меня оставить её, потому что и у них есть дети.",
+    "sr": "Prodali smo kuću u kojoj sam odrasla. Poslednjeg dana sam prošla kroz sve sobe i na vratima kuhinje našla crte: tu je tata merio koliko smo porasli. Pitala sam nove vlasnike da li mogu da uzmem ta vrata. Zamolili su me da ih ostavim, jer i oni imaju decu."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "prodali smo",
+          "ru": "мы продали"
+        },
+        {
+          "sr": "kuću",
+          "ru": "дом"
+        }
+      ],
+      "ru": "мы продали дом",
+      "sr": "prodali smo kuću"
+    },
+    {
+      "new": [
+        {
+          "sr": "odrasla sam",
+          "ru": "я выросла"
+        },
+        {
+          "sr": "soba u kojoj spavam",
+          "ru": "комната, в которой я сплю"
+        }
+      ],
+      "ru": "мы продали дом, в котором я выросла",
+      "sr": "prodali smo kuću u kojoj sam odrasla"
+    },
+    {
+      "new": [
+        {
+          "sr": "sobe",
+          "ru": "комнаты"
+        },
+        {
+          "sr": "prošla sam",
+          "ru": "я прошла"
+        }
+      ],
+      "ru": "я прошла через все комнаты",
+      "sr": "prošla sam kroz sve sobe"
+    },
+    {
+      "new": [
+        {
+          "sr": "poslednjeg dana",
+          "ru": "в последний день"
+        }
+      ],
+      "ru": "в последний день я прошла через все комнаты",
+      "sr": "poslednjeg dana sam prošla kroz sve sobe"
+    },
+    {
+      "new": [
+        {
+          "sr": "crte",
+          "ru": "чёрточки"
+        },
+        {
+          "sr": "našla sam",
+          "ru": "я нашла"
+        },
+        {
+          "sr": "na vratima kuhinje",
+          "ru": "на двери кухни"
+        }
+      ],
+      "ru": "я нашла чёрточки на двери кухни",
+      "sr": "našla sam crte na vratima kuhinje"
+    },
+    {
+      "new": [
+        {
+          "sr": "tata",
+          "ru": "папа"
+        },
+        {
+          "sr": "merio je",
+          "ru": "он измерял"
+        }
+      ],
+      "ru": "тут папа измерял",
+      "sr": "tu je tata merio"
+    },
+    {
+      "new": [
+        {
+          "sr": "porasli smo",
+          "ru": "мы выросли"
+        }
+      ],
+      "ru": "тут папа измерял, насколько мы выросли",
+      "sr": "tu je tata merio koliko smo porasli"
+    },
+    {
+      "ru": "в последний день я прошла через все комнаты и на двери кухни нашла чёрточки: тут папа измерял, насколько мы выросли",
+      "sr": "poslednjeg dana sam prošla kroz sve sobe i na vratima kuhinje našla crte: tu je tata merio koliko smo porasli"
+    },
+    {
+      "new": [
+        {
+          "sr": "mogu",
+          "ru": "я могу"
+        },
+        {
+          "sr": "ta",
+          "ru": "та, эта"
+        }
+      ],
+      "ru": "могу ли я взять эту дверь?",
+      "sr": "da li mogu da uzmem ta vrata?"
+    },
+    {
+      "new": [
+        {
+          "sr": "pitala sam",
+          "ru": "я спросила"
+        },
+        {
+          "sr": "vlasnike",
+          "ru": "хозяев"
+        },
+        {
+          "sr": "nove",
+          "ru": "новых"
+        }
+      ],
+      "ru": "я спросила новых хозяев, могу ли я взять эту дверь",
+      "sr": "pitala sam nove vlasnike da li mogu da uzmem ta vrata"
+    },
+    {
+      "new": [
+        {
+          "sr": "ostavim",
+          "ru": "оставлю"
+        },
+        {
+          "sr": "zamolili su me",
+          "ru": "они попросили меня"
+        }
+      ],
+      "ru": "они попросили меня оставить её",
+      "sr": "zamolili su me da ih ostavim"
+    },
+    {
+      "new": [
+        {
+          "sr": "decu",
+          "ru": "детей"
+        }
+      ],
+      "ru": "и у них есть дети",
+      "sr": "i oni imaju decu"
+    },
+    {
+      "ru": "они попросили меня оставить её, потому что и у них есть дети",
+      "sr": "zamolili su me da ih ostavim, jer i oni imaju decu"
+    }
+  ]
+}

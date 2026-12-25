@@ -1,0 +1,114 @@
+{
+  "text": {
+    "ru": "Вчера вечером мы легли на траву и смотрели на звёзды. Некоторых из них, может быть, больше не существует, но их свет только сейчас доходит до нас. Я попыталась объяснить это дочке. Она сказала: «Значит, небо — это старая фотография».",
+    "sr": "Sinoć smo legli na travu i gledali zvezde. Neke od njih možda više ne postoje, ali njihovo svetlo tek sad stiže do nas. Pokušala sam to da objasnim ćerki. Ona je rekla: „Znači, nebo je stara fotografija.“"
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "trava",
+          "ru": "трава"
+        },
+        {
+          "sr": "na travu",
+          "ru": "на траву"
+        }
+      ],
+      "ru": "мы легли на траву",
+      "sr": "legli smo na travu"
+    },
+    {
+      "new": [
+        {
+          "sr": "zvezde",
+          "ru": "звёзды"
+        },
+        {
+          "sr": "gledali smo",
+          "ru": "мы смотрели"
+        }
+      ],
+      "ru": "мы смотрели на звёзды",
+      "sr": "gledali smo zvezde"
+    },
+    {
+      "new": [
+        {
+          "sr": "sinoć",
+          "ru": "вчера вечером"
+        }
+      ],
+      "ru": "вчера вечером мы легли на траву и смотрели на звёзды",
+      "sr": "sinoć smo legli na travu i gledali zvezde"
+    },
+    {
+      "new": [
+        {
+          "sr": "postoje",
+          "ru": "существуют"
+        }
+      ],
+      "ru": "может быть, их больше не существует",
+      "sr": "možda više ne postoje"
+    },
+    {
+      "new": [
+        {
+          "sr": "njihovo",
+          "ru": "их"
+        }
+      ],
+      "ru": "их свет доходит до нас",
+      "sr": "njihovo svetlo stiže do nas"
+    },
+    {
+      "ru": "некоторых из них, может быть, больше не существует, но их свет только сейчас доходит до нас",
+      "sr": "neke od njih možda više ne postoje, ali njihovo svetlo tek sad stiže do nas"
+    },
+    {
+      "new": [
+        {
+          "sr": "pokušala sam",
+          "ru": "я попыталась"
+        },
+        {
+          "sr": "objasnim",
+          "ru": "объясню"
+        },
+        {
+          "sr": "ćerka",
+          "ru": "дочка"
+        },
+        {
+          "sr": "ćerki",
+          "ru": "дочке"
+        }
+      ],
+      "ru": "я попыталась объяснить дочке",
+      "sr": "pokušala sam da objasnim ćerki"
+    },
+    {
+      "ru": "я попыталась объяснить это дочке",
+      "sr": "pokušala sam to da objasnim ćerki"
+    },
+    {
+      "new": [
+        {
+          "sr": "fotografija",
+          "ru": "фотография"
+        },
+        {
+          "sr": "to je stara pesma",
+          "ru": "это старая песня"
+        }
+      ],
+      "ru": "небо — это старая фотография",
+      "sr": "nebo je stara fotografija"
+    },
+    {
+      "ru": "она сказала: значит, небо — это старая фотография",
+      "sr": "ona je rekla: znači, nebo je stara fotografija"
+    }
+  ]
+}

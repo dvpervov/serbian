@@ -1,0 +1,142 @@
+{
+  "text": {
+    "ru": "Я работаю ночью, когда другие спят. Город тогда выглядит так, как будто принадлежит только нам: пекарям, водителям, врачам и кошкам. Мы не знакомы, но всегда здороваемся. Утром, когда все отправляются на работу, я иду в противоположном направлении. Они говорят мне «доброе утро», а я думаю им «спокойной ночи».",
+    "sr": "Radim noću, kad drugi spavaju. Grad tada izgleda kao da pripada samo nama: pekarima, vozačima, lekarima i mačkama. Ne poznajemo se, ali se uvek pozdravimo. Ujutru, kad svi krenu na posao, ja idem u suprotnom pravcu. Oni meni kažu „dobro jutro“, a ja njima mislim „laku noć“."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "spavaju",
+          "ru": "они спят"
+        }
+      ],
+      "ru": "я работаю ночью, когда другие спят",
+      "sr": "radim noću, kad drugi spavaju"
+    },
+    {
+      "new": [
+        {
+          "sr": "pripada meni",
+          "ru": "принадлежит мне"
+        },
+        {
+          "sr": "nama",
+          "ru": "нам"
+        }
+      ],
+      "ru": "он принадлежит только нам",
+      "sr": "pripada samo nama"
+    },
+    {
+      "new": [
+        {
+          "sr": "vozači",
+          "ru": "водители"
+        },
+        {
+          "sr": "pekarima",
+          "ru": "пекарям"
+        },
+        {
+          "sr": "vozačima",
+          "ru": "водителям"
+        }
+      ],
+      "ru": "он принадлежит пекарям, водителям",
+      "sr": "pripada pekarima, vozačima"
+    },
+    {
+      "new": [
+        {
+          "sr": "lekarima",
+          "ru": "врачам"
+        },
+        {
+          "sr": "mačkama",
+          "ru": "кошкам"
+        }
+      ],
+      "ru": "он принадлежит врачам и кошкам",
+      "sr": "pripada lekarima i mačkama"
+    },
+    {
+      "ru": "город тогда выглядит так, как будто принадлежит только нам: пекарям, водителям, врачам и кошкам",
+      "sr": "grad tada izgleda kao da pripada samo nama: pekarima, vozačima, lekarima i mačkama"
+    },
+    {
+      "new": [
+        {
+          "sr": "poznajemo se",
+          "ru": "мы знакомы"
+        }
+      ],
+      "ru": "мы не знакомы",
+      "sr": "ne poznajemo se"
+    },
+    {
+      "new": [
+        {
+          "sr": "pozdravimo se",
+          "ru": "мы здороваемся"
+        }
+      ],
+      "ru": "мы не знакомы, но всегда здороваемся",
+      "sr": "ne poznajemo se, ali se uvek pozdravimo"
+    },
+    {
+      "new": [
+        {
+          "sr": "krenu",
+          "ru": "они отправляются"
+        }
+      ],
+      "ru": "все отправляются на работу",
+      "sr": "svi krenu na posao"
+    },
+    {
+      "new": [
+        {
+          "sr": "pravac",
+          "ru": "направление"
+        },
+        {
+          "sr": "ja idem",
+          "ru": "я иду"
+        },
+        {
+          "sr": "u suprotnom",
+          "ru": "в противоположном"
+        },
+        {
+          "sr": "pravcu",
+          "ru": "направлении"
+        }
+      ],
+      "ru": "я иду в противоположном направлении",
+      "sr": "ja idem u suprotnom pravcu"
+    },
+    {
+      "ru": "утром, когда все отправляются на работу, я иду в противоположном направлении",
+      "sr": "ujutru, kad svi krenu na posao, ja idem u suprotnom pravcu"
+    },
+    {
+      "ru": "они говорят мне доброе утро",
+      "sr": "oni meni kažu dobro jutro"
+    },
+    {
+      "new": [
+        {
+          "sr": "laku noć",
+          "ru": "спокойной ночи"
+        },
+        {
+          "sr": "mislim",
+          "ru": "я думаю"
+        }
+      ],
+      "ru": "они говорят мне доброе утро, а я думаю им спокойной ночи",
+      "sr": "oni meni kažu dobro jutro, a ja njima mislim laku noć"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "text": {
+    "ru": "Когда поедешь домой, зайди в магазин и купи молоко. Если есть свежие яйца, возьми десять. И не забудь опять пакет. А если тебе не хочется идти, ничего страшного, закажем что-нибудь и будем смотреть в окно, как идёт дождь.",
+    "sr": "Kad kreneš kući, svrati do prodavnice i kupi mleko. Ako imaju sveža jaja, uzmi deset. I nemoj opet da zaboraviš kesu. A ako ti se ne ide, nema veze, naručićemo nešto i gledati kroz prozor kako pada kiša."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "mleko",
+          "ru": "молоко"
+        },
+        {
+          "sr": "kupi",
+          "ru": "купи"
+        }
+      ],
+      "ru": "купи молоко",
+      "sr": "kupi mleko"
+    },
+    {
+      "new": [
+        {
+          "sr": "svrati",
+          "ru": "зайди"
+        }
+      ],
+      "ru": "зайди в магазин",
+      "sr": "svrati do prodavnice"
+    },
+    {
+      "new": [
+        {
+          "sr": "kreneš",
+          "ru": "поедешь, отправишься"
+        }
+      ],
+      "ru": "когда поедешь домой, зайди в магазин и купи молоко",
+      "sr": "kad kreneš kući, svrati do prodavnice i kupi mleko"
+    },
+    {
+      "new": [
+        {
+          "sr": "jaja",
+          "ru": "яйца"
+        },
+        {
+          "sr": "sveža",
+          "ru": "свежие"
+        },
+        {
+          "sr": "imaju",
+          "ru": "у них есть"
+        }
+      ],
+      "ru": "у них есть свежие яйца",
+      "sr": "imaju sveža jaja"
+    },
+    {
+      "new": [
+        {
+          "sr": "uzmi",
+          "ru": "возьми"
+        }
+      ],
+      "ru": "если есть свежие яйца, возьми десять",
+      "sr": "ako imaju sveža jaja, uzmi deset"
+    },
+    {
+      "new": [
+        {
+          "sr": "kesa",
+          "ru": "пакет"
+        },
+        {
+          "sr": "kesu",
+          "ru": "пакет"
+        },
+        {
+          "sr": "zaboraviš",
+          "ru": "забудешь"
+        },
+        {
+          "sr": "nemoj da čekaš",
+          "ru": "не жди"
+        }
+      ],
+      "ru": "не забудь пакет",
+      "sr": "nemoj da zaboraviš kesu"
+    },
+    {
+      "ru": "и не забудь опять пакет",
+      "sr": "i nemoj opet da zaboraviš kesu"
+    },
+    {
+      "new": [
+        {
+          "sr": "nešto",
+          "ru": "что-нибудь"
+        },
+        {
+          "sr": "naručićemo",
+          "ru": "мы закажем"
+        }
+      ],
+      "ru": "мы закажем что-нибудь",
+      "sr": "naručićemo nešto"
+    },
+    {
+      "new": [
+        {
+          "sr": "prozor",
+          "ru": "окно"
+        },
+        {
+          "sr": "kroz prozor",
+          "ru": "в окно, через окно"
+        },
+        {
+          "sr": "gledaćemo",
+          "ru": "мы будем смотреть"
+        }
+      ],
+      "ru": "мы будем смотреть в окно",
+      "sr": "gledaćemo kroz prozor"
+    },
+    {
+      "new": [
+        {
+          "sr": "gledam kako pada sneg",
+          "ru": "я смотрю, как идёт снег"
+        }
+      ],
+      "ru": "мы будем смотреть, как идёт дождь",
+      "sr": "gledaćemo kako pada kiša"
+    },
+    {
+      "new": [
+        {
+          "sr": "ne spava ti se",
+          "ru": "тебе не хочется спать"
+        }
+      ],
+      "ru": "тебе не хочется идти",
+      "sr": "ne ide ti se"
+    },
+    {
+      "new": [
+        {
+          "sr": "nema veze",
+          "ru": "ничего страшного"
+        }
+      ],
+      "ru": "если тебе не хочется идти, ничего страшного",
+      "sr": "ako ti se ne ide, nema veze"
+    },
+    {
+      "new": [
+        {
+          "sr": "čekaćemo i gledati",
+          "ru": "будем ждать и смотреть"
+        }
+      ],
+      "ru": "а если тебе не хочется идти, ничего страшного, закажем что-нибудь и будем смотреть в окно, как идёт дождь",
+      "sr": "a ako ti se ne ide, nema veze, naručićemo nešto i gledati kroz prozor kako pada kiša"
+    }
+  ]
+}

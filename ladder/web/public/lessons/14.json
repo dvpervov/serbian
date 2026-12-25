@@ -1,0 +1,166 @@
+{
+  "text": {
+    "ru": "Мёд может стоять годами и не испортиться. Если он станет твёрдым, не выбрасывайте его. Достаточно поставить банку в тёплую воду и немного подождать. Только вода не должна быть горячей, иначе он теряет вкус.",
+    "sr": "Med može da stoji godinama, a da se ne pokvari. Ako postane tvrd, nemojte ga bacati. Dovoljno je da stavite teglu u toplu vodu i malo sačekate. Samo voda ne sme da bude vrela, inače gubi ukus."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "med",
+          "ru": "мёд"
+        },
+        {
+          "sr": "može",
+          "ru": "может"
+        },
+        {
+          "sr": "stoji",
+          "ru": "стоит"
+        }
+      ],
+      "ru": "мёд может стоять",
+      "sr": "med može da stoji"
+    },
+    {
+      "new": [
+        {
+          "sr": "pokvari se",
+          "ru": "испортится"
+        },
+        {
+          "sr": "…, a da ne …",
+          "ru": "… и не …"
+        },
+        {
+          "sr": "prođe, a da ne kaže ništa",
+          "ru": "пройдёт и ничего не скажет"
+        }
+      ],
+      "ru": "мёд может стоять годами и не испортиться",
+      "sr": "med može da stoji godinama, a da se ne pokvari"
+    },
+    {
+      "new": [
+        {
+          "sr": "nemojte",
+          "ru": "не надо"
+        },
+        {
+          "sr": "bacati",
+          "ru": "выбрасывать"
+        }
+      ],
+      "ru": "не выбрасывайте его",
+      "sr": "nemojte ga bacati"
+    },
+    {
+      "new": [
+        {
+          "sr": "tvrd",
+          "ru": "твёрдый"
+        },
+        {
+          "sr": "postane",
+          "ru": "станет"
+        }
+      ],
+      "ru": "если он станет твёрдым, не выбрасывайте его",
+      "sr": "ako postane tvrd, nemojte ga bacati"
+    },
+    {
+      "new": [
+        {
+          "sr": "tegla",
+          "ru": "банка"
+        },
+        {
+          "sr": "stavite",
+          "ru": "поставьте"
+        },
+        {
+          "sr": "teglu",
+          "ru": "банку"
+        },
+        {
+          "sr": "u vodu",
+          "ru": "в воду"
+        }
+      ],
+      "ru": "поставьте банку в воду",
+      "sr": "stavite teglu u vodu"
+    },
+    {
+      "new": [
+        {
+          "sr": "topla voda",
+          "ru": "тёплая вода"
+        },
+        {
+          "sr": "toplu vodu",
+          "ru": "тёплую воду"
+        }
+      ],
+      "ru": "достаточно поставить банку в тёплую воду",
+      "sr": "dovoljno je da stavite teglu u toplu vodu"
+    },
+    {
+      "new": [
+        {
+          "sr": "malo",
+          "ru": "немного"
+        },
+        {
+          "sr": "sačekate",
+          "ru": "подождёте"
+        }
+      ],
+      "ru": "достаточно поставить банку в тёплую воду и немного подождать",
+      "sr": "dovoljno je da stavite teglu u toplu vodu i malo sačekate"
+    },
+    {
+      "new": [
+        {
+          "sr": "vrela",
+          "ru": "горячая, кипящая"
+        },
+        {
+          "sr": "ne sme da stoji",
+          "ru": "не должен стоять"
+        },
+        {
+          "sr": "bude",
+          "ru": "будет"
+        }
+      ],
+      "ru": "вода не должна быть горячей",
+      "sr": "voda ne sme da bude vrela"
+    },
+    {
+      "new": [
+        {
+          "sr": "gubi",
+          "ru": "теряет"
+        },
+        {
+          "sr": "ukus",
+          "ru": "вкус"
+        },
+        {
+          "sr": "…, inače …",
+          "ru": "…, иначе …"
+        },
+        {
+          "sr": "požurite, inače kasnimo",
+          "ru": "поторопитесь, иначе опоздаем"
+        }
+      ],
+      "ru": "не выбрасывайте, иначе он теряет вкус",
+      "sr": "nemojte bacati, inače gubi ukus"
+    },
+    {
+      "ru": "только вода не должна быть горячей, иначе он теряет вкус",
+      "sr": "samo voda ne sme da bude vrela, inače gubi ukus"
+    }
+  ]
+}

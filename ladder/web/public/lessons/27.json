@@ -1,0 +1,152 @@
+{
+  "text": {
+    "ru": "В одном маленьком городе библиотека отменила штрафы за книги, которые опаздывают. Думали, что больше никто не будет возвращать вовремя. Случилось обратное: люди принесли даже книги, которые взяли двадцать лет назад. Похоже, им было стыдно.",
+    "sr": "U jednom malom gradu biblioteka je ukinula kazne za knjige koje kasne. Mislili su da više niko neće vraćati na vreme. Desilo se suprotno: ljudi su doneli čak i knjige koje su uzeli pre dvadeset godina. Izgleda da ih je bilo sramota."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "biblioteka",
+          "ru": "библиотека"
+        },
+        {
+          "sr": "ukinula je",
+          "ru": "она отменила"
+        },
+        {
+          "sr": "kazne",
+          "ru": "штрафы"
+        }
+      ],
+      "ru": "библиотека отменила штрафы",
+      "sr": "biblioteka je ukinula kazne"
+    },
+    {
+      "new": [
+        {
+          "sr": "knjiga",
+          "ru": "книга"
+        },
+        {
+          "sr": "za knjige",
+          "ru": "за книги"
+        }
+      ],
+      "ru": "библиотека отменила штрафы за книги",
+      "sr": "biblioteka je ukinula kazne za knjige"
+    },
+    {
+      "new": [
+        {
+          "sr": "kasne",
+          "ru": "опаздывают"
+        },
+        {
+          "sr": "knjige koje čekaju",
+          "ru": "книги, которые ждут"
+        }
+      ],
+      "ru": "штрафы за книги, которые опаздывают",
+      "sr": "kazne za knjige koje kasne"
+    },
+    {
+      "new": [
+        {
+          "sr": "mali",
+          "ru": "маленький"
+        },
+        {
+          "sr": "u gradu",
+          "ru": "в городе"
+        },
+        {
+          "sr": "u jednom malom",
+          "ru": "в одном маленьком"
+        }
+      ],
+      "ru": "в одном маленьком городе библиотека отменила штрафы за книги, которые опаздывают",
+      "sr": "u jednom malom gradu biblioteka je ukinula kazne za knjige koje kasne"
+    },
+    {
+      "new": [
+        {
+          "sr": "vraćati",
+          "ru": "возвращать"
+        }
+      ],
+      "ru": "никто не будет возвращать вовремя",
+      "sr": "niko neće vraćati na vreme"
+    },
+    {
+      "new": [
+        {
+          "sr": "mislili su",
+          "ru": "думали"
+        }
+      ],
+      "ru": "думали, что больше никто не будет возвращать вовремя",
+      "sr": "mislili su da više niko neće vraćati na vreme"
+    },
+    {
+      "new": [
+        {
+          "sr": "doneli su",
+          "ru": "они принесли"
+        }
+      ],
+      "ru": "люди принесли даже книги",
+      "sr": "ljudi su doneli čak i knjige"
+    },
+    {
+      "new": [
+        {
+          "sr": "uzeli su",
+          "ru": "они взяли"
+        },
+        {
+          "sr": "dvadeset",
+          "ru": "двадцать"
+        }
+      ],
+      "ru": "они взяли книги двадцать лет назад",
+      "sr": "uzeli su knjige pre dvadeset godina"
+    },
+    {
+      "new": [
+        {
+          "sr": "suprotno",
+          "ru": "обратное"
+        },
+        {
+          "sr": "desilo se",
+          "ru": "случилось"
+        }
+      ],
+      "ru": "случилось обратное",
+      "sr": "desilo se suprotno"
+    },
+    {
+      "ru": "случилось обратное: люди принесли даже книги, которые взяли двадцать лет назад",
+      "sr": "desilo se suprotno: ljudi su doneli čak i knjige koje su uzeli pre dvadeset godina"
+    },
+    {
+      "new": [
+        {
+          "sr": "sramota ih je",
+          "ru": "им стыдно"
+        },
+        {
+          "sr": "izgleda da …",
+          "ru": "похоже, …"
+        },
+        {
+          "sr": "izgleda da kasne",
+          "ru": "похоже, они опаздывают"
+        }
+      ],
+      "ru": "похоже, им было стыдно",
+      "sr": "izgleda da ih je bilo sramota"
+    }
+  ]
+}

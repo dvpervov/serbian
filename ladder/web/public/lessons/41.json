@@ -1,0 +1,116 @@
+{
+  "text": {
+    "ru": "Одна деревня осталась без магазина, потому что хозяину больше было невыгодно работать. Люди договорились и открыли свой. Каждый из них работает один день в неделю, бесплатно. Цены почти такие же, как в городе, но есть одна разница: туда никто не ходит только за хлебом.",
+    "sr": "Jedno selo je ostalo bez prodavnice, jer se vlasniku više nije isplatilo da radi. Ljudi su se dogovorili i otvorili svoju. Svako od njih radi jedan dan nedeljno, besplatno. Cene su skoro iste kao u gradu, ali postoji jedna razlika: tamo niko ne ide samo po hleb."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "selo",
+          "ru": "деревня"
+        }
+      ],
+      "ru": "одна деревня осталась без воды",
+      "sr": "jedno selo je ostalo bez vode"
+    },
+    {
+      "new": [
+        {
+          "sr": "nije se isplatilo",
+          "ru": "было невыгодно"
+        }
+      ],
+      "ru": "было невыгодно работать",
+      "sr": "nije se isplatilo da radi"
+    },
+    {
+      "new": [
+        {
+          "sr": "vlasnik",
+          "ru": "хозяин"
+        },
+        {
+          "sr": "vlasniku",
+          "ru": "хозяину"
+        }
+      ],
+      "ru": "хозяину больше было невыгодно работать",
+      "sr": "vlasniku se više nije isplatilo da radi"
+    },
+    {
+      "ru": "одна деревня осталась без магазина, потому что хозяину больше было невыгодно работать",
+      "sr": "jedno selo je ostalo bez prodavnice, jer se vlasniku više nije isplatilo da radi"
+    },
+    {
+      "new": [
+        {
+          "sr": "dogovorili su se",
+          "ru": "они договорились"
+        }
+      ],
+      "ru": "люди договорились",
+      "sr": "ljudi su se dogovorili"
+    },
+    {
+      "ru": "люди договорились и открыли свой",
+      "sr": "ljudi su se dogovorili i otvorili svoju"
+    },
+    {
+      "new": [
+        {
+          "sr": "nedeljno",
+          "ru": "в неделю"
+        }
+      ],
+      "ru": "он работает один день в неделю",
+      "sr": "radi jedan dan nedeljno"
+    },
+    {
+      "new": [
+        {
+          "sr": "besplatno",
+          "ru": "бесплатно"
+        }
+      ],
+      "ru": "каждый из них работает один день в неделю, бесплатно",
+      "sr": "svako od njih radi jedan dan nedeljno, besplatno"
+    },
+    {
+      "new": [
+        {
+          "sr": "cene",
+          "ru": "цены"
+        },
+        {
+          "sr": "iste",
+          "ru": "такие же"
+        }
+      ],
+      "ru": "цены почти такие же",
+      "sr": "cene su skoro iste"
+    },
+    {
+      "new": [
+        {
+          "sr": "razlika",
+          "ru": "разница"
+        },
+        {
+          "sr": "postoji",
+          "ru": "есть, существует"
+        },
+        {
+          "sr": "jedna",
+          "ru": "одна"
+        }
+      ],
+      "ru": "есть одна разница",
+      "sr": "postoji jedna razlika"
+    },
+    {
+      "ru": "цены почти такие же, как в городе, но есть одна разница: туда никто не ходит только за хлебом",
+      "sr": "cene su skoro iste kao u gradu, ali postoji jedna razlika: tamo niko ne ide samo po hleb"
+    }
+  ]
+}

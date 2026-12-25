@@ -1,0 +1,128 @@
+{
+  "text": {
+    "ru": "Когда будильники были дорогими, некоторые люди жили тем, что будили других. Они ходили от дома к дому и длинной палкой стучали в окна. Не уходили, пока не увидят, что кто-то встал. Неизвестно только, кто будил их самих.",
+    "sr": "Kad su budilnici bili skupi, neki ljudi su živeli od toga što bude druge. Išli su od kuće do kuće i dugačkim štapom kucali na prozore. Nisu odlazili dok ne vide da je neko ustao. Samo se ne zna ko je budio njih."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "budilnici",
+          "ru": "будильники"
+        },
+        {
+          "sr": "bili su skupi",
+          "ru": "они были дорогими"
+        }
+      ],
+      "ru": "будильники были дорогими",
+      "sr": "budilnici su bili skupi"
+    },
+    {
+      "new": [
+        {
+          "sr": "bude",
+          "ru": "они будят"
+        },
+        {
+          "sr": "druge",
+          "ru": "других"
+        }
+      ],
+      "ru": "некоторые люди будят других",
+      "sr": "neki ljudi bude druge"
+    },
+    {
+      "new": [
+        {
+          "sr": "žive od toga što pevaju",
+          "ru": "они живут тем, что поют"
+        }
+      ],
+      "ru": "когда будильники были дорогими, некоторые люди жили тем, что будили других",
+      "sr": "kad su budilnici bili skupi, neki ljudi su živeli od toga što bude druge"
+    },
+    {
+      "new": [
+        {
+          "sr": "kucali su",
+          "ru": "они стучали"
+        },
+        {
+          "sr": "na prozore",
+          "ru": "в окна"
+        }
+      ],
+      "ru": "они стучали в окна",
+      "sr": "kucali su na prozore"
+    },
+    {
+      "new": [
+        {
+          "sr": "dugačkim štapom",
+          "ru": "длинной палкой"
+        }
+      ],
+      "ru": "они стучали в окна длинной палкой",
+      "sr": "kucali su na prozore dugačkim štapom"
+    },
+    {
+      "ru": "они ходили от дома к дому и длинной палкой стучали в окна",
+      "sr": "išli su od kuće do kuće i dugačkim štapom kucali na prozore"
+    },
+    {
+      "new": [
+        {
+          "sr": "ustao je",
+          "ru": "он встал"
+        }
+      ],
+      "ru": "кто-то встал",
+      "sr": "neko je ustao"
+    },
+    {
+      "new": [
+        {
+          "sr": "vide",
+          "ru": "они видят"
+        }
+      ],
+      "ru": "они видят, что кто-то встал",
+      "sr": "vide da je neko ustao"
+    },
+    {
+      "new": [
+        {
+          "sr": "nisu odlazili",
+          "ru": "они не уходили"
+        }
+      ],
+      "ru": "не уходили, пока не увидят, что кто-то встал",
+      "sr": "nisu odlazili dok ne vide da je neko ustao"
+    },
+    {
+      "new": [
+        {
+          "sr": "budio je",
+          "ru": "он будил"
+        },
+        {
+          "sr": "njih",
+          "ru": "их, их самих"
+        }
+      ],
+      "ru": "кто будил их самих?",
+      "sr": "ko je budio njih?"
+    },
+    {
+      "new": [
+        {
+          "sr": "ne zna se",
+          "ru": "неизвестно"
+        }
+      ],
+      "ru": "неизвестно только, кто будил их самих",
+      "sr": "samo se ne zna ko je budio njih"
+    }
+  ]
+}

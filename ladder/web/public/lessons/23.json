@@ -1,0 +1,168 @@
+{
+  "text": {
+    "ru": "Старое дерево перед школой хотели срубить, чтобы сделать парковку. Дети просили, чтобы оно осталось, но их никто не слушал. Тогда каждое утро, вместо того чтобы войти в школу, они стояли вокруг него. Через неделю дерево осталось, а парковку сделали за углом.",
+    "sr": "Hteli su da poseku staro drvo ispred škole da bi napravili parking. Deca su tražila da ostane, ali ih niko nije slušao. Onda su svako jutro, umesto da uđu u školu, stajala oko njega. Posle nedelju dana drvo je ostalo, a parking su napravili iza ugla."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "hteli su",
+          "ru": "они хотели"
+        },
+        {
+          "sr": "poseku",
+          "ru": "срубят"
+        },
+        {
+          "sr": "staro drvo",
+          "ru": "старое дерево"
+        }
+      ],
+      "ru": "хотели срубить старое дерево",
+      "sr": "hteli su da poseku staro drvo"
+    },
+    {
+      "new": [
+        {
+          "sr": "napravili su",
+          "ru": "сделали"
+        },
+        {
+          "sr": "parking",
+          "ru": "парковка"
+        }
+      ],
+      "ru": "сделали парковку",
+      "sr": "napravili su parking"
+    },
+    {
+      "new": [
+        {
+          "sr": "… da bi …",
+          "ru": "…, чтобы …"
+        },
+        {
+          "sr": "radili su da bi živeli",
+          "ru": "работали, чтобы жить"
+        }
+      ],
+      "ru": "старое дерево перед школой хотели срубить, чтобы сделать парковку",
+      "sr": "hteli su da poseku staro drvo ispred škole da bi napravili parking"
+    },
+    {
+      "new": [
+        {
+          "sr": "deca su došla",
+          "ru": "дети пришли"
+        },
+        {
+          "sr": "tražila su",
+          "ru": "они просили"
+        },
+        {
+          "sr": "ostane",
+          "ru": "останется"
+        }
+      ],
+      "ru": "дети просили, чтобы оно осталось",
+      "sr": "deca su tražila da ostane"
+    },
+    {
+      "new": [
+        {
+          "sr": "slušao je",
+          "ru": "он слушал"
+        }
+      ],
+      "ru": "никто их не слушал",
+      "sr": "niko ih nije slušao"
+    },
+    {
+      "ru": "дети просили, чтобы оно осталось, но их никто не слушал",
+      "sr": "deca su tražila da ostane, ali ih niko nije slušao"
+    },
+    {
+      "new": [
+        {
+          "sr": "stajala su",
+          "ru": "они стояли"
+        },
+        {
+          "sr": "njega",
+          "ru": "него"
+        }
+      ],
+      "ru": "они стояли вокруг него",
+      "sr": "stajala su oko njega"
+    },
+    {
+      "new": [
+        {
+          "sr": "svako jutro",
+          "ru": "каждое утро"
+        }
+      ],
+      "ru": "тогда каждое утро они стояли вокруг него",
+      "sr": "onda su svako jutro stajala oko njega"
+    },
+    {
+      "new": [
+        {
+          "sr": "uđu",
+          "ru": "войдут"
+        },
+        {
+          "sr": "u školu",
+          "ru": "в школу"
+        },
+        {
+          "sr": "umesto da …, …",
+          "ru": "вместо того чтобы …, …"
+        },
+        {
+          "sr": "umesto da uče, igraju se",
+          "ru": "вместо того чтобы учиться, они играют"
+        }
+      ],
+      "ru": "вместо того чтобы войти в школу, они играют",
+      "sr": "umesto da uđu u školu, igraju se"
+    },
+    {
+      "ru": "тогда каждое утро, вместо того чтобы войти в школу, они стояли вокруг него",
+      "sr": "onda su svako jutro, umesto da uđu u školu, stajala oko njega"
+    },
+    {
+      "new": [
+        {
+          "sr": "ostalo je",
+          "ru": "оно осталось"
+        },
+        {
+          "sr": "posle nedelju dana",
+          "ru": "через неделю"
+        }
+      ],
+      "ru": "через неделю дерево осталось",
+      "sr": "posle nedelju dana drvo je ostalo"
+    },
+    {
+      "new": [
+        {
+          "sr": "ugao",
+          "ru": "угол"
+        },
+        {
+          "sr": "iza ugla",
+          "ru": "за углом"
+        }
+      ],
+      "ru": "сделали парковку за углом",
+      "sr": "napravili su parking iza ugla"
+    },
+    {
+      "ru": "через неделю дерево осталось, а парковку сделали за углом",
+      "sr": "posle nedelju dana drvo je ostalo, a parking su napravili iza ugla"
+    }
+  ]
+}

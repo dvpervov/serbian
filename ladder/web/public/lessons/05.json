@@ -1,0 +1,198 @@
+{
+  "text": {
+    "ru": "С завтрашнего дня автобус не ходит через мост, потому что его ремонтируют. Говорят, что это продлится месяц, что значит минимум три. Кто спешит, тому лучше идти пешком.",
+    "sr": "Od sutra autobus ne ide preko mosta, jer ga popravljaju. Kažu da će trajati mesec dana, što znači bar tri. Ko žuri, bolje da ide peške."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "autobus",
+          "ru": "автобус"
+        },
+        {
+          "sr": "ide",
+          "ru": "ходит, идёт"
+        },
+        {
+          "sr": "ne ide",
+          "ru": "не ходит, не идёт"
+        }
+      ],
+      "ru": "автобус не ходит",
+      "sr": "autobus ne ide"
+    },
+    {
+      "new": [
+        {
+          "sr": "most",
+          "ru": "мост"
+        },
+        {
+          "sr": "preko mosta",
+          "ru": "через мост"
+        }
+      ],
+      "ru": "автобус не ходит через мост",
+      "sr": "autobus ne ide preko mosta"
+    },
+    {
+      "new": [
+        {
+          "sr": "sutra",
+          "ru": "завтра"
+        },
+        {
+          "sr": "od sutra",
+          "ru": "с завтрашнего дня"
+        }
+      ],
+      "ru": "с завтрашнего дня автобус не ходит через мост",
+      "sr": "od sutra autobus ne ide preko mosta"
+    },
+    {
+      "new": [
+        {
+          "sr": "popravljaju",
+          "ru": "ремонтируют"
+        },
+        {
+          "sr": "…, jer …",
+          "ru": "…, потому что …"
+        },
+        {
+          "sr": "čekam, jer kasni",
+          "ru": "я жду, потому что он опаздывает"
+        }
+      ],
+      "ru": "автобус не ходит, потому что ремонтируют мост",
+      "sr": "autobus ne ide, jer popravljaju most"
+    },
+    {
+      "new": [
+        {
+          "sr": "popravljaju ga",
+          "ru": "его ремонтируют"
+        },
+        {
+          "sr": "jer ga čekam",
+          "ru": "потому что я его жду"
+        }
+      ],
+      "ru": "автобус не ходит через мост, потому что его ремонтируют",
+      "sr": "autobus ne ide preko mosta, jer ga popravljaju"
+    },
+    {
+      "ru": "с завтрашнего дня автобус не ходит через мост, потому что его ремонтируют",
+      "sr": "od sutra autobus ne ide preko mosta, jer ga popravljaju"
+    },
+    {
+      "new": [
+        {
+          "sr": "traje",
+          "ru": "это длится"
+        },
+        {
+          "sr": "mesec dana",
+          "ru": "месяц"
+        }
+      ],
+      "ru": "это длится месяц",
+      "sr": "traje mesec dana"
+    },
+    {
+      "new": [
+        {
+          "sr": "kažu",
+          "ru": "говорят"
+        },
+        {
+          "sr": "… da …",
+          "ru": "…, что …"
+        },
+        {
+          "sr": "kažu da radi",
+          "ru": "говорят, что работает"
+        }
+      ],
+      "ru": "говорят, что это длится месяц",
+      "sr": "kažu da traje mesec dana"
+    },
+    {
+      "new": [
+        {
+          "sr": "da će biti",
+          "ru": "что будет"
+        },
+        {
+          "sr": "trajati",
+          "ru": "длиться"
+        }
+      ],
+      "ru": "говорят, что это продлится месяц",
+      "sr": "kažu da će trajati mesec dana"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, što znači …",
+          "ru": "…, что значит …"
+        },
+        {
+          "sr": "kažu pet minuta, što znači deset",
+          "ru": "говорят «пять минут», что значит десять"
+        },
+        {
+          "sr": "bar tri",
+          "ru": "минимум три"
+        }
+      ],
+      "ru": "говорят «месяц», что значит минимум три",
+      "sr": "kažu mesec dana, što znači bar tri"
+    },
+    {
+      "ru": "говорят, что это продлится месяц, что значит минимум три",
+      "sr": "kažu da će trajati mesec dana, što znači bar tri"
+    },
+    {
+      "new": [
+        {
+          "sr": "peške",
+          "ru": "пешком"
+        },
+        {
+          "sr": "bolje",
+          "ru": "лучше"
+        },
+        {
+          "sr": "bolje da čeka",
+          "ru": "ему лучше подождать"
+        }
+      ],
+      "ru": "ему лучше идти пешком",
+      "sr": "bolje da ide peške"
+    },
+    {
+      "new": [
+        {
+          "sr": "ko …, …",
+          "ru": "кто …, …"
+        },
+        {
+          "sr": "ko kasni, čeka",
+          "ru": "кто опаздывает, тот ждёт"
+        },
+        {
+          "sr": "žuri",
+          "ru": "спешит"
+        }
+      ],
+      "ru": "кто спешит, тот идёт пешком",
+      "sr": "ko žuri, ide peške"
+    },
+    {
+      "ru": "кто спешит, тому лучше идти пешком",
+      "sr": "ko žuri, bolje da ide peške"
+    }
+  ]
+}

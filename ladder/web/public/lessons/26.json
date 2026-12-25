@@ -1,0 +1,132 @@
+{
+  "text": {
+    "ru": "Мы переехали из центра, потому что не могли спать от шума. Новый дом в конце улицы, за ним только лес. В первую ночь было так тихо, что мы опять не могли спать. Теперь по вечерам мы включаем звук города на телефоне.",
+    "sr": "Preselili smo se iz centra jer nismo mogli da spavamo od buke. Nova kuća je na kraju ulice, iza nje je samo šuma. Prve noći je bilo toliko tiho da opet nismo mogli da spavamo. Sad uveče puštamo zvuk grada preko telefona."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "preselili smo se",
+          "ru": "мы переехали"
+        },
+        {
+          "sr": "centar",
+          "ru": "центр"
+        },
+        {
+          "sr": "iz centra",
+          "ru": "из центра"
+        }
+      ],
+      "ru": "мы переехали из центра",
+      "sr": "preselili smo se iz centra"
+    },
+    {
+      "new": [
+        {
+          "sr": "mogli smo",
+          "ru": "мы могли"
+        }
+      ],
+      "ru": "мы не могли спать",
+      "sr": "nismo mogli da spavamo"
+    },
+    {
+      "new": [
+        {
+          "sr": "buka",
+          "ru": "шум"
+        },
+        {
+          "sr": "od buke",
+          "ru": "от шума"
+        }
+      ],
+      "ru": "мы не могли спать от шума",
+      "sr": "nismo mogli da spavamo od buke"
+    },
+    {
+      "ru": "мы переехали из центра, потому что не могли спать от шума",
+      "sr": "preselili smo se iz centra jer nismo mogli da spavamo od buke"
+    },
+    {
+      "new": [
+        {
+          "sr": "kuća",
+          "ru": "дом"
+        },
+        {
+          "sr": "nova",
+          "ru": "новая"
+        },
+        {
+          "sr": "kuća je na kraju ulice",
+          "ru": "дом в конце улицы"
+        }
+      ],
+      "ru": "новый дом в конце улицы",
+      "sr": "nova kuća je na kraju ulice"
+    },
+    {
+      "new": [
+        {
+          "sr": "šuma",
+          "ru": "лес"
+        }
+      ],
+      "ru": "новый дом в конце улицы, за ним только лес",
+      "sr": "nova kuća je na kraju ulice, iza nje je samo šuma"
+    },
+    {
+      "new": [
+        {
+          "sr": "tiho",
+          "ru": "тихо"
+        },
+        {
+          "sr": "prve noći",
+          "ru": "в первую ночь"
+        }
+      ],
+      "ru": "в первую ночь было тихо",
+      "sr": "prve noći je bilo tiho"
+    },
+    {
+      "ru": "в первую ночь было так тихо, что мы опять не могли спать",
+      "sr": "prve noći je bilo toliko tiho da opet nismo mogli da spavamo"
+    },
+    {
+      "new": [
+        {
+          "sr": "zvuk",
+          "ru": "звук"
+        },
+        {
+          "sr": "puštamo",
+          "ru": "мы включаем"
+        },
+        {
+          "sr": "grad",
+          "ru": "город"
+        },
+        {
+          "sr": "grada",
+          "ru": "города"
+        }
+      ],
+      "ru": "мы включаем звук города",
+      "sr": "puštamo zvuk grada"
+    },
+    {
+      "new": [
+        {
+          "sr": "uveče",
+          "ru": "вечером, по вечерам"
+        }
+      ],
+      "ru": "теперь по вечерам мы включаем звук города на телефоне",
+      "sr": "sad uveče puštamo zvuk grada preko telefona"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "text": {
+    "ru": "Вчера мы впервые ужинали в том ресторане возле парка. Я не знала, что взять, поэтому взяла то же, что и он. Было так вкусно, что мы спросили, работают ли они и по воскресеньям. Работают, но нужно бронировать.",
+    "sr": "Juče smo prvi put večerali u onom restoranu pored parka. Nisam znala šta da uzmem, pa sam uzela isto što i on. Bilo je toliko dobro da smo pitali da li rade i nedeljom. Rade, ali mora da se rezerviše."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "večerali smo",
+          "ru": "мы ужинали"
+        },
+        {
+          "sr": "restoran",
+          "ru": "ресторан"
+        },
+        {
+          "sr": "u restoranu",
+          "ru": "в ресторане"
+        }
+      ],
+      "ru": "мы ужинали в ресторане",
+      "sr": "večerali smo u restoranu"
+    },
+    {
+      "new": [
+        {
+          "sr": "u onom restoranu",
+          "ru": "в том ресторане"
+        },
+        {
+          "sr": "pored parka",
+          "ru": "возле парка"
+        }
+      ],
+      "ru": "мы ужинали в том ресторане возле парка",
+      "sr": "večerali smo u onom restoranu pored parka"
+    },
+    {
+      "new": [
+        {
+          "sr": "juče",
+          "ru": "вчера"
+        },
+        {
+          "sr": "juče smo radili",
+          "ru": "вчера мы работали"
+        }
+      ],
+      "ru": "вчера мы ужинали в том ресторане",
+      "sr": "juče smo večerali u onom restoranu"
+    },
+    {
+      "new": [
+        {
+          "sr": "prvi put",
+          "ru": "впервые"
+        },
+        {
+          "sr": "smo prvi put radili",
+          "ru": "мы впервые работали"
+        }
+      ],
+      "ru": "вчера мы впервые ужинали в том ресторане возле парка",
+      "sr": "juče smo prvi put večerali u onom restoranu pored parka"
+    },
+    {
+      "new": [
+        {
+          "sr": "nisam znala",
+          "ru": "я не знала"
+        },
+        {
+          "sr": "šta da radim",
+          "ru": "что делать"
+        },
+        {
+          "sr": "uzmem",
+          "ru": "возьму"
+        }
+      ],
+      "ru": "я не знала, что взять",
+      "sr": "nisam znala šta da uzmem"
+    },
+    {
+      "new": [
+        {
+          "sr": "uzela sam",
+          "ru": "я взяла"
+        },
+        {
+          "sr": "isto",
+          "ru": "то же самое"
+        }
+      ],
+      "ru": "я взяла то же самое",
+      "sr": "uzela sam isto"
+    },
+    {
+      "new": [
+        {
+          "sr": "isto što i …",
+          "ru": "то же, что и …"
+        },
+        {
+          "sr": "isto što i juče",
+          "ru": "то же, что и вчера"
+        },
+        {
+          "sr": "on",
+          "ru": "он"
+        }
+      ],
+      "ru": "я взяла то же, что и он",
+      "sr": "uzela sam isto što i on"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, pa …",
+          "ru": "…, поэтому …"
+        },
+        {
+          "sr": "kasnila sam, pa sam žurila",
+          "ru": "я опаздывала, поэтому спешила"
+        }
+      ],
+      "ru": "я не знала, поэтому взяла то же самое",
+      "sr": "nisam znala, pa sam uzela isto"
+    },
+    {
+      "ru": "я не знала, что взять, поэтому взяла то же, что и он",
+      "sr": "nisam znala šta da uzmem, pa sam uzela isto što i on"
+    },
+    {
+      "new": [
+        {
+          "sr": "rade",
+          "ru": "они работают"
+        },
+        {
+          "sr": "nedelja",
+          "ru": "воскресенье"
+        },
+        {
+          "sr": "nedeljom",
+          "ru": "по воскресеньям"
+        }
+      ],
+      "ru": "они работают по воскресеньям",
+      "sr": "rade nedeljom"
+    },
+    {
+      "new": [
+        {
+          "sr": "pitali smo",
+          "ru": "мы спросили"
+        },
+        {
+          "sr": "… da li …",
+          "ru": "…, … ли …"
+        },
+        {
+          "sr": "pitali smo da li kasni",
+          "ru": "мы спросили, опаздывает ли он"
+        }
+      ],
+      "ru": "мы спросили, работают ли они по воскресеньям",
+      "sr": "pitali smo da li rade nedeljom"
+    },
+    {
+      "new": [
+        {
+          "sr": "dobro",
+          "ru": "хорошо, вкусно"
+        },
+        {
+          "sr": "bilo je dobro",
+          "ru": "было вкусно"
+        },
+        {
+          "sr": "toliko",
+          "ru": "так, настолько"
+        }
+      ],
+      "ru": "было так вкусно",
+      "sr": "bilo je toliko dobro"
+    },
+    {
+      "new": [
+        {
+          "sr": "toliko … da …",
+          "ru": "так …, что …"
+        },
+        {
+          "sr": "bilo je toliko skupo da nismo večerali",
+          "ru": "было так дорого, что мы не ужинали"
+        },
+        {
+          "sr": "da smo kasnili",
+          "ru": "что мы опоздали"
+        }
+      ],
+      "ru": "было так вкусно, что мы опоздали",
+      "sr": "bilo je toliko dobro da smo kasnili"
+    },
+    {
+      "new": [
+        {
+          "sr": "i nedeljom",
+          "ru": "и по воскресеньям"
+        }
+      ],
+      "ru": "было так вкусно, что мы спросили, работают ли они и по воскресеньям",
+      "sr": "bilo je toliko dobro da smo pitali da li rade i nedeljom"
+    },
+    {
+      "new": [
+        {
+          "sr": "mora da se čeka",
+          "ru": "нужно ждать"
+        },
+        {
+          "sr": "rezerviše",
+          "ru": "бронирует"
+        }
+      ],
+      "ru": "нужно бронировать",
+      "sr": "mora da se rezerviše"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, ali …",
+          "ru": "…, но …"
+        },
+        {
+          "sr": "dobro, ali skupo",
+          "ru": "хорошо, но дорого"
+        }
+      ],
+      "ru": "вкусно, но нужно бронировать",
+      "sr": "dobro, ali mora da se rezerviše"
+    },
+    {
+      "ru": "работают, но нужно бронировать",
+      "sr": "rade, ali mora da se rezerviše"
+    }
+  ]
+}

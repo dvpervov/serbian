@@ -1,0 +1,25 @@
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#fbfaf7, #171a1c);
+  --text: light-dark(#1f2426, #e8e6e1);
+  --dim: light-dark(#646c70, #9aa2a6);
+  --line: light-dark(#d9d8d2, #353b3f);
+  --done: light-dark(#dbe9e4, #21403a);
+  --accent: light-dark(#17685a, #74c7b4);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

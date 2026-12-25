@@ -1,0 +1,152 @@
+{
+  "text": {
+    "ru": "Кошка пришла сама, однажды зимой, и села перед нашей дверью. Мы сказали: только пока не прекратится снег. Снег прекратился в марте, а у неё теперь своё кресло. Кто тут у кого живёт, мы уже не уверены.",
+    "sr": "Mačka je došla sama, jedne zime, i sela ispred naših vrata. Rekli smo: samo dok ne prestane sneg. Sneg je prestao u martu, a ona sad ima svoju fotelju. Ko tu kod koga živi, više nismo sigurni."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "mačka",
+          "ru": "кошка"
+        },
+        {
+          "sr": "sama",
+          "ru": "сама, одна"
+        }
+      ],
+      "ru": "кошка пришла сама",
+      "sr": "mačka je došla sama"
+    },
+    {
+      "new": [
+        {
+          "sr": "ispred vrata",
+          "ru": "перед дверью"
+        },
+        {
+          "sr": "naših",
+          "ru": "наших"
+        }
+      ],
+      "ru": "она села перед нашей дверью",
+      "sr": "sela je ispred naših vrata"
+    },
+    {
+      "new": [
+        {
+          "sr": "zima",
+          "ru": "зима"
+        },
+        {
+          "sr": "jedne zime",
+          "ru": "однажды зимой"
+        }
+      ],
+      "ru": "кошка пришла однажды зимой",
+      "sr": "mačka je došla jedne zime"
+    },
+    {
+      "ru": "кошка пришла сама, однажды зимой, и села перед нашей дверью",
+      "sr": "mačka je došla sama, jedne zime, i sela ispred naših vrata"
+    },
+    {
+      "new": [
+        {
+          "sr": "prestao je",
+          "ru": "он прекратился"
+        }
+      ],
+      "ru": "снег прекратился",
+      "sr": "sneg je prestao"
+    },
+    {
+      "new": [
+        {
+          "sr": "prestane",
+          "ru": "прекратится"
+        },
+        {
+          "sr": "dok ne …",
+          "ru": "пока не …"
+        },
+        {
+          "sr": "čekali smo dok ne dođe",
+          "ru": "мы ждали, пока она не придёт"
+        }
+      ],
+      "ru": "мы ждали, пока не прекратится снег",
+      "sr": "čekali smo dok ne prestane sneg"
+    },
+    {
+      "ru": "мы сказали: только пока не прекратится снег",
+      "sr": "rekli smo: samo dok ne prestane sneg"
+    },
+    {
+      "new": [
+        {
+          "sr": "mart",
+          "ru": "март"
+        },
+        {
+          "sr": "u martu",
+          "ru": "в марте"
+        }
+      ],
+      "ru": "снег прекратился в марте",
+      "sr": "sneg je prestao u martu"
+    },
+    {
+      "new": [
+        {
+          "sr": "fotelja",
+          "ru": "кресло"
+        },
+        {
+          "sr": "svoju",
+          "ru": "свою"
+        },
+        {
+          "sr": "fotelju",
+          "ru": "кресло"
+        }
+      ],
+      "ru": "у неё своё кресло",
+      "sr": "ona ima svoju fotelju"
+    },
+    {
+      "ru": "снег прекратился в марте, а у неё теперь своё кресло",
+      "sr": "sneg je prestao u martu, a ona sad ima svoju fotelju"
+    },
+    {
+      "new": [
+        {
+          "sr": "živi",
+          "ru": "живёт"
+        }
+      ],
+      "ru": "кто тут живёт?",
+      "sr": "ko tu živi?"
+    },
+    {
+      "new": [
+        {
+          "sr": "kod koga",
+          "ru": "у кого"
+        }
+      ],
+      "ru": "кто тут у кого живёт?",
+      "sr": "ko tu kod koga živi?"
+    },
+    {
+      "new": [
+        {
+          "sr": "sigurni",
+          "ru": "уверены"
+        }
+      ],
+      "ru": "кто тут у кого живёт, мы уже не уверены",
+      "sr": "ko tu kod koga živi, više nismo sigurni"
+    }
+  ]
+}

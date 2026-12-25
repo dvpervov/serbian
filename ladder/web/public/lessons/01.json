@@ -1,0 +1,292 @@
+{
+  "text": {
+    "ru": "Мой друг всегда опаздывает. Когда он говорит, что придёт через пять минут, это значит, что он ещё даже не вышел. Поэтому я говорю ему, что встречаемся в семь, а сам прихожу в половине восьмого. Вчера он впервые пришёл вовремя и ждал меня полчаса.",
+    "sr": "Moj drug uvek kasni. Kad kaže da stiže za pet minuta, to znači da još nije ni krenuo. Zato mu kažem da se nalazimo u sedam, a ja dolazim u pola osam. Juče je prvi put došao na vreme i čekao me je pola sata."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "moj drug",
+          "ru": "мой друг"
+        },
+        {
+          "sr": "kasni",
+          "ru": "опаздывает"
+        }
+      ],
+      "ru": "мой друг опаздывает",
+      "sr": "moj drug kasni"
+    },
+    {
+      "new": [
+        {
+          "sr": "uvek kasni",
+          "ru": "всегда опаздывает"
+        }
+      ],
+      "ru": "мой друг всегда опаздывает",
+      "sr": "moj drug uvek kasni"
+    },
+    {
+      "new": [
+        {
+          "sr": "kaže",
+          "ru": "говорит"
+        },
+        {
+          "sr": "… da …",
+          "ru": "…, что …"
+        },
+        {
+          "sr": "kaže da radi",
+          "ru": "говорит, что работает"
+        }
+      ],
+      "ru": "мой друг говорит, что опаздывает",
+      "sr": "moj drug kaže da kasni"
+    },
+    {
+      "new": [
+        {
+          "sr": "stiže",
+          "ru": "придёт"
+        },
+        {
+          "sr": "pet minuta",
+          "ru": "пять минут"
+        },
+        {
+          "sr": "za pet minuta",
+          "ru": "через пять минут"
+        }
+      ],
+      "ru": "придёт через пять минут",
+      "sr": "stiže za pet minuta"
+    },
+    {
+      "ru": "говорит, что придёт через пять минут",
+      "sr": "kaže da stiže za pet minuta"
+    },
+    {
+      "new": [
+        {
+          "sr": "krenuo",
+          "ru": "вышел"
+        },
+        {
+          "sr": "nije krenuo",
+          "ru": "не вышел"
+        },
+        {
+          "sr": "još",
+          "ru": "ещё"
+        }
+      ],
+      "ru": "ещё не вышел",
+      "sr": "još nije krenuo"
+    },
+    {
+      "new": [
+        {
+          "sr": "nije ni krenuo",
+          "ru": "даже не вышел"
+        }
+      ],
+      "ru": "ещё даже не вышел",
+      "sr": "još nije ni krenuo"
+    },
+    {
+      "new": [
+        {
+          "sr": "to znači",
+          "ru": "это значит"
+        }
+      ],
+      "ru": "это значит, что он ещё не вышел",
+      "sr": "to znači da još nije krenuo"
+    },
+    {
+      "new": [
+        {
+          "sr": "kad …, to …",
+          "ru": "когда …, это …"
+        },
+        {
+          "sr": "kad kasni, to je problem",
+          "ru": "когда опаздывает, это проблема"
+        }
+      ],
+      "ru": "когда мой друг опаздывает, это проблема",
+      "sr": "kad moj drug kasni, to je problem"
+    },
+    {
+      "ru": "когда он опаздывает, это значит, что он ещё не вышел",
+      "sr": "kad kasni, to znači da još nije krenuo"
+    },
+    {
+      "ru": "когда он говорит, что придёт через пять минут, это значит, что он ещё даже не вышел",
+      "sr": "kad kaže da stiže za pet minuta, to znači da još nije ni krenuo"
+    },
+    {
+      "new": [
+        {
+          "sr": "nalazimo se",
+          "ru": "встречаемся"
+        },
+        {
+          "sr": "u sedam",
+          "ru": "в семь"
+        }
+      ],
+      "ru": "встречаемся в семь",
+      "sr": "nalazimo se u sedam"
+    },
+    {
+      "new": [
+        {
+          "sr": "kažem mu",
+          "ru": "говорю ему"
+        }
+      ],
+      "ru": "говорю ему, что он опаздывает",
+      "sr": "kažem mu da kasni"
+    },
+    {
+      "new": [
+        {
+          "sr": "da se nalazimo",
+          "ru": "что встречаемся"
+        }
+      ],
+      "ru": "говорю ему, что встречаемся в семь",
+      "sr": "kažem mu da se nalazimo u sedam"
+    },
+    {
+      "new": [
+        {
+          "sr": "dolazim",
+          "ru": "прихожу"
+        },
+        {
+          "sr": "u pola osam",
+          "ru": "в половине восьмого"
+        }
+      ],
+      "ru": "прихожу в половине восьмого",
+      "sr": "dolazim u pola osam"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, zato …",
+          "ru": "…, поэтому …"
+        },
+        {
+          "sr": "kasni, zato čekam",
+          "ru": "опаздывает, поэтому я жду"
+        }
+      ],
+      "ru": "мой друг опаздывает, поэтому я прихожу в половине восьмого",
+      "sr": "moj drug kasni, zato dolazim u pola osam"
+    },
+    {
+      "new": [
+        {
+          "sr": "zato mu kažem",
+          "ru": "поэтому говорю ему"
+        }
+      ],
+      "ru": "поэтому я говорю ему, что встречаемся в семь",
+      "sr": "zato mu kažem da se nalazimo u sedam"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, a …",
+          "ru": "…, а …"
+        },
+        {
+          "sr": "on radi, a ja čekam",
+          "ru": "он работает, а я жду"
+        }
+      ],
+      "ru": "мой друг опаздывает, а я прихожу в семь",
+      "sr": "moj drug kasni, a ja dolazim u sedam"
+    },
+    {
+      "ru": "поэтому я говорю ему, что встречаемся в семь, а сам прихожу в половине восьмого",
+      "sr": "zato mu kažem da se nalazimo u sedam, a ja dolazim u pola osam"
+    },
+    {
+      "new": [
+        {
+          "sr": "došao je",
+          "ru": "пришёл"
+        },
+        {
+          "sr": "na vreme",
+          "ru": "вовремя"
+        }
+      ],
+      "ru": "он пришёл вовремя",
+      "sr": "došao je na vreme"
+    },
+    {
+      "new": [
+        {
+          "sr": "juče je došao",
+          "ru": "вчера он пришёл"
+        }
+      ],
+      "ru": "вчера он пришёл вовремя",
+      "sr": "juče je došao na vreme"
+    },
+    {
+      "new": [
+        {
+          "sr": "prvi put",
+          "ru": "впервые"
+        },
+        {
+          "sr": "je prvi put došao",
+          "ru": "впервые пришёл"
+        }
+      ],
+      "ru": "вчера он впервые пришёл вовремя",
+      "sr": "juče je prvi put došao na vreme"
+    },
+    {
+      "new": [
+        {
+          "sr": "čekao me je",
+          "ru": "ждал меня"
+        },
+        {
+          "sr": "pola sata",
+          "ru": "полчаса"
+        }
+      ],
+      "ru": "он ждал меня полчаса",
+      "sr": "čekao me je pola sata"
+    },
+    {
+      "new": [
+        {
+          "sr": "… i …",
+          "ru": "… и …"
+        },
+        {
+          "sr": "čekam i radim",
+          "ru": "жду и работаю"
+        }
+      ],
+      "ru": "он пришёл и ждал меня",
+      "sr": "došao je i čekao me je"
+    },
+    {
+      "ru": "вчера он впервые пришёл вовремя и ждал меня полчаса",
+      "sr": "juče je prvi put došao na vreme i čekao me je pola sata"
+    }
+  ]
+}

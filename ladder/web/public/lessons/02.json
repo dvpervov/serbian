@@ -1,0 +1,238 @@
+{
+  "text": {
+    "ru": "Я хотел купить куртку, но моего размера не было. Мне сказали, чтобы я пришёл в пятницу. Я пришёл в пятницу, а они говорят, что будет только на следующей неделе. В итоге я нашёл точно такую же напротив, да ещё и дешевле.",
+    "sr": "Hteo sam da kupim jaknu, ali nisu imali moj broj. Rekli su mi da dođem u petak. Došao sam u petak, a oni kažu da će biti tek sledeće nedelje. Na kraju sam našao istu takvu preko puta, i to jeftinije."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "hteo sam",
+          "ru": "я хотел"
+        },
+        {
+          "sr": "jaknu",
+          "ru": "куртку"
+        }
+      ],
+      "ru": "я хотел куртку",
+      "sr": "hteo sam jaknu"
+    },
+    {
+      "new": [
+        {
+          "sr": "radim",
+          "ru": "работаю"
+        },
+        {
+          "sr": "hteo sam da radim",
+          "ru": "я хотел работать"
+        },
+        {
+          "sr": "kupim",
+          "ru": "куплю"
+        }
+      ],
+      "ru": "я хотел купить куртку",
+      "sr": "hteo sam da kupim jaknu"
+    },
+    {
+      "new": [
+        {
+          "sr": "nisu imali",
+          "ru": "у них не было"
+        },
+        {
+          "sr": "moj broj",
+          "ru": "мой размер"
+        }
+      ],
+      "ru": "у них не было моего размера",
+      "sr": "nisu imali moj broj"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, ali …",
+          "ru": "…, но …"
+        },
+        {
+          "sr": "dobro, ali skupo",
+          "ru": "хорошо, но дорого"
+        }
+      ],
+      "ru": "я хотел куртку, но моего размера не было",
+      "sr": "hteo sam jaknu, ali nisu imali moj broj"
+    },
+    {
+      "ru": "я хотел купить куртку, но моего размера не было",
+      "sr": "hteo sam da kupim jaknu, ali nisu imali moj broj"
+    },
+    {
+      "new": [
+        {
+          "sr": "rekli su mi",
+          "ru": "мне сказали"
+        },
+        {
+          "sr": "… da …",
+          "ru": "…, чтобы …"
+        },
+        {
+          "sr": "rekli su mi da čekam",
+          "ru": "мне сказали, чтобы я ждал"
+        },
+        {
+          "sr": "dođem",
+          "ru": "приду"
+        }
+      ],
+      "ru": "мне сказали, чтобы я пришёл",
+      "sr": "rekli su mi da dođem"
+    },
+    {
+      "new": [
+        {
+          "sr": "u petak",
+          "ru": "в пятницу"
+        }
+      ],
+      "ru": "мне сказали, чтобы я пришёл в пятницу",
+      "sr": "rekli su mi da dođem u petak"
+    },
+    {
+      "new": [
+        {
+          "sr": "došao sam",
+          "ru": "я пришёл"
+        }
+      ],
+      "ru": "я пришёл в пятницу",
+      "sr": "došao sam u petak"
+    },
+    {
+      "new": [
+        {
+          "sr": "to će biti",
+          "ru": "это будет"
+        },
+        {
+          "sr": "sledeće nedelje",
+          "ru": "на следующей неделе"
+        }
+      ],
+      "ru": "это будет на следующей неделе",
+      "sr": "to će biti sledeće nedelje"
+    },
+    {
+      "new": [
+        {
+          "sr": "tek u petak",
+          "ru": "только в пятницу"
+        }
+      ],
+      "ru": "это будет только на следующей неделе",
+      "sr": "to će biti tek sledeće nedelje"
+    },
+    {
+      "new": [
+        {
+          "sr": "kažu",
+          "ru": "говорят"
+        },
+        {
+          "sr": "… da …",
+          "ru": "…, что …"
+        },
+        {
+          "sr": "kažu da radi",
+          "ru": "говорят, что работает"
+        },
+        {
+          "sr": "da će biti",
+          "ru": "что будет"
+        }
+      ],
+      "ru": "говорят, что будет только на следующей неделе",
+      "sr": "kažu da će biti tek sledeće nedelje"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, a …",
+          "ru": "…, а …"
+        },
+        {
+          "sr": "ja čekam, a oni rade",
+          "ru": "я жду, а они работают"
+        }
+      ],
+      "ru": "я пришёл, а они говорят, что будет в пятницу",
+      "sr": "došao sam, a oni kažu da će biti u petak"
+    },
+    {
+      "ru": "я пришёл в пятницу, а они говорят, что будет только на следующей неделе",
+      "sr": "došao sam u petak, a oni kažu da će biti tek sledeće nedelje"
+    },
+    {
+      "new": [
+        {
+          "sr": "našao sam",
+          "ru": "я нашёл"
+        }
+      ],
+      "ru": "я нашёл куртку",
+      "sr": "našao sam jaknu"
+    },
+    {
+      "new": [
+        {
+          "sr": "istu takvu",
+          "ru": "точно такую же"
+        },
+        {
+          "sr": "preko puta",
+          "ru": "напротив"
+        }
+      ],
+      "ru": "я нашёл точно такую же напротив",
+      "sr": "našao sam istu takvu preko puta"
+    },
+    {
+      "new": [
+        {
+          "sr": "na kraju",
+          "ru": "в итоге"
+        },
+        {
+          "sr": "na kraju sam našao",
+          "ru": "в итоге я нашёл"
+        }
+      ],
+      "ru": "в итоге я нашёл точно такую же напротив",
+      "sr": "na kraju sam našao istu takvu preko puta"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, i to …",
+          "ru": "…, да ещё и …"
+        },
+        {
+          "sr": "čekam, i to dugo",
+          "ru": "жду, да ещё и долго"
+        },
+        {
+          "sr": "jeftinije",
+          "ru": "дешевле"
+        }
+      ],
+      "ru": "я нашёл точно такую же, да ещё и дешевле",
+      "sr": "našao sam istu takvu, i to jeftinije"
+    },
+    {
+      "ru": "в итоге я нашёл точно такую же напротив, да ещё и дешевле",
+      "sr": "na kraju sam našao istu takvu preko puta, i to jeftinije"
+    }
+  ]
+}

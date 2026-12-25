@@ -1,0 +1,156 @@
+{
+  "text": {
+    "ru": "Я хотел сварить суп по маминому рецепту. Позвонил ей спросить, сколько нужно соли. «Сколько надо», — сказала она. Я спросил, как долго он варится. «Пока не будет готов». Суп получился отличный, но рецепта я всё ещё не знаю.",
+    "sr": "Hteo sam da skuvam supu po maminom receptu. Zvao sam je da pitam koliko soli ide. „Koliko treba“, rekla je. Pitao sam koliko dugo se kuva. „Dok ne bude gotova.“ Supa je ispala odlična, ali recept još uvek ne znam."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "skuvam",
+          "ru": "сварю"
+        },
+        {
+          "sr": "supu",
+          "ru": "суп"
+        }
+      ],
+      "ru": "я хотел сварить суп",
+      "sr": "hteo sam da skuvam supu"
+    },
+    {
+      "new": [
+        {
+          "sr": "recept",
+          "ru": "рецепт"
+        },
+        {
+          "sr": "po receptu",
+          "ru": "по рецепту"
+        },
+        {
+          "sr": "maminom",
+          "ru": "маминому"
+        }
+      ],
+      "ru": "я хотел сварить суп по маминому рецепту",
+      "sr": "hteo sam da skuvam supu po maminom receptu"
+    },
+    {
+      "new": [
+        {
+          "sr": "zvao sam je",
+          "ru": "я позвонил ей"
+        },
+        {
+          "sr": "pitam",
+          "ru": "спрошу"
+        }
+      ],
+      "ru": "я позвонил ей спросить",
+      "sr": "zvao sam je da pitam"
+    },
+    {
+      "new": [
+        {
+          "sr": "so",
+          "ru": "соль"
+        },
+        {
+          "sr": "soli",
+          "ru": "соли"
+        },
+        {
+          "sr": "koliko ide?",
+          "ru": "сколько нужно, сколько идёт?"
+        }
+      ],
+      "ru": "сколько нужно соли?",
+      "sr": "koliko soli ide?"
+    },
+    {
+      "ru": "позвонил ей спросить, сколько нужно соли",
+      "sr": "zvao sam je da pitam koliko soli ide"
+    },
+    {
+      "new": [
+        {
+          "sr": "treba",
+          "ru": "надо, нужно"
+        },
+        {
+          "sr": "rekla je",
+          "ru": "она сказала"
+        }
+      ],
+      "ru": "сколько надо, сказала она",
+      "sr": "koliko treba, rekla je"
+    },
+    {
+      "new": [
+        {
+          "sr": "kuva se",
+          "ru": "варится"
+        }
+      ],
+      "ru": "как долго он варится?",
+      "sr": "koliko dugo se kuva?"
+    },
+    {
+      "new": [
+        {
+          "sr": "pitao sam",
+          "ru": "я спросил"
+        }
+      ],
+      "ru": "я спросил, как долго он варится",
+      "sr": "pitao sam koliko dugo se kuva"
+    },
+    {
+      "new": [
+        {
+          "sr": "gotova",
+          "ru": "готовая"
+        },
+        {
+          "sr": "dok ne dođe",
+          "ru": "пока не придёт"
+        }
+      ],
+      "ru": "пока не будет готов",
+      "sr": "dok ne bude gotova"
+    },
+    {
+      "new": [
+        {
+          "sr": "supa",
+          "ru": "суп"
+        },
+        {
+          "sr": "odlična",
+          "ru": "отличная"
+        },
+        {
+          "sr": "ispala je",
+          "ru": "получилась"
+        }
+      ],
+      "ru": "суп получился отличный",
+      "sr": "supa je ispala odlična"
+    },
+    {
+      "new": [
+        {
+          "sr": "ne znam",
+          "ru": "я не знаю"
+        }
+      ],
+      "ru": "рецепта я всё ещё не знаю",
+      "sr": "recept još uvek ne znam"
+    },
+    {
+      "ru": "суп получился отличный, но рецепта я всё ещё не знаю",
+      "sr": "supa je ispala odlična, ali recept još uvek ne znam"
+    }
+  ]
+}

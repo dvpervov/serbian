@@ -1,0 +1,258 @@
+{
+  "text": {
+    "ru": "Когда я сюда переехал, я никого не знал. Первый месяц я разговаривал только с продавщицей в пекарне. Теперь она оставляет мне хлеб, когда я опаздываю, а я рассказываю ей, что нового. Иногда этого достаточно, чтобы чувствовать себя как дома.",
+    "sr": "Kad sam se preselio ovde, nikoga nisam poznavao. Prvih mesec dana sam pričao samo sa prodavačicom u pekari. Sad mi ona čuva hleb kad kasnim, a ja njoj pričam šta ima novo. Ponekad je to dovoljno da se osećaš kao kod kuće."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "preselio sam se",
+          "ru": "я переехал"
+        },
+        {
+          "sr": "ovde",
+          "ru": "здесь, сюда"
+        }
+      ],
+      "ru": "я сюда переехал",
+      "sr": "preselio sam se ovde"
+    },
+    {
+      "new": [
+        {
+          "sr": "nisam poznavao",
+          "ru": "я не знал"
+        },
+        {
+          "sr": "nikoga nisam čekao",
+          "ru": "я никого не ждал"
+        }
+      ],
+      "ru": "я никого не знал",
+      "sr": "nikoga nisam poznavao"
+    },
+    {
+      "new": [
+        {
+          "sr": "kad …, …",
+          "ru": "когда …, …"
+        },
+        {
+          "sr": "kad sam radio, nisam spavao",
+          "ru": "когда я работал, я не спал"
+        }
+      ],
+      "ru": "когда я работал, я никого не знал",
+      "sr": "kad sam radio, nikoga nisam poznavao"
+    },
+    {
+      "new": [
+        {
+          "sr": "kad sam se preselio",
+          "ru": "когда я переехал"
+        }
+      ],
+      "ru": "когда я сюда переехал, я никого не знал",
+      "sr": "kad sam se preselio ovde, nikoga nisam poznavao"
+    },
+    {
+      "new": [
+        {
+          "sr": "pričao sam",
+          "ru": "я разговаривал"
+        },
+        {
+          "sr": "prodavačica",
+          "ru": "продавщица"
+        },
+        {
+          "sr": "sa prodavačicom",
+          "ru": "с продавщицей"
+        }
+      ],
+      "ru": "я разговаривал с продавщицей",
+      "sr": "pričao sam sa prodavačicom"
+    },
+    {
+      "new": [
+        {
+          "sr": "pekara",
+          "ru": "пекарня"
+        },
+        {
+          "sr": "u pekari",
+          "ru": "в пекарне"
+        },
+        {
+          "sr": "samo",
+          "ru": "только"
+        }
+      ],
+      "ru": "я разговаривал только с продавщицей в пекарне",
+      "sr": "pričao sam samo sa prodavačicom u pekari"
+    },
+    {
+      "new": [
+        {
+          "sr": "mesec dana",
+          "ru": "месяц"
+        },
+        {
+          "sr": "prvih mesec dana",
+          "ru": "первый месяц"
+        },
+        {
+          "sr": "prvih mesec dana sam radio",
+          "ru": "первый месяц я работал"
+        }
+      ],
+      "ru": "первый месяц я разговаривал только с продавщицей в пекарне",
+      "sr": "prvih mesec dana sam pričao samo sa prodavačicom u pekari"
+    },
+    {
+      "new": [
+        {
+          "sr": "čuva",
+          "ru": "бережёт, оставляет"
+        },
+        {
+          "sr": "hleb",
+          "ru": "хлеб"
+        },
+        {
+          "sr": "ona mi kaže",
+          "ru": "она говорит мне"
+        }
+      ],
+      "ru": "она оставляет мне хлеб",
+      "sr": "ona mi čuva hleb"
+    },
+    {
+      "new": [
+        {
+          "sr": "sad",
+          "ru": "теперь"
+        },
+        {
+          "sr": "sad mi ona kaže",
+          "ru": "теперь она говорит мне"
+        }
+      ],
+      "ru": "теперь она оставляет мне хлеб",
+      "sr": "sad mi ona čuva hleb"
+    },
+    {
+      "new": [
+        {
+          "sr": "kasnim",
+          "ru": "я опаздываю"
+        },
+        {
+          "sr": "… kad …",
+          "ru": "…, когда …"
+        },
+        {
+          "sr": "čeka me kad kasnim",
+          "ru": "ждёт меня, когда я опаздываю"
+        }
+      ],
+      "ru": "она оставляет мне хлеб, когда я опаздываю",
+      "sr": "ona mi čuva hleb kad kasnim"
+    },
+    {
+      "new": [
+        {
+          "sr": "pričam",
+          "ru": "рассказываю"
+        },
+        {
+          "sr": "pričam joj",
+          "ru": "рассказываю ей"
+        },
+        {
+          "sr": "šta ima novo",
+          "ru": "что нового"
+        }
+      ],
+      "ru": "рассказываю ей, что нового",
+      "sr": "pričam joj šta ima novo"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, a …",
+          "ru": "…, а …"
+        },
+        {
+          "sr": "ona radi, a ja čekam",
+          "ru": "она работает, а я жду"
+        },
+        {
+          "sr": "ja njoj pričam",
+          "ru": "я рассказываю ей"
+        }
+      ],
+      "ru": "она работает, а я рассказываю ей, что нового",
+      "sr": "ona radi, a ja njoj pričam šta ima novo"
+    },
+    {
+      "ru": "теперь она оставляет мне хлеб, когда я опаздываю, а я рассказываю ей, что нового",
+      "sr": "sad mi ona čuva hleb kad kasnim, a ja njoj pričam šta ima novo"
+    },
+    {
+      "new": [
+        {
+          "sr": "to je dovoljno",
+          "ru": "этого достаточно"
+        },
+        {
+          "sr": "ponekad je to problem",
+          "ru": "иногда это проблема"
+        }
+      ],
+      "ru": "иногда этого достаточно",
+      "sr": "ponekad je to dovoljno"
+    },
+    {
+      "new": [
+        {
+          "sr": "osećaš se",
+          "ru": "ты чувствуешь себя"
+        },
+        {
+          "sr": "kod kuće",
+          "ru": "дома"
+        },
+        {
+          "sr": "kao",
+          "ru": "как"
+        }
+      ],
+      "ru": "ты чувствуешь себя как дома",
+      "sr": "osećaš se kao kod kuće"
+    },
+    {
+      "new": [
+        {
+          "sr": "… da …",
+          "ru": "…, чтобы …"
+        },
+        {
+          "sr": "to je dovoljno da kupiš hleb",
+          "ru": "этого достаточно, чтобы купить хлеб"
+        },
+        {
+          "sr": "da se osećaš",
+          "ru": "чтобы чувствовать себя"
+        }
+      ],
+      "ru": "этого достаточно, чтобы чувствовать себя как дома",
+      "sr": "to je dovoljno da se osećaš kao kod kuće"
+    },
+    {
+      "ru": "иногда этого достаточно, чтобы чувствовать себя как дома",
+      "sr": "ponekad je to dovoljno da se osećaš kao kod kuće"
+    }
+  ]
+}

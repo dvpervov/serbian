@@ -1,0 +1,126 @@
+{
+  "text": {
+    "ru": "В старой книге, которую я купил на рынке, я нашёл письмо. Какая-то женщина писала, что не может больше ждать и что приедет сама. Нет ни имени, ни даты. Хотел бы я знать, доехала ли она и открыл ли ей кто-нибудь дверь.",
+    "sr": "U staroj knjizi koju sam kupio na pijaci našao sam pismo. Neka žena je pisala da ne može više da čeka i da će doći sama. Nema ni imena ni datuma. Voleo bih da znam da li je stigla i da li joj je neko otvorio vrata."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "pismo",
+          "ru": "письмо"
+        }
+      ],
+      "ru": "я нашёл письмо",
+      "sr": "našao sam pismo"
+    },
+    {
+      "new": [
+        {
+          "sr": "u staroj kući",
+          "ru": "в старом доме"
+        },
+        {
+          "sr": "knjizi",
+          "ru": "книге"
+        }
+      ],
+      "ru": "в старой книге я нашёл письмо",
+      "sr": "u staroj knjizi našao sam pismo"
+    },
+    {
+      "new": [
+        {
+          "sr": "kupio sam",
+          "ru": "я купил"
+        },
+        {
+          "sr": "na pijaci",
+          "ru": "на рынке"
+        },
+        {
+          "sr": "knjigu",
+          "ru": "книгу"
+        }
+      ],
+      "ru": "я купил книгу на рынке",
+      "sr": "kupio sam knjigu na pijaci"
+    },
+    {
+      "new": [
+        {
+          "sr": "žena koju sam čekao",
+          "ru": "женщина, которую я ждал"
+        }
+      ],
+      "ru": "в старой книге, которую я купил на рынке, я нашёл письмо",
+      "sr": "u staroj knjizi koju sam kupio na pijaci našao sam pismo"
+    },
+    {
+      "new": [
+        {
+          "sr": "pisala je",
+          "ru": "она писала"
+        },
+        {
+          "sr": "neka",
+          "ru": "какая-то"
+        }
+      ],
+      "ru": "какая-то женщина писала, что не может ждать",
+      "sr": "neka žena je pisala da ne može da čeka"
+    },
+    {
+      "ru": "какая-то женщина писала, что не может больше ждать и что приедет сама",
+      "sr": "neka žena je pisala da ne može više da čeka i da će doći sama"
+    },
+    {
+      "new": [
+        {
+          "sr": "imena",
+          "ru": "имени"
+        },
+        {
+          "sr": "datuma",
+          "ru": "даты"
+        }
+      ],
+      "ru": "нет ни имени, ни даты",
+      "sr": "nema ni imena ni datuma"
+    },
+    {
+      "new": [
+        {
+          "sr": "voleo bih",
+          "ru": "я хотел бы"
+        }
+      ],
+      "ru": "я хотел бы знать",
+      "sr": "voleo bih da znam"
+    },
+    {
+      "new": [
+        {
+          "sr": "stigla je",
+          "ru": "она доехала"
+        }
+      ],
+      "ru": "доехала ли она?",
+      "sr": "da li je stigla?"
+    },
+    {
+      "new": [
+        {
+          "sr": "otvorio je",
+          "ru": "он открыл"
+        }
+      ],
+      "ru": "открыл ли ей кто-нибудь дверь?",
+      "sr": "da li joj je neko otvorio vrata?"
+    },
+    {
+      "ru": "хотел бы я знать, доехала ли она и открыл ли ей кто-нибудь дверь",
+      "sr": "voleo bih da znam da li je stigla i da li joj je neko otvorio vrata"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "text": {
+    "ru": "В аэропорту люди плачут и когда уезжают, и когда возвращаются. Я работаю тут уже десять лет и научился их различать. Те, кто уезжает, обнимают дольше, а те, кто возвращается, обнимают крепче. А лучше всего, когда кто-то побежит и забудет чемодан.",
+    "sr": "Na aerodromu ljudi plaču i kad odlaze i kad se vraćaju. Radim tu već deset godina i naučio sam da ih razlikujem. Oni koji odlaze grle duže, a oni koji se vraćaju grle jače. A najlepše je kad neko potrči, pa zaboravi kofer."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "plaču",
+          "ru": "плачут"
+        },
+        {
+          "sr": "aerodrom",
+          "ru": "аэропорт"
+        },
+        {
+          "sr": "na aerodromu",
+          "ru": "в аэропорту"
+        }
+      ],
+      "ru": "в аэропорту люди плачут",
+      "sr": "na aerodromu ljudi plaču"
+    },
+    {
+      "new": [
+        {
+          "sr": "odlaze",
+          "ru": "они уезжают"
+        }
+      ],
+      "ru": "люди плачут, когда уезжают",
+      "sr": "ljudi plaču kad odlaze"
+    },
+    {
+      "new": [
+        {
+          "sr": "vraćaju se",
+          "ru": "они возвращаются"
+        },
+        {
+          "sr": "i … i …",
+          "ru": "и …, и …"
+        }
+      ],
+      "ru": "в аэропорту люди плачут и когда уезжают, и когда возвращаются",
+      "sr": "na aerodromu ljudi plaču i kad odlaze i kad se vraćaju"
+    },
+    {
+      "new": [
+        {
+          "sr": "naučio sam",
+          "ru": "я научился"
+        },
+        {
+          "sr": "razlikujem",
+          "ru": "я различаю"
+        }
+      ],
+      "ru": "я научился их различать",
+      "sr": "naučio sam da ih razlikujem"
+    },
+    {
+      "ru": "я работаю тут уже десять лет и научился их различать",
+      "sr": "radim tu već deset godina i naučio sam da ih razlikujem"
+    },
+    {
+      "new": [
+        {
+          "sr": "grle",
+          "ru": "они обнимают"
+        },
+        {
+          "sr": "duže",
+          "ru": "дольше"
+        }
+      ],
+      "ru": "те, кто уезжает, обнимают дольше",
+      "sr": "oni koji odlaze grle duže"
+    },
+    {
+      "new": [
+        {
+          "sr": "jako",
+          "ru": "крепко, сильно"
+        },
+        {
+          "sr": "jače",
+          "ru": "крепче"
+        }
+      ],
+      "ru": "те, кто возвращается, обнимают крепче",
+      "sr": "oni koji se vraćaju grle jače"
+    },
+    {
+      "ru": "те, кто уезжает, обнимают дольше, а те, кто возвращается, обнимают крепче",
+      "sr": "oni koji odlaze grle duže, a oni koji se vraćaju grle jače"
+    },
+    {
+      "new": [
+        {
+          "sr": "potrči",
+          "ru": "побежит"
+        },
+        {
+          "sr": "najlepše",
+          "ru": "лучше всего"
+        }
+      ],
+      "ru": "лучше всего, когда кто-то побежит",
+      "sr": "najlepše je kad neko potrči"
+    },
+    {
+      "new": [
+        {
+          "sr": "kofer",
+          "ru": "чемодан"
+        },
+        {
+          "sr": "zaboravi",
+          "ru": "забудет"
+        }
+      ],
+      "ru": "а лучше всего, когда кто-то побежит и забудет чемодан",
+      "sr": "a najlepše je kad neko potrči, pa zaboravi kofer"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "text": {
+    "ru": "Всю неделю шёл дождь, а мы ждали выходных, чтобы поехать на реку. В субботу наконец вышло солнце. Мы выехали рано и приехали раньше всех. Через час опять начался дождь, но никто не хотел домой.",
+    "sr": "Cele nedelje je padala kiša, a mi smo čekali vikend da odemo na reku. U subotu je konačno izašlo sunce. Krenuli smo rano i stigli pre svih. Posle sat vremena opet je počela kiša, ali niko nije hteo kući."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "padala je kiša",
+          "ru": "шёл дождь"
+        },
+        {
+          "sr": "cele nedelje",
+          "ru": "всю неделю"
+        },
+        {
+          "sr": "cele nedelje je radio",
+          "ru": "всю неделю он работал"
+        }
+      ],
+      "ru": "всю неделю шёл дождь",
+      "sr": "cele nedelje je padala kiša"
+    },
+    {
+      "new": [
+        {
+          "sr": "čekali smo",
+          "ru": "мы ждали"
+        },
+        {
+          "sr": "vikend",
+          "ru": "выходные"
+        }
+      ],
+      "ru": "мы ждали выходных",
+      "sr": "čekali smo vikend"
+    },
+    {
+      "new": [
+        {
+          "sr": "… da …",
+          "ru": "…, чтобы …"
+        },
+        {
+          "sr": "čekali smo vikend da spavamo",
+          "ru": "мы ждали выходных, чтобы поспать"
+        },
+        {
+          "sr": "odemo",
+          "ru": "поедем"
+        },
+        {
+          "sr": "na reku",
+          "ru": "на реку"
+        }
+      ],
+      "ru": "мы ждали выходных, чтобы поехать на реку",
+      "sr": "čekali smo vikend da odemo na reku"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, a …",
+          "ru": "…, а …"
+        },
+        {
+          "sr": "on je spavao, a mi smo radili",
+          "ru": "он спал, а мы работали"
+        }
+      ],
+      "ru": "шёл дождь, а мы ждали выходных",
+      "sr": "padala je kiša, a mi smo čekali vikend"
+    },
+    {
+      "ru": "всю неделю шёл дождь, а мы ждали выходных, чтобы поехать на реку",
+      "sr": "cele nedelje je padala kiša, a mi smo čekali vikend da odemo na reku"
+    },
+    {
+      "new": [
+        {
+          "sr": "izašlo je sunce",
+          "ru": "вышло солнце"
+        },
+        {
+          "sr": "u subotu",
+          "ru": "в субботу"
+        }
+      ],
+      "ru": "в субботу вышло солнце",
+      "sr": "u subotu je izašlo sunce"
+    },
+    {
+      "new": [
+        {
+          "sr": "konačno",
+          "ru": "наконец"
+        },
+        {
+          "sr": "juče je konačno stigao",
+          "ru": "вчера он наконец приехал"
+        }
+      ],
+      "ru": "в субботу наконец вышло солнце",
+      "sr": "u subotu je konačno izašlo sunce"
+    },
+    {
+      "new": [
+        {
+          "sr": "krenuli smo",
+          "ru": "мы выехали"
+        },
+        {
+          "sr": "rano",
+          "ru": "рано"
+        }
+      ],
+      "ru": "мы выехали рано",
+      "sr": "krenuli smo rano"
+    },
+    {
+      "new": [
+        {
+          "sr": "stigli smo",
+          "ru": "мы приехали"
+        },
+        {
+          "sr": "svi",
+          "ru": "все"
+        },
+        {
+          "sr": "pre svih",
+          "ru": "раньше всех"
+        }
+      ],
+      "ru": "мы приехали раньше всех",
+      "sr": "stigli smo pre svih"
+    },
+    {
+      "new": [
+        {
+          "sr": "… i …",
+          "ru": "… и …"
+        },
+        {
+          "sr": "radili smo i čekali",
+          "ru": "мы работали и ждали"
+        }
+      ],
+      "ru": "мы выехали рано и ждали солнца",
+      "sr": "krenuli smo rano i čekali sunce"
+    },
+    {
+      "ru": "мы выехали рано и приехали раньше всех",
+      "sr": "krenuli smo rano i stigli pre svih"
+    },
+    {
+      "new": [
+        {
+          "sr": "počela je kiša",
+          "ru": "начался дождь"
+        },
+        {
+          "sr": "opet",
+          "ru": "опять"
+        },
+        {
+          "sr": "opet je radio",
+          "ru": "он опять работал"
+        }
+      ],
+      "ru": "опять начался дождь",
+      "sr": "opet je počela kiša"
+    },
+    {
+      "new": [
+        {
+          "sr": "sat vremena",
+          "ru": "час"
+        },
+        {
+          "sr": "posle sat vremena",
+          "ru": "через час"
+        }
+      ],
+      "ru": "через час опять начался дождь",
+      "sr": "posle sat vremena opet je počela kiša"
+    },
+    {
+      "new": [
+        {
+          "sr": "hteo je",
+          "ru": "он хотел"
+        },
+        {
+          "sr": "kući",
+          "ru": "домой"
+        },
+        {
+          "sr": "niko nije radio",
+          "ru": "никто не работал"
+        }
+      ],
+      "ru": "никто не хотел домой",
+      "sr": "niko nije hteo kući"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, ali …",
+          "ru": "…, но …"
+        },
+        {
+          "sr": "dobro, ali skupo",
+          "ru": "хорошо, но дорого"
+        }
+      ],
+      "ru": "опять начался дождь, но мы ждали",
+      "sr": "opet je počela kiša, ali mi smo čekali"
+    },
+    {
+      "ru": "через час опять начался дождь, но никто не хотел домой",
+      "sr": "posle sat vremena opet je počela kiša, ali niko nije hteo kući"
+    }
+  ]
+}

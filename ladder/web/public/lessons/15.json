@@ -1,0 +1,146 @@
+{
+  "text": {
+    "ru": "В первый день на новой работе я пришла на час раньше. Дверь была заперта, поэтому я села на скамейку рядом с какой-то женщиной. Мы говорили о погоде и о том, какой тут начальник. Когда открыли, оказалось, что начальник — это она.",
+    "sr": "Prvog dana na novom poslu došla sam sat ranije. Vrata su bila zaključana, pa sam sela na klupu pored neke žene. Pričale smo o vremenu i o tome kakav je šef. Kad su otvorili, ispalo je da je šef ona."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "došla sam",
+          "ru": "я пришла"
+        }
+      ],
+      "ru": "я пришла на час раньше",
+      "sr": "došla sam sat ranije"
+    },
+    {
+      "new": [
+        {
+          "sr": "na poslu",
+          "ru": "на работе"
+        },
+        {
+          "sr": "na novom",
+          "ru": "на новом"
+        },
+        {
+          "sr": "prvog dana",
+          "ru": "в первый день"
+        }
+      ],
+      "ru": "в первый день на новой работе",
+      "sr": "prvog dana na novom poslu"
+    },
+    {
+      "ru": "в первый день на новой работе я пришла на час раньше",
+      "sr": "prvog dana na novom poslu došla sam sat ranije"
+    },
+    {
+      "new": [
+        {
+          "sr": "zaključana",
+          "ru": "заперта"
+        }
+      ],
+      "ru": "дверь была заперта",
+      "sr": "vrata su bila zaključana"
+    },
+    {
+      "new": [
+        {
+          "sr": "klupa",
+          "ru": "скамейка"
+        },
+        {
+          "sr": "sela sam",
+          "ru": "я села"
+        },
+        {
+          "sr": "na klupu",
+          "ru": "на скамейку"
+        }
+      ],
+      "ru": "я села на скамейку",
+      "sr": "sela sam na klupu"
+    },
+    {
+      "new": [
+        {
+          "sr": "žena",
+          "ru": "женщина"
+        },
+        {
+          "sr": "pored žene",
+          "ru": "рядом с женщиной"
+        },
+        {
+          "sr": "neke",
+          "ru": "какой-то"
+        }
+      ],
+      "ru": "я села рядом с какой-то женщиной",
+      "sr": "sela sam pored neke žene"
+    },
+    {
+      "ru": "дверь была заперта, поэтому я села на скамейку рядом с какой-то женщиной",
+      "sr": "vrata su bila zaključana, pa sam sela na klupu pored neke žene"
+    },
+    {
+      "new": [
+        {
+          "sr": "pričale smo",
+          "ru": "мы говорили"
+        },
+        {
+          "sr": "o vremenu",
+          "ru": "о погоде"
+        }
+      ],
+      "ru": "мы говорили о погоде",
+      "sr": "pričale smo o vremenu"
+    },
+    {
+      "new": [
+        {
+          "sr": "šef",
+          "ru": "начальник"
+        },
+        {
+          "sr": "kakav je?",
+          "ru": "какой он?"
+        }
+      ],
+      "ru": "какой тут начальник?",
+      "sr": "kakav je šef?"
+    },
+    {
+      "new": [
+        {
+          "sr": "o tome",
+          "ru": "о том"
+        }
+      ],
+      "ru": "мы говорили о погоде и о том, какой тут начальник",
+      "sr": "pričale smo o vremenu i o tome kakav je šef"
+    },
+    {
+      "new": [
+        {
+          "sr": "ispalo je da …",
+          "ru": "оказалось, что …"
+        },
+        {
+          "sr": "ispalo je da kasni",
+          "ru": "оказалось, что он опаздывает"
+        }
+      ],
+      "ru": "оказалось, что начальник — это она",
+      "sr": "ispalo je da je šef ona"
+    },
+    {
+      "ru": "когда открыли, оказалось, что начальник — это она",
+      "sr": "kad su otvorili, ispalo je da je šef ona"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "text": {
+    "ru": "Вор посреди ночи вошёл в чужой дом, но был таким уставшим, что заснул на кровати. Хозяева вернулись утром и вызвали полицию. Интересно, что он ничего не украл, а перед сном даже помыл посуду. Полицейский говорит, что за всю карьеру не видел более приличного преступника.",
+    "sr": "Lopov je usred noći ušao u tuđu kuću, ali je bio toliko umoran da je zaspao na krevetu. Vlasnici su se vratili ujutru i pozvali policiju. Zanimljivo je da ništa nije ukrao, a pre spavanja je čak oprao sudove. Policajac kaže da u celoj karijeri nije video pristojnijeg kriminalca."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "lopov",
+          "ru": "вор"
+        },
+        {
+          "sr": "u tuđu",
+          "ru": "в чужой"
+        }
+      ],
+      "ru": "вор вошёл в чужой дом",
+      "sr": "lopov je ušao u tuđu kuću"
+    },
+    {
+      "new": [
+        {
+          "sr": "zaspao je",
+          "ru": "он заснул"
+        },
+        {
+          "sr": "krevet",
+          "ru": "кровать"
+        },
+        {
+          "sr": "na krevetu",
+          "ru": "на кровати"
+        }
+      ],
+      "ru": "он заснул на кровати",
+      "sr": "zaspao je na krevetu"
+    },
+    {
+      "new": [
+        {
+          "sr": "umoran",
+          "ru": "уставший"
+        }
+      ],
+      "ru": "он был таким уставшим, что заснул",
+      "sr": "bio je toliko umoran da je zaspao"
+    },
+    {
+      "ru": "вор посреди ночи вошёл в чужой дом, но был таким уставшим, что заснул на кровати",
+      "sr": "lopov je usred noći ušao u tuđu kuću, ali je bio toliko umoran da je zaspao na krevetu"
+    },
+    {
+      "new": [
+        {
+          "sr": "vlasnici",
+          "ru": "хозяева"
+        },
+        {
+          "sr": "vratili su se",
+          "ru": "они вернулись"
+        }
+      ],
+      "ru": "хозяева вернулись утром",
+      "sr": "vlasnici su se vratili ujutru"
+    },
+    {
+      "new": [
+        {
+          "sr": "pozvali su",
+          "ru": "они вызвали"
+        },
+        {
+          "sr": "policiju",
+          "ru": "полицию"
+        }
+      ],
+      "ru": "хозяева вернулись утром и вызвали полицию",
+      "sr": "vlasnici su se vratili ujutru i pozvali policiju"
+    },
+    {
+      "new": [
+        {
+          "sr": "ukrao je",
+          "ru": "он украл"
+        },
+        {
+          "sr": "ništa nije video",
+          "ru": "он ничего не видел"
+        }
+      ],
+      "ru": "он ничего не украл",
+      "sr": "ništa nije ukrao"
+    },
+    {
+      "new": [
+        {
+          "sr": "sudove",
+          "ru": "посуду"
+        },
+        {
+          "sr": "oprao je",
+          "ru": "он помыл"
+        }
+      ],
+      "ru": "он помыл посуду",
+      "sr": "oprao je sudove"
+    },
+    {
+      "new": [
+        {
+          "sr": "spavanja",
+          "ru": "сна"
+        }
+      ],
+      "ru": "перед сном он даже помыл посуду",
+      "sr": "pre spavanja je čak oprao sudove"
+    },
+    {
+      "new": [
+        {
+          "sr": "zanimljivo je da …",
+          "ru": "интересно, что …"
+        }
+      ],
+      "ru": "интересно, что он ничего не украл, а перед сном даже помыл посуду",
+      "sr": "zanimljivo je da ništa nije ukrao, a pre spavanja je čak oprao sudove"
+    },
+    {
+      "new": [
+        {
+          "sr": "kriminalac",
+          "ru": "преступник"
+        },
+        {
+          "sr": "pristojnijeg",
+          "ru": "более приличного"
+        },
+        {
+          "sr": "kriminalca",
+          "ru": "преступника"
+        }
+      ],
+      "ru": "он не видел более приличного преступника",
+      "sr": "nije video pristojnijeg kriminalca"
+    },
+    {
+      "new": [
+        {
+          "sr": "policajac",
+          "ru": "полицейский"
+        },
+        {
+          "sr": "u celoj kući",
+          "ru": "во всём доме"
+        },
+        {
+          "sr": "karijeri",
+          "ru": "карьере"
+        }
+      ],
+      "ru": "полицейский говорит, что за всю карьеру не видел более приличного преступника",
+      "sr": "policajac kaže da u celoj karijeri nije video pristojnijeg kriminalca"
+    }
+  ]
+}

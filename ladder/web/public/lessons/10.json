@@ -1,0 +1,210 @@
+{
+  "text": {
+    "ru": "Летом мы впервые поедем на море без плана. Мы не будем ничего бронировать, просто сядем в машину и поедем на юг. Где нам понравится, там и останемся. Если надоест, поедем дальше.",
+    "sr": "Na leto ćemo prvi put ići na more bez plana. Nećemo ništa rezervisati, samo ćemo sesti u kola i krenuti na jug. Gde nam se svidi, tu ćemo ostati. Ako nam dosadi, idemo dalje."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "ići ćemo",
+          "ru": "мы поедем"
+        },
+        {
+          "sr": "na more",
+          "ru": "на море"
+        }
+      ],
+      "ru": "мы поедем на море",
+      "sr": "ići ćemo na more"
+    },
+    {
+      "new": [
+        {
+          "sr": "na leto",
+          "ru": "летом"
+        },
+        {
+          "sr": "sutra ćemo raditi",
+          "ru": "завтра мы будем работать"
+        }
+      ],
+      "ru": "летом мы поедем на море",
+      "sr": "na leto ćemo ići na more"
+    },
+    {
+      "new": [
+        {
+          "sr": "prvi put",
+          "ru": "впервые"
+        },
+        {
+          "sr": "sutra ćemo prvi put raditi",
+          "ru": "завтра мы впервые будем работать"
+        },
+        {
+          "sr": "bez plana",
+          "ru": "без плана"
+        }
+      ],
+      "ru": "летом мы впервые поедем на море без плана",
+      "sr": "na leto ćemo prvi put ići na more bez plana"
+    },
+    {
+      "new": [
+        {
+          "sr": "nećemo raditi",
+          "ru": "мы не будем работать"
+        },
+        {
+          "sr": "nećemo ništa raditi",
+          "ru": "мы не будем ничего делать"
+        },
+        {
+          "sr": "rezervisati",
+          "ru": "бронировать"
+        }
+      ],
+      "ru": "мы не будем ничего бронировать",
+      "sr": "nećemo ništa rezervisati"
+    },
+    {
+      "new": [
+        {
+          "sr": "samo ćemo čekati",
+          "ru": "мы просто будем ждать"
+        },
+        {
+          "sr": "sesti",
+          "ru": "сесть"
+        },
+        {
+          "sr": "u kola",
+          "ru": "в машину"
+        }
+      ],
+      "ru": "мы просто сядем в машину",
+      "sr": "samo ćemo sesti u kola"
+    },
+    {
+      "new": [
+        {
+          "sr": "krenuti",
+          "ru": "поехать, отправиться"
+        },
+        {
+          "sr": "na jug",
+          "ru": "на юг"
+        }
+      ],
+      "ru": "мы просто поедем на юг",
+      "sr": "samo ćemo krenuti na jug"
+    },
+    {
+      "new": [
+        {
+          "sr": "… i …",
+          "ru": "… и …"
+        },
+        {
+          "sr": "samo ćemo sesti i čekati",
+          "ru": "мы просто сядем и будем ждать"
+        }
+      ],
+      "ru": "мы просто сядем в машину и поедем на юг",
+      "sr": "samo ćemo sesti u kola i krenuti na jug"
+    },
+    {
+      "ru": "мы не будем ничего бронировать, просто сядем в машину и поедем на юг",
+      "sr": "nećemo ništa rezervisati, samo ćemo sesti u kola i krenuti na jug"
+    },
+    {
+      "new": [
+        {
+          "sr": "ostati",
+          "ru": "остаться"
+        },
+        {
+          "sr": "tu",
+          "ru": "тут, там"
+        },
+        {
+          "sr": "tu ćemo čekati",
+          "ru": "там мы будем ждать"
+        }
+      ],
+      "ru": "там мы останемся",
+      "sr": "tu ćemo ostati"
+    },
+    {
+      "new": [
+        {
+          "sr": "gde …, tu …",
+          "ru": "где …, там и …"
+        },
+        {
+          "sr": "gde je more, tu je lepo",
+          "ru": "где море, там и хорошо"
+        }
+      ],
+      "ru": "где море, там и останемся",
+      "sr": "gde je more, tu ćemo ostati"
+    },
+    {
+      "new": [
+        {
+          "sr": "svidi nam se",
+          "ru": "нам понравится"
+        },
+        {
+          "sr": "gde nam se svidi",
+          "ru": "где нам понравится"
+        }
+      ],
+      "ru": "где нам понравится, там и останемся",
+      "sr": "gde nam se svidi, tu ćemo ostati"
+    },
+    {
+      "new": [
+        {
+          "sr": "idemo",
+          "ru": "едем, поедем"
+        },
+        {
+          "sr": "dalje",
+          "ru": "дальше"
+        }
+      ],
+      "ru": "поедем дальше",
+      "sr": "idemo dalje"
+    },
+    {
+      "new": [
+        {
+          "sr": "ako …, …",
+          "ru": "если …, …"
+        },
+        {
+          "sr": "ako pada kiša, ne idemo",
+          "ru": "если идёт дождь, не едем"
+        }
+      ],
+      "ru": "если идёт дождь, поедем дальше",
+      "sr": "ako pada kiša, idemo dalje"
+    },
+    {
+      "new": [
+        {
+          "sr": "ako nam se svidi",
+          "ru": "если нам понравится"
+        },
+        {
+          "sr": "dosadi",
+          "ru": "надоест"
+        }
+      ],
+      "ru": "если надоест, поедем дальше",
+      "sr": "ako nam dosadi, idemo dalje"
+    }
+  ]
+}

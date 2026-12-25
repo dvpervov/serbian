@@ -1,0 +1,224 @@
+{
+  "text": {
+    "ru": "Год назад я уволился, хотя другой работы у меня не было. Все говорили мне, что я ошибаюсь. Первые три месяца были тяжёлыми, но теперь я работаю меньше, а зарабатываю больше. Мне жаль только, что я не сделал этого раньше.",
+    "sr": "Pre godinu dana sam dao otkaz, iako nisam imao drugi posao. Svi su mi govorili da grešim. Prva tri meseca su bila teška, ali sad radim manje, a zarađujem više. Žao mi je samo što to nisam uradio ranije."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "dao sam otkaz",
+          "ru": "я уволился"
+        },
+        {
+          "sr": "pre godinu dana",
+          "ru": "год назад"
+        },
+        {
+          "sr": "juče sam radio",
+          "ru": "вчера я работал"
+        }
+      ],
+      "ru": "год назад я уволился",
+      "sr": "pre godinu dana sam dao otkaz"
+    },
+    {
+      "new": [
+        {
+          "sr": "nisam imao",
+          "ru": "у меня не было"
+        },
+        {
+          "sr": "posao",
+          "ru": "работа"
+        },
+        {
+          "sr": "drugi posao",
+          "ru": "другая работа"
+        }
+      ],
+      "ru": "другой работы у меня не было",
+      "sr": "nisam imao drugi posao"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, iako …",
+          "ru": "…, хотя …"
+        },
+        {
+          "sr": "radim, iako je nedelja",
+          "ru": "я работаю, хотя сегодня воскресенье"
+        }
+      ],
+      "ru": "я уволился, хотя работы у меня не было",
+      "sr": "dao sam otkaz, iako nisam imao posao"
+    },
+    {
+      "ru": "год назад я уволился, хотя другой работы у меня не было",
+      "sr": "pre godinu dana sam dao otkaz, iako nisam imao drugi posao"
+    },
+    {
+      "new": [
+        {
+          "sr": "govorili su mi",
+          "ru": "мне говорили"
+        },
+        {
+          "sr": "… da …",
+          "ru": "…, что …"
+        },
+        {
+          "sr": "govorili su mi da kasnim",
+          "ru": "мне говорили, что я опаздываю"
+        },
+        {
+          "sr": "grešim",
+          "ru": "я ошибаюсь"
+        }
+      ],
+      "ru": "мне говорили, что я ошибаюсь",
+      "sr": "govorili su mi da grešim"
+    },
+    {
+      "new": [
+        {
+          "sr": "svi",
+          "ru": "все"
+        },
+        {
+          "sr": "svi su mi pomogli",
+          "ru": "все мне помогли"
+        }
+      ],
+      "ru": "все говорили мне, что я ошибаюсь",
+      "sr": "svi su mi govorili da grešim"
+    },
+    {
+      "new": [
+        {
+          "sr": "tri meseca",
+          "ru": "три месяца"
+        },
+        {
+          "sr": "prva tri meseca",
+          "ru": "первые три месяца"
+        },
+        {
+          "sr": "prva dva su bila teška",
+          "ru": "первые два были тяжёлыми"
+        }
+      ],
+      "ru": "первые три месяца были тяжёлыми",
+      "sr": "prva tri meseca su bila teška"
+    },
+    {
+      "new": [
+        {
+          "sr": "radim",
+          "ru": "я работаю"
+        },
+        {
+          "sr": "manje",
+          "ru": "меньше"
+        },
+        {
+          "sr": "sad",
+          "ru": "теперь"
+        }
+      ],
+      "ru": "теперь я работаю меньше",
+      "sr": "sad radim manje"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, a …",
+          "ru": "…, а …"
+        },
+        {
+          "sr": "on radi, a ja čekam",
+          "ru": "он работает, а я жду"
+        },
+        {
+          "sr": "zarađujem",
+          "ru": "зарабатываю"
+        },
+        {
+          "sr": "više",
+          "ru": "больше"
+        }
+      ],
+      "ru": "я работаю меньше, а зарабатываю больше",
+      "sr": "radim manje, a zarađujem više"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, ali …",
+          "ru": "…, но …"
+        },
+        {
+          "sr": "dobro, ali skupo",
+          "ru": "хорошо, но дорого"
+        }
+      ],
+      "ru": "первые три месяца были тяжёлыми, но теперь я работаю меньше",
+      "sr": "prva tri meseca su bila teška, ali sad radim manje"
+    },
+    {
+      "ru": "первые три месяца были тяжёлыми, но теперь я работаю меньше, а зарабатываю больше",
+      "sr": "prva tri meseca su bila teška, ali sad radim manje, a zarađujem više"
+    },
+    {
+      "new": [
+        {
+          "sr": "uradio sam",
+          "ru": "я сделал"
+        },
+        {
+          "sr": "to nisam rekao",
+          "ru": "я не говорил этого"
+        },
+        {
+          "sr": "ranije",
+          "ru": "раньше"
+        }
+      ],
+      "ru": "я не сделал этого раньше",
+      "sr": "to nisam uradio ranije"
+    },
+    {
+      "new": [
+        {
+          "sr": "žao mi je",
+          "ru": "мне жаль"
+        },
+        {
+          "sr": "… što …",
+          "ru": "…, что …"
+        },
+        {
+          "sr": "žao mi je što kasnim",
+          "ru": "мне жаль, что я опаздываю"
+        }
+      ],
+      "ru": "мне жаль, что у меня не было работы",
+      "sr": "žao mi je što nisam imao posao"
+    },
+    {
+      "new": [
+        {
+          "sr": "samo",
+          "ru": "только"
+        },
+        {
+          "sr": "žao mi je samo što kasnim",
+          "ru": "мне жаль только, что я опаздываю"
+        }
+      ],
+      "ru": "мне жаль только, что я не сделал этого раньше",
+      "sr": "žao mi je samo što to nisam uradio ranije"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "text": {
+    "ru": "Луна медленно удаляется от нас, почти на четыре сантиметра в год. Когда-то она была намного ближе, поэтому день был короче. Если бы люди жили тогда, небо выглядело бы для них совсем иначе. Не волнуйтесь, время есть: никуда она не уйдёт.",
+    "sr": "Mesec se polako udaljava od nas, skoro četiri centimetra godišnje. Nekada je bio mnogo bliže, pa je dan bio kraći. Da su ljudi tada živeli, nebo bi im izgledalo sasvim drugačije. Ne brinite, ima vremena: nigde neće otići."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "mesec",
+          "ru": "луна"
+        },
+        {
+          "sr": "udaljava se",
+          "ru": "она удаляется"
+        }
+      ],
+      "ru": "она удаляется от нас",
+      "sr": "udaljava se od nas"
+    },
+    {
+      "new": [
+        {
+          "sr": "polako",
+          "ru": "медленно"
+        }
+      ],
+      "ru": "луна медленно удаляется от нас",
+      "sr": "mesec se polako udaljava od nas"
+    },
+    {
+      "new": [
+        {
+          "sr": "četiri",
+          "ru": "четыре"
+        },
+        {
+          "sr": "centimetra",
+          "ru": "сантиметра"
+        },
+        {
+          "sr": "godišnje",
+          "ru": "в год"
+        },
+        {
+          "sr": "skoro tri",
+          "ru": "почти три"
+        }
+      ],
+      "ru": "луна медленно удаляется от нас, почти на четыре сантиметра в год",
+      "sr": "mesec se polako udaljava od nas, skoro četiri centimetra godišnje"
+    },
+    {
+      "new": [
+        {
+          "sr": "blizu",
+          "ru": "близко"
+        },
+        {
+          "sr": "bliže",
+          "ru": "ближе"
+        },
+        {
+          "sr": "mnogo dalje",
+          "ru": "намного дальше"
+        }
+      ],
+      "ru": "она была намного ближе",
+      "sr": "bio je mnogo bliže"
+    },
+    {
+      "new": [
+        {
+          "sr": "nekada",
+          "ru": "когда-то"
+        }
+      ],
+      "ru": "когда-то она была намного ближе",
+      "sr": "nekada je bio mnogo bliže"
+    },
+    {
+      "new": [
+        {
+          "sr": "kraći",
+          "ru": "короче"
+        }
+      ],
+      "ru": "день был короче",
+      "sr": "dan je bio kraći"
+    },
+    {
+      "ru": "когда-то она была намного ближе, поэтому день был короче",
+      "sr": "nekada je bio mnogo bliže, pa je dan bio kraći"
+    },
+    {
+      "new": [
+        {
+          "sr": "nebo",
+          "ru": "небо"
+        },
+        {
+          "sr": "izgledalo je",
+          "ru": "оно выглядело"
+        },
+        {
+          "sr": "drugačije",
+          "ru": "иначе"
+        }
+      ],
+      "ru": "небо выглядело совсем иначе",
+      "sr": "nebo je izgledalo sasvim drugačije"
+    },
+    {
+      "new": [
+        {
+          "sr": "bilo bi im teško",
+          "ru": "им было бы тяжело"
+        }
+      ],
+      "ru": "небо выглядело бы для них иначе",
+      "sr": "nebo bi im izgledalo drugačije"
+    },
+    {
+      "new": [
+        {
+          "sr": "da su znali, došli bi",
+          "ru": "если бы они знали, они бы пришли"
+        }
+      ],
+      "ru": "если бы люди жили тогда, небо выглядело бы для них совсем иначе",
+      "sr": "da su ljudi tada živeli, nebo bi im izgledalo sasvim drugačije"
+    },
+    {
+      "new": [
+        {
+          "sr": "ne brinite",
+          "ru": "не волнуйтесь"
+        }
+      ],
+      "ru": "не волнуйтесь, время есть",
+      "sr": "ne brinite, ima vremena"
+    },
+    {
+      "new": [
+        {
+          "sr": "otići",
+          "ru": "уйти"
+        },
+        {
+          "sr": "nigde ga nema",
+          "ru": "его нигде нет"
+        }
+      ],
+      "ru": "не волнуйтесь, время есть: никуда она не уйдёт",
+      "sr": "ne brinite, ima vremena: nigde neće otići"
+    }
+  ]
+}

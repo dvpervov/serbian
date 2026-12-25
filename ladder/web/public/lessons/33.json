@@ -1,0 +1,188 @@
+{
+  "text": {
+    "ru": "Я пошла к врачу, потому что у меня уже неделями болела голова. Он осмотрел меня и спросил, сколько я сплю, сколько пью воды и когда я последний раз была в отпуске. На последний вопрос я не смогла ответить. Вместо лекарства на бумаге он написал только одно слово: море.",
+    "sr": "Otišla sam kod doktora jer me je već nedeljama bolela glava. Pregledao me je i pitao koliko spavam, koliko pijem vode i kada sam poslednji put bila na odmoru. Na poslednje pitanje nisam umela da odgovorim. Umesto leka, na papir je napisao samo jednu reč: more."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "doktor",
+          "ru": "врач"
+        },
+        {
+          "sr": "otišla sam",
+          "ru": "я пошла"
+        },
+        {
+          "sr": "kod doktora",
+          "ru": "к врачу"
+        }
+      ],
+      "ru": "я пошла к врачу",
+      "sr": "otišla sam kod doktora"
+    },
+    {
+      "new": [
+        {
+          "sr": "glava",
+          "ru": "голова"
+        },
+        {
+          "sr": "bolela me je noga",
+          "ru": "у меня болела нога"
+        }
+      ],
+      "ru": "у меня болела голова",
+      "sr": "bolela me je glava"
+    },
+    {
+      "new": [
+        {
+          "sr": "nedeljama",
+          "ru": "неделями"
+        },
+        {
+          "sr": "već",
+          "ru": "уже"
+        }
+      ],
+      "ru": "у меня уже неделями болела голова",
+      "sr": "već nedeljama me je bolela glava"
+    },
+    {
+      "ru": "я пошла к врачу, потому что у меня уже неделями болела голова",
+      "sr": "otišla sam kod doktora jer me je već nedeljama bolela glava"
+    },
+    {
+      "new": [
+        {
+          "sr": "pijem",
+          "ru": "я пью"
+        },
+        {
+          "sr": "vode",
+          "ru": "воды"
+        }
+      ],
+      "ru": "сколько я пью воды?",
+      "sr": "koliko pijem vode?"
+    },
+    {
+      "new": [
+        {
+          "sr": "odmor",
+          "ru": "отпуск, отдых"
+        },
+        {
+          "sr": "na odmoru",
+          "ru": "в отпуске"
+        }
+      ],
+      "ru": "я была в отпуске",
+      "sr": "bila sam na odmoru"
+    },
+    {
+      "new": [
+        {
+          "sr": "kada sam otišla?",
+          "ru": "когда я ушла?"
+        },
+        {
+          "sr": "poslednji put",
+          "ru": "последний раз"
+        }
+      ],
+      "ru": "когда я последний раз была в отпуске?",
+      "sr": "kada sam poslednji put bila na odmoru?"
+    },
+    {
+      "new": [
+        {
+          "sr": "pregledao je",
+          "ru": "он осмотрел"
+        },
+        {
+          "sr": "spavam",
+          "ru": "я сплю"
+        }
+      ],
+      "ru": "он осмотрел меня и спросил",
+      "sr": "pregledao me je i pitao"
+    },
+    {
+      "ru": "он осмотрел меня и спросил, сколько я сплю, сколько пью воды и когда я последний раз была в отпуске",
+      "sr": "pregledao me je i pitao koliko spavam, koliko pijem vode i kada sam poslednji put bila na odmoru"
+    },
+    {
+      "new": [
+        {
+          "sr": "pitanje",
+          "ru": "вопрос"
+        },
+        {
+          "sr": "nisam umela",
+          "ru": "я не смогла, не умела"
+        },
+        {
+          "sr": "odgovorim",
+          "ru": "отвечу"
+        }
+      ],
+      "ru": "я не смогла ответить на вопрос",
+      "sr": "nisam umela da odgovorim na pitanje"
+    },
+    {
+      "new": [
+        {
+          "sr": "poslednje",
+          "ru": "последнее"
+        }
+      ],
+      "ru": "на последний вопрос я не смогла ответить",
+      "sr": "na poslednje pitanje nisam umela da odgovorim"
+    },
+    {
+      "new": [
+        {
+          "sr": "reč",
+          "ru": "слово"
+        },
+        {
+          "sr": "napisao je",
+          "ru": "он написал"
+        },
+        {
+          "sr": "jednu",
+          "ru": "одну, одно"
+        }
+      ],
+      "ru": "он написал только одно слово",
+      "sr": "napisao je samo jednu reč"
+    },
+    {
+      "new": [
+        {
+          "sr": "papir",
+          "ru": "бумага"
+        }
+      ],
+      "ru": "на бумаге он написал одно слово",
+      "sr": "na papir je napisao jednu reč"
+    },
+    {
+      "new": [
+        {
+          "sr": "lek",
+          "ru": "лекарство"
+        },
+        {
+          "sr": "leka",
+          "ru": "лекарства"
+        }
+      ],
+      "ru": "вместо лекарства на бумаге он написал только одно слово: море",
+      "sr": "umesto leka, na papir je napisao samo jednu reč: more"
+    }
+  ]
+}

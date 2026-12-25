@@ -1,0 +1,144 @@
+{
+  "text": {
+    "ru": "Мой отец каждую субботу ходит на рыбалку, но никогда не приносит рыбу. Однажды я пошла с ним, чтобы увидеть, в чём проблема. Он сел, забросил удочку и закрыл глаза. Тогда я поняла: он ходил не за рыбой, а за покоем.",
+    "sr": "Moj otac svake subote ide na pecanje, a nikad ne donese ribu. Jednom sam pošla s njim da vidim u čemu je problem. Seo je, zabacio štap i zatvorio oči. Tada sam shvatila: nije išao po ribu, nego po mir."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "otac",
+          "ru": "отец"
+        },
+        {
+          "sr": "pecanje",
+          "ru": "рыбалка"
+        }
+      ],
+      "ru": "отец ходит на рыбалку",
+      "sr": "otac ide na pecanje"
+    },
+    {
+      "new": [
+        {
+          "sr": "svake subote",
+          "ru": "каждую субботу"
+        }
+      ],
+      "ru": "мой отец каждую субботу ходит на рыбалку",
+      "sr": "moj otac svake subote ide na pecanje"
+    },
+    {
+      "new": [
+        {
+          "sr": "donese",
+          "ru": "приносит"
+        },
+        {
+          "sr": "riba",
+          "ru": "рыба"
+        },
+        {
+          "sr": "ribu",
+          "ru": "рыбу"
+        }
+      ],
+      "ru": "он никогда не приносит рыбу",
+      "sr": "nikad ne donese ribu"
+    },
+    {
+      "ru": "мой отец каждую субботу ходит на рыбалку, но никогда не приносит рыбу",
+      "sr": "moj otac svake subote ide na pecanje, a nikad ne donese ribu"
+    },
+    {
+      "new": [
+        {
+          "sr": "pošla sam",
+          "ru": "я пошла"
+        },
+        {
+          "sr": "s njim",
+          "ru": "с ним"
+        }
+      ],
+      "ru": "однажды я пошла с ним",
+      "sr": "jednom sam pošla s njim"
+    },
+    {
+      "new": [
+        {
+          "sr": "vidim",
+          "ru": "увижу"
+        }
+      ],
+      "ru": "однажды я пошла с ним, чтобы увидеть, в чём проблема",
+      "sr": "jednom sam pošla s njim da vidim u čemu je problem"
+    },
+    {
+      "new": [
+        {
+          "sr": "oči",
+          "ru": "глаза"
+        },
+        {
+          "sr": "zatvorio je",
+          "ru": "он закрыл"
+        }
+      ],
+      "ru": "он закрыл глаза",
+      "sr": "zatvorio je oči"
+    },
+    {
+      "new": [
+        {
+          "sr": "seo je",
+          "ru": "он сел"
+        },
+        {
+          "sr": "štap",
+          "ru": "удочка, палка"
+        },
+        {
+          "sr": "zabacio je",
+          "ru": "он забросил"
+        }
+      ],
+      "ru": "он забросил удочку",
+      "sr": "zabacio je štap"
+    },
+    {
+      "ru": "он сел, забросил удочку и закрыл глаза",
+      "sr": "seo je, zabacio štap i zatvorio oči"
+    },
+    {
+      "new": [
+        {
+          "sr": "išao je",
+          "ru": "он ходил"
+        }
+      ],
+      "ru": "он ходил за рыбой",
+      "sr": "išao je po ribu"
+    },
+    {
+      "new": [
+        {
+          "sr": "mir",
+          "ru": "покой, мир"
+        }
+      ],
+      "ru": "он ходил не за рыбой, а за покоем",
+      "sr": "nije išao po ribu, nego po mir"
+    },
+    {
+      "new": [
+        {
+          "sr": "shvatila sam",
+          "ru": "я поняла"
+        }
+      ],
+      "ru": "тогда я поняла: он ходил не за рыбой, а за покоем",
+      "sr": "tada sam shvatila: nije išao po ribu, nego po mir"
+    }
+  ]
+}

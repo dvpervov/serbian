@@ -1,0 +1,182 @@
+{
+  "text": {
+    "ru": "Я боюсь самолётов, хотя знаю, что это самый безопасный способ путешествовать. Каждый раз, когда мы взлетаем, я держусь за сиденье, как будто этим помогу пилоту. Как только мы приземлимся, я становлюсь самым смелым человеком на свете. До следующего полёта.",
+    "sr": "Plašim se aviona, iako znam da je to najsigurniji način da se putuje. Svaki put kad poletimo, držim se za sedište kao da ću time pomoći pilotu. Čim sletimo, postanem najhrabriji čovek na svetu. Do sledećeg leta."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "avion",
+          "ru": "самолёт"
+        },
+        {
+          "sr": "plašim se pasa",
+          "ru": "я боюсь собак"
+        },
+        {
+          "sr": "aviona",
+          "ru": "самолётов"
+        }
+      ],
+      "ru": "я боюсь самолётов",
+      "sr": "plašim se aviona"
+    },
+    {
+      "new": [
+        {
+          "sr": "najsigurniji",
+          "ru": "самый безопасный"
+        },
+        {
+          "sr": "to je način",
+          "ru": "это способ"
+        }
+      ],
+      "ru": "это самый безопасный способ",
+      "sr": "to je najsigurniji način"
+    },
+    {
+      "new": [
+        {
+          "sr": "putuje",
+          "ru": "он путешествует"
+        }
+      ],
+      "ru": "это самый безопасный способ путешествовать",
+      "sr": "to je najsigurniji način da se putuje"
+    },
+    {
+      "ru": "я боюсь самолётов, хотя знаю, что это самый безопасный способ путешествовать",
+      "sr": "plašim se aviona, iako znam da je to najsigurniji način da se putuje"
+    },
+    {
+      "new": [
+        {
+          "sr": "držim se",
+          "ru": "я держусь"
+        },
+        {
+          "sr": "sedište",
+          "ru": "сиденье"
+        }
+      ],
+      "ru": "я держусь за сиденье",
+      "sr": "držim se za sedište"
+    },
+    {
+      "new": [
+        {
+          "sr": "pomoći",
+          "ru": "помочь"
+        },
+        {
+          "sr": "sutra ću doći",
+          "ru": "завтра я приду"
+        },
+        {
+          "sr": "pilot",
+          "ru": "пилот"
+        },
+        {
+          "sr": "pilotu",
+          "ru": "пилоту"
+        }
+      ],
+      "ru": "завтра я помогу пилоту",
+      "sr": "sutra ću pomoći pilotu"
+    },
+    {
+      "new": [
+        {
+          "sr": "time",
+          "ru": "этим"
+        }
+      ],
+      "ru": "я держусь за сиденье, как будто этим помогу пилоту",
+      "sr": "držim se za sedište kao da ću time pomoći pilotu"
+    },
+    {
+      "new": [
+        {
+          "sr": "poletimo",
+          "ru": "мы взлетаем"
+        },
+        {
+          "sr": "svaki put kad …",
+          "ru": "каждый раз, когда …"
+        },
+        {
+          "sr": "svaki put kad putuje, plaši se",
+          "ru": "каждый раз, когда он путешествует, он боится"
+        }
+      ],
+      "ru": "каждый раз, когда мы взлетаем, я держусь за сиденье, как будто этим помогу пилоту",
+      "sr": "svaki put kad poletimo, držim se za sedište kao da ću time pomoći pilotu"
+    },
+    {
+      "new": [
+        {
+          "sr": "hrabar čovek",
+          "ru": "смелый человек"
+        },
+        {
+          "sr": "najhrabriji",
+          "ru": "самый смелый"
+        },
+        {
+          "sr": "postanem",
+          "ru": "я становлюсь"
+        }
+      ],
+      "ru": "я становлюсь самым смелым человеком",
+      "sr": "postanem najhrabriji čovek"
+    },
+    {
+      "new": [
+        {
+          "sr": "sletimo",
+          "ru": "мы приземлимся"
+        },
+        {
+          "sr": "čim …, …",
+          "ru": "как только …, …"
+        },
+        {
+          "sr": "čim dođem, zovem te",
+          "ru": "как только приеду, звоню тебе"
+        }
+      ],
+      "ru": "как только мы приземлимся, я помогу пилоту",
+      "sr": "čim sletimo, pomoći ću pilotu"
+    },
+    {
+      "new": [
+        {
+          "sr": "svet",
+          "ru": "мир, свет"
+        },
+        {
+          "sr": "na svetu",
+          "ru": "на свете"
+        }
+      ],
+      "ru": "как только мы приземлимся, я становлюсь самым смелым человеком на свете",
+      "sr": "čim sletimo, postanem najhrabriji čovek na svetu"
+    },
+    {
+      "new": [
+        {
+          "sr": "leta",
+          "ru": "полёта"
+        },
+        {
+          "sr": "sledećeg dana",
+          "ru": "на следующий день"
+        }
+      ],
+      "ru": "до следующего полёта",
+      "sr": "do sledećeg leta"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "text": {
+    "ru": "Вороны запоминают лица. Если кто-то их обидит, они узнают его и через несколько лет, даже если он сменит одежду. Что ещё хуже, они расскажут об этом и другим. Поэтому умнее быть с ними вежливым.",
+    "sr": "Vrane pamte lica. Ako ih neko povredi, prepoznaće ga i posle nekoliko godina, čak i ako promeni odeću. Što je još gore, ispričaće to i drugima. Zato je pametnije biti ljubazan prema njima."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "vrane",
+          "ru": "вороны"
+        },
+        {
+          "sr": "lice",
+          "ru": "лицо"
+        },
+        {
+          "sr": "lica",
+          "ru": "лица"
+        },
+        {
+          "sr": "pamte",
+          "ru": "запоминают"
+        }
+      ],
+      "ru": "вороны запоминают лица",
+      "sr": "vrane pamte lica"
+    },
+    {
+      "new": [
+        {
+          "sr": "prepoznaće",
+          "ru": "они узнают"
+        }
+      ],
+      "ru": "они узнают его",
+      "sr": "prepoznaće ga"
+    },
+    {
+      "new": [
+        {
+          "sr": "godina",
+          "ru": "год"
+        },
+        {
+          "sr": "nekoliko godina",
+          "ru": "несколько лет"
+        }
+      ],
+      "ru": "они узнают его через несколько лет",
+      "sr": "prepoznaće ga posle nekoliko godina"
+    },
+    {
+      "new": [
+        {
+          "sr": "neko",
+          "ru": "кто-то"
+        },
+        {
+          "sr": "povredi",
+          "ru": "обидит, ранит"
+        },
+        {
+          "sr": "ako ih neko vidi",
+          "ru": "если их кто-то увидит"
+        }
+      ],
+      "ru": "если кто-то их обидит, они узнают его",
+      "sr": "ako ih neko povredi, prepoznaće ga"
+    },
+    {
+      "new": [
+        {
+          "sr": "odeća",
+          "ru": "одежда"
+        },
+        {
+          "sr": "promeni odeću",
+          "ru": "сменит одежду"
+        },
+        {
+          "sr": "čak i ako …",
+          "ru": "даже если …"
+        },
+        {
+          "sr": "čak i ako pada kiša",
+          "ru": "даже если идёт дождь"
+        }
+      ],
+      "ru": "они узнают его, даже если он сменит одежду",
+      "sr": "prepoznaće ga, čak i ako promeni odeću"
+    },
+    {
+      "ru": "если кто-то их обидит, они узнают его и через несколько лет, даже если он сменит одежду",
+      "sr": "ako ih neko povredi, prepoznaće ga i posle nekoliko godina, čak i ako promeni odeću"
+    },
+    {
+      "new": [
+        {
+          "sr": "ispričaće",
+          "ru": "они расскажут"
+        }
+      ],
+      "ru": "они расскажут об этом другим",
+      "sr": "ispričaće to drugima"
+    },
+    {
+      "new": [
+        {
+          "sr": "gore",
+          "ru": "хуже"
+        },
+        {
+          "sr": "što je još bolje",
+          "ru": "что ещё лучше"
+        }
+      ],
+      "ru": "что ещё хуже, они расскажут об этом и другим",
+      "sr": "što je još gore, ispričaće to i drugima"
+    },
+    {
+      "new": [
+        {
+          "sr": "ljubazan",
+          "ru": "вежливый"
+        },
+        {
+          "sr": "prema njima",
+          "ru": "с ними, к ним"
+        }
+      ],
+      "ru": "быть с ними вежливым",
+      "sr": "biti ljubazan prema njima"
+    },
+    {
+      "new": [
+        {
+          "sr": "pametnije",
+          "ru": "умнее"
+        }
+      ],
+      "ru": "умнее быть вежливым",
+      "sr": "pametnije je biti ljubazan"
+    },
+    {
+      "ru": "поэтому умнее быть с ними вежливым",
+      "sr": "zato je pametnije biti ljubazan prema njima"
+    }
+  ]
+}

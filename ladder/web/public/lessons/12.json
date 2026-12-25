@@ -1,0 +1,172 @@
+{
+  "text": {
+    "ru": "Сегодня утром выпало столько снега, что мы еле открыли дверь. Школы не работают, магазины закрыты, а на улице ни одной машины. Нам бы злиться, но все на улице, как будто праздник. Надеюсь, до завтра он не растает.",
+    "sr": "Jutros je palo toliko snega da smo jedva otvorili vrata. Škole ne rade, prodavnice su zatvorene, a na ulici nema nijednog auta. Trebalo bi da budemo ljuti, ali svi su napolju, kao da je praznik. Nadam se da se neće otopiti do sutra."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "otvorili smo",
+          "ru": "мы открыли"
+        },
+        {
+          "sr": "vrata",
+          "ru": "дверь"
+        },
+        {
+          "sr": "jedva smo stigli",
+          "ru": "мы еле успели"
+        }
+      ],
+      "ru": "мы еле открыли дверь",
+      "sr": "jedva smo otvorili vrata"
+    },
+    {
+      "new": [
+        {
+          "sr": "sneg",
+          "ru": "снег"
+        },
+        {
+          "sr": "palo je snega",
+          "ru": "выпало снега"
+        }
+      ],
+      "ru": "выпало столько снега!",
+      "sr": "palo je toliko snega!"
+    },
+    {
+      "new": [
+        {
+          "sr": "jutros",
+          "ru": "сегодня утром"
+        }
+      ],
+      "ru": "сегодня утром выпало столько снега!",
+      "sr": "jutros je palo toliko snega!"
+    },
+    {
+      "ru": "сегодня утром выпало столько снега, что мы еле открыли дверь",
+      "sr": "jutros je palo toliko snega da smo jedva otvorili vrata"
+    },
+    {
+      "new": [
+        {
+          "sr": "škole",
+          "ru": "школы"
+        },
+        {
+          "sr": "prodavnice",
+          "ru": "магазины"
+        },
+        {
+          "sr": "zatvorene su",
+          "ru": "они закрыты"
+        }
+      ],
+      "ru": "школы не работают, магазины закрыты",
+      "sr": "škole ne rade, prodavnice su zatvorene"
+    },
+    {
+      "new": [
+        {
+          "sr": "auto",
+          "ru": "машина"
+        },
+        {
+          "sr": "nema auta",
+          "ru": "нет машины"
+        },
+        {
+          "sr": "nijednog",
+          "ru": "ни одного"
+        },
+        {
+          "sr": "na ulici",
+          "ru": "на улице"
+        }
+      ],
+      "ru": "на улице ни одной машины",
+      "sr": "na ulici nema nijednog auta"
+    },
+    {
+      "ru": "школы не работают, магазины закрыты, а на улице ни одной машины",
+      "sr": "škole ne rade, prodavnice su zatvorene, a na ulici nema nijednog auta"
+    },
+    {
+      "new": [
+        {
+          "sr": "napolju",
+          "ru": "на улице, снаружи"
+        }
+      ],
+      "ru": "все на улице",
+      "sr": "svi su napolju"
+    },
+    {
+      "new": [
+        {
+          "sr": "praznik",
+          "ru": "праздник"
+        },
+        {
+          "sr": "kao da …",
+          "ru": "как будто …"
+        },
+        {
+          "sr": "smeje se kao da zna",
+          "ru": "он смеётся, как будто знает"
+        }
+      ],
+      "ru": "все на улице, как будто праздник",
+      "sr": "svi su napolju, kao da je praznik"
+    },
+    {
+      "new": [
+        {
+          "sr": "ljuti",
+          "ru": "злые"
+        },
+        {
+          "sr": "budemo",
+          "ru": "будем"
+        },
+        {
+          "sr": "trebalo bi da idemo",
+          "ru": "нам бы пойти"
+        }
+      ],
+      "ru": "нам бы злиться",
+      "sr": "trebalo bi da budemo ljuti"
+    },
+    {
+      "ru": "нам бы злиться, но все на улице, как будто праздник",
+      "sr": "trebalo bi da budemo ljuti, ali svi su napolju, kao da je praznik"
+    },
+    {
+      "new": [
+        {
+          "sr": "otopiti se",
+          "ru": "растаять"
+        },
+        {
+          "sr": "neće se otvoriti",
+          "ru": "он не откроется"
+        }
+      ],
+      "ru": "он не растает",
+      "sr": "neće se otopiti"
+    },
+    {
+      "new": [
+        {
+          "sr": "nadam se",
+          "ru": "надеюсь"
+        }
+      ],
+      "ru": "надеюсь, до завтра он не растает",
+      "sr": "nadam se da se neće otopiti do sutra"
+    }
+  ]
+}

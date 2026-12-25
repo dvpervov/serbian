@@ -1,0 +1,140 @@
+{
+  "text": {
+    "ru": "Бабушка каждый год на праздник дарила мне носки. В детстве я была разочарована, а теперь, когда её больше нет, я храню одну пару, которую никогда не надевала. Этой зимой было ужасно холодно, поэтому я всё-таки их достала. В одном была бумажка: «Я знала, что однажды ты их наденешь».",
+    "sr": "Baka mi je svake godine za praznik poklanjala čarape. Kao dete sam bila razočarana, a sad kad je više nema, čuvam jedan par koji nikad nisam obula. Ove zime je bilo strašno hladno, pa sam ih ipak izvadila. U jednoj je bio papirić: „Znala sam da ćeš ih jednom obuti.“"
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "baka",
+          "ru": "бабушка"
+        },
+        {
+          "sr": "čarape",
+          "ru": "носки"
+        },
+        {
+          "sr": "poklanjala je",
+          "ru": "она дарила"
+        }
+      ],
+      "ru": "бабушка дарила мне носки",
+      "sr": "baka mi je poklanjala čarape"
+    },
+    {
+      "ru": "бабушка каждый год на праздник дарила мне носки",
+      "sr": "baka mi je svake godine za praznik poklanjala čarape"
+    },
+    {
+      "new": [
+        {
+          "sr": "kao dete",
+          "ru": "в детстве"
+        },
+        {
+          "sr": "razočarana",
+          "ru": "разочарована"
+        }
+      ],
+      "ru": "в детстве я была разочарована",
+      "sr": "kao dete sam bila razočarana"
+    },
+    {
+      "new": [
+        {
+          "sr": "par",
+          "ru": "пара"
+        },
+        {
+          "sr": "čuvam",
+          "ru": "я храню"
+        },
+        {
+          "sr": "papirić",
+          "ru": "бумажка"
+        }
+      ],
+      "ru": "я храню одну пару",
+      "sr": "čuvam jedan par"
+    },
+    {
+      "new": [
+        {
+          "sr": "obula sam",
+          "ru": "я надела (на ноги)"
+        }
+      ],
+      "ru": "я храню одну пару, которую никогда не надевала",
+      "sr": "čuvam jedan par koji nikad nisam obula"
+    },
+    {
+      "new": [
+        {
+          "sr": "više je nema",
+          "ru": "её больше нет"
+        }
+      ],
+      "ru": "в детстве я была разочарована, а теперь, когда её больше нет, я храню одну пару, которую никогда не надевала",
+      "sr": "kao dete sam bila razočarana, a sad kad je više nema, čuvam jedan par koji nikad nisam obula"
+    },
+    {
+      "new": [
+        {
+          "sr": "hladno",
+          "ru": "холодно"
+        },
+        {
+          "sr": "strašno",
+          "ru": "ужасно"
+        }
+      ],
+      "ru": "было ужасно холодно",
+      "sr": "bilo je strašno hladno"
+    },
+    {
+      "new": [
+        {
+          "sr": "ove godine je bilo dobro",
+          "ru": "в этом году было хорошо"
+        }
+      ],
+      "ru": "этой зимой было ужасно холодно",
+      "sr": "ove zime je bilo strašno hladno"
+    },
+    {
+      "new": [
+        {
+          "sr": "izvadila sam",
+          "ru": "я достала"
+        }
+      ],
+      "ru": "этой зимой было ужасно холодно, поэтому я всё-таки их достала",
+      "sr": "ove zime je bilo strašno hladno, pa sam ih ipak izvadila"
+    },
+    {
+      "new": [
+        {
+          "sr": "u jednoj",
+          "ru": "в одной"
+        }
+      ],
+      "ru": "в одном была бумажка",
+      "sr": "u jednoj je bio papirić"
+    },
+    {
+      "new": [
+        {
+          "sr": "obuti",
+          "ru": "надеть (на ноги)"
+        }
+      ],
+      "ru": "однажды ты их наденешь",
+      "sr": "jednom ćeš ih obuti"
+    },
+    {
+      "ru": "в одном была бумажка: я знала, что однажды ты их наденешь",
+      "sr": "u jednoj je bio papirić: znala sam da ćeš ih jednom obuti"
+    }
+  ]
+}

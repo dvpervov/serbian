@@ -1,0 +1,170 @@
+{
+  "text": {
+    "ru": "Когда я приехал в эту страну, я не понимал почти ничего. В магазине я показывал пальцем, а людям только улыбался. Постепенно слова начали соединяться, как части картины. Вчера вечером я впервые рассказал шутку на этом языке, и все засмеялись. Не знаю, над шуткой или надо мной.",
+    "sr": "Kad sam došao u ovu zemlju, nisam razumeo skoro ništa. U prodavnici sam pokazivao prstom, a ljudima sam se samo smešio. Polako su reči počele da se spajaju, kao delovi slike. Sinoć sam prvi put ispričao šalu na ovom jeziku i svi su se nasmejali. Ne znam da li šali ili meni."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "razumeo sam",
+          "ru": "я понимал"
+        }
+      ],
+      "ru": "я не понимал почти ничего",
+      "sr": "nisam razumeo skoro ništa"
+    },
+    {
+      "new": [
+        {
+          "sr": "u ovu",
+          "ru": "в эту"
+        },
+        {
+          "sr": "zemlju",
+          "ru": "страну"
+        }
+      ],
+      "ru": "я приехал в эту страну",
+      "sr": "došao sam u ovu zemlju"
+    },
+    {
+      "ru": "когда я приехал в эту страну, я не понимал почти ничего",
+      "sr": "kad sam došao u ovu zemlju, nisam razumeo skoro ništa"
+    },
+    {
+      "new": [
+        {
+          "sr": "prst",
+          "ru": "палец"
+        },
+        {
+          "sr": "pokazivao sam",
+          "ru": "я показывал"
+        },
+        {
+          "sr": "prstom",
+          "ru": "пальцем"
+        }
+      ],
+      "ru": "я показывал пальцем",
+      "sr": "pokazivao sam prstom"
+    },
+    {
+      "new": [
+        {
+          "sr": "u prodavnici",
+          "ru": "в магазине"
+        }
+      ],
+      "ru": "в магазине я показывал пальцем",
+      "sr": "u prodavnici sam pokazivao prstom"
+    },
+    {
+      "new": [
+        {
+          "sr": "smešio sam se",
+          "ru": "я улыбался"
+        },
+        {
+          "sr": "ljudima",
+          "ru": "людям"
+        }
+      ],
+      "ru": "я только улыбался людям",
+      "sr": "samo sam se smešio ljudima"
+    },
+    {
+      "ru": "в магазине я показывал пальцем, а людям только улыбался",
+      "sr": "u prodavnici sam pokazivao prstom, a ljudima sam se samo smešio"
+    },
+    {
+      "new": [
+        {
+          "sr": "reči",
+          "ru": "слова"
+        },
+        {
+          "sr": "spajaju se",
+          "ru": "они соединяются"
+        },
+        {
+          "sr": "počele su",
+          "ru": "они начали"
+        }
+      ],
+      "ru": "слова начали соединяться",
+      "sr": "reči su počele da se spajaju"
+    },
+    {
+      "new": [
+        {
+          "sr": "slike",
+          "ru": "картины"
+        },
+        {
+          "sr": "delovi",
+          "ru": "части"
+        }
+      ],
+      "ru": "постепенно слова начали соединяться, как части картины",
+      "sr": "polako su reči počele da se spajaju, kao delovi slike"
+    },
+    {
+      "new": [
+        {
+          "sr": "ispričao sam",
+          "ru": "я рассказал"
+        },
+        {
+          "sr": "šalu",
+          "ru": "шутку"
+        }
+      ],
+      "ru": "я впервые рассказал шутку",
+      "sr": "prvi put sam ispričao šalu"
+    },
+    {
+      "new": [
+        {
+          "sr": "jezik",
+          "ru": "язык"
+        },
+        {
+          "sr": "na ovom",
+          "ru": "на этом"
+        },
+        {
+          "sr": "jeziku",
+          "ru": "языке"
+        }
+      ],
+      "ru": "вчера вечером я впервые рассказал шутку на этом языке",
+      "sr": "sinoć sam prvi put ispričao šalu na ovom jeziku"
+    },
+    {
+      "new": [
+        {
+          "sr": "nasmejali su se",
+          "ru": "они засмеялись"
+        }
+      ],
+      "ru": "вчера вечером я впервые рассказал шутку на этом языке, и все засмеялись",
+      "sr": "sinoć sam prvi put ispričao šalu na ovom jeziku i svi su se nasmejali"
+    },
+    {
+      "new": [
+        {
+          "sr": "da li danas ili sutra",
+          "ru": "сегодня или завтра"
+        },
+        {
+          "sr": "šali",
+          "ru": "шутке, над шуткой"
+        }
+      ],
+      "ru": "не знаю, над шуткой или надо мной",
+      "sr": "ne znam da li šali ili meni"
+    }
+  ]
+}

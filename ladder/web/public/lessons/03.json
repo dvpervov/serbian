@@ -1,0 +1,162 @@
+{
+  "text": {
+    "ru": "«Кофе будешь?» «Буду, но только на полчаса, у меня дела». «Хорошо, увидимся через десять минут». Мы просидели до полуночи, а дела меня всё ещё ждут.",
+    "sr": "„Jesi za kafu?“ „Jesam, ali samo na pola sata, imam posla.“ „Važi, vidimo se za deset minuta.“ Sedeli smo do ponoći, a posao me još čeka."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "jesi za …?",
+          "ru": "будешь …?"
+        },
+        {
+          "sr": "jesi za pivo?",
+          "ru": "пиво будешь?"
+        },
+        {
+          "sr": "kafu",
+          "ru": "кофе"
+        }
+      ],
+      "ru": "кофе будешь?",
+      "sr": "jesi za kafu?"
+    },
+    {
+      "new": [
+        {
+          "sr": "pola sata",
+          "ru": "полчаса"
+        },
+        {
+          "sr": "na pola sata",
+          "ru": "на полчаса"
+        },
+        {
+          "sr": "samo",
+          "ru": "только"
+        }
+      ],
+      "ru": "только на полчаса",
+      "sr": "samo na pola sata"
+    },
+    {
+      "new": [
+        {
+          "sr": "jesam",
+          "ru": "буду"
+        },
+        {
+          "sr": "…, ali …",
+          "ru": "…, но …"
+        },
+        {
+          "sr": "dobro, ali skupo",
+          "ru": "хорошо, но дорого"
+        }
+      ],
+      "ru": "буду, но только на полчаса",
+      "sr": "jesam, ali samo na pola sata"
+    },
+    {
+      "new": [
+        {
+          "sr": "posao",
+          "ru": "работа, дела"
+        },
+        {
+          "sr": "imam posla",
+          "ru": "у меня дела"
+        }
+      ],
+      "ru": "буду, но у меня дела",
+      "sr": "jesam, ali imam posla"
+    },
+    {
+      "ru": "буду, но только на полчаса, у меня дела",
+      "sr": "jesam, ali samo na pola sata, imam posla"
+    },
+    {
+      "new": [
+        {
+          "sr": "vidimo se",
+          "ru": "увидимся"
+        },
+        {
+          "sr": "deset minuta",
+          "ru": "десять минут"
+        },
+        {
+          "sr": "za deset minuta",
+          "ru": "через десять минут"
+        }
+      ],
+      "ru": "увидимся через десять минут",
+      "sr": "vidimo se za deset minuta"
+    },
+    {
+      "new": [
+        {
+          "sr": "važi",
+          "ru": "хорошо, договорились"
+        }
+      ],
+      "ru": "хорошо, увидимся через полчаса",
+      "sr": "važi, vidimo se za pola sata"
+    },
+    {
+      "ru": "хорошо, увидимся через десять минут",
+      "sr": "važi, vidimo se za deset minuta"
+    },
+    {
+      "new": [
+        {
+          "sr": "sedeli smo",
+          "ru": "мы просидели"
+        },
+        {
+          "sr": "ponoć",
+          "ru": "полночь"
+        },
+        {
+          "sr": "do ponoći",
+          "ru": "до полуночи"
+        }
+      ],
+      "ru": "мы просидели до полуночи",
+      "sr": "sedeli smo do ponoći"
+    },
+    {
+      "new": [
+        {
+          "sr": "čeka me",
+          "ru": "ждёт меня"
+        },
+        {
+          "sr": "on me još čeka",
+          "ru": "он меня всё ещё ждёт"
+        }
+      ],
+      "ru": "дела меня всё ещё ждут",
+      "sr": "posao me još čeka"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, a …",
+          "ru": "…, а …"
+        },
+        {
+          "sr": "on radi, a ja čekam",
+          "ru": "он работает, а я жду"
+        }
+      ],
+      "ru": "у меня дела, а он меня ждёт",
+      "sr": "imam posla, a on me čeka"
+    },
+    {
+      "ru": "мы просидели до полуночи, а дела меня всё ещё ждут",
+      "sr": "sedeli smo do ponoći, a posao me još čeka"
+    }
+  ]
+}

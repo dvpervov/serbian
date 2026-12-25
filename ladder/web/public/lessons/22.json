@@ -1,0 +1,142 @@
+{
+  "text": {
+    "ru": "У осьминога три сердца и голубая кровь. Когда он плывёт, одно сердце перестаёт биться, так что он быстро устаёт. Поэтому он охотнее ходит по дну, чем плавает. Он умеет открыть банку, даже изнутри.",
+    "sr": "Hobotnica ima tri srca i plavu krv. Kad pliva, jedno srce prestane da kuca, pa se brzo umori. Zato radije hoda po dnu nego što pliva. Ume da otvori teglu, čak i iznutra."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "hobotnica",
+          "ru": "осьминог"
+        },
+        {
+          "sr": "srce",
+          "ru": "сердце"
+        },
+        {
+          "sr": "ima dva srca",
+          "ru": "у него два сердца"
+        }
+      ],
+      "ru": "у осьминога три сердца",
+      "sr": "hobotnica ima tri srca"
+    },
+    {
+      "new": [
+        {
+          "sr": "krv",
+          "ru": "кровь"
+        },
+        {
+          "sr": "plava",
+          "ru": "голубая"
+        },
+        {
+          "sr": "plavu",
+          "ru": "голубую"
+        }
+      ],
+      "ru": "у осьминога голубая кровь",
+      "sr": "hobotnica ima plavu krv"
+    },
+    {
+      "ru": "у осьминога три сердца и голубая кровь",
+      "sr": "hobotnica ima tri srca i plavu krv"
+    },
+    {
+      "new": [
+        {
+          "sr": "kuca",
+          "ru": "бьётся"
+        }
+      ],
+      "ru": "одно сердце перестаёт биться",
+      "sr": "jedno srce prestane da kuca"
+    },
+    {
+      "new": [
+        {
+          "sr": "umori se",
+          "ru": "он устаёт"
+        },
+        {
+          "sr": "brzo",
+          "ru": "быстро"
+        }
+      ],
+      "ru": "он быстро устаёт",
+      "sr": "on se brzo umori"
+    },
+    {
+      "new": [
+        {
+          "sr": "pliva",
+          "ru": "плавает, плывёт"
+        }
+      ],
+      "ru": "когда он плывёт, одно сердце перестаёт биться, так что он быстро устаёт",
+      "sr": "kad pliva, jedno srce prestane da kuca, pa se brzo umori"
+    },
+    {
+      "new": [
+        {
+          "sr": "hoda",
+          "ru": "ходит"
+        },
+        {
+          "sr": "dno",
+          "ru": "дно"
+        },
+        {
+          "sr": "po dnu",
+          "ru": "по дну"
+        }
+      ],
+      "ru": "он ходит по дну",
+      "sr": "hoda po dnu"
+    },
+    {
+      "new": [
+        {
+          "sr": "radije …, nego što …",
+          "ru": "охотнее …, чем …"
+        },
+        {
+          "sr": "radije spava nego što radi",
+          "ru": "он охотнее спит, чем работает"
+        }
+      ],
+      "ru": "он охотнее ходит, чем плавает",
+      "sr": "radije hoda nego što pliva"
+    },
+    {
+      "ru": "поэтому он охотнее ходит по дну, чем плавает",
+      "sr": "zato radije hoda po dnu nego što pliva"
+    },
+    {
+      "new": [
+        {
+          "sr": "otvori",
+          "ru": "откроет"
+        },
+        {
+          "sr": "ume da pliva",
+          "ru": "он умеет плавать"
+        }
+      ],
+      "ru": "он умеет открыть банку",
+      "sr": "ume da otvori teglu"
+    },
+    {
+      "new": [
+        {
+          "sr": "iznutra",
+          "ru": "изнутри"
+        }
+      ],
+      "ru": "он умеет открыть банку, даже изнутри",
+      "sr": "ume da otvori teglu, čak i iznutra"
+    }
+  ]
+}

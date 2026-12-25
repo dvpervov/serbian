@@ -1,0 +1,168 @@
+{
+  "text": {
+    "ru": "На свадьбе моей сестры посреди первой песни пропало электричество. Все остановились, а потом кто-то начал петь. Через минуту пел весь зал, а молодожёны танцевали под светом телефонов. Когда электричество дали, никто не хотел включать музыку.",
+    "sr": "Na svadbi moje sestre nestalo je struje usred prve pesme. Svi su stali, a onda je neko počeo da peva. Za minut je pevala cela sala, a mladenci su plesali pod svetlom telefona. Kad je struja došla, niko nije želeo da pusti muziku."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "struja",
+          "ru": "электричество"
+        },
+        {
+          "sr": "nema struje",
+          "ru": "нет электричества"
+        },
+        {
+          "sr": "nestalo je",
+          "ru": "пропало"
+        }
+      ],
+      "ru": "пропало электричество",
+      "sr": "nestalo je struje"
+    },
+    {
+      "new": [
+        {
+          "sr": "svadba",
+          "ru": "свадьба"
+        },
+        {
+          "sr": "sestra",
+          "ru": "сестра"
+        },
+        {
+          "sr": "na svadbi",
+          "ru": "на свадьбе"
+        },
+        {
+          "sr": "moje sestre",
+          "ru": "моей сестры"
+        }
+      ],
+      "ru": "на свадьбе моей сестры пропало электричество",
+      "sr": "na svadbi moje sestre nestalo je struje"
+    },
+    {
+      "new": [
+        {
+          "sr": "prve pesme",
+          "ru": "первой песни"
+        },
+        {
+          "sr": "usred noći",
+          "ru": "посреди ночи"
+        }
+      ],
+      "ru": "на свадьбе моей сестры посреди первой песни пропало электричество",
+      "sr": "na svadbi moje sestre nestalo je struje usred prve pesme"
+    },
+    {
+      "new": [
+        {
+          "sr": "stali su",
+          "ru": "они остановились"
+        }
+      ],
+      "ru": "все остановились",
+      "sr": "svi su stali"
+    },
+    {
+      "new": [
+        {
+          "sr": "počeo je",
+          "ru": "он начал"
+        },
+        {
+          "sr": "peva",
+          "ru": "он поёт"
+        }
+      ],
+      "ru": "кто-то начал петь",
+      "sr": "neko je počeo da peva"
+    },
+    {
+      "ru": "все остановились, а потом кто-то начал петь",
+      "sr": "svi su stali, a onda je neko počeo da peva"
+    },
+    {
+      "new": [
+        {
+          "sr": "sala",
+          "ru": "зал"
+        },
+        {
+          "sr": "pevala je",
+          "ru": "она пела"
+        }
+      ],
+      "ru": "пел весь зал",
+      "sr": "pevala je cela sala"
+    },
+    {
+      "new": [
+        {
+          "sr": "minut",
+          "ru": "минута"
+        }
+      ],
+      "ru": "через минуту пел весь зал",
+      "sr": "za minut je pevala cela sala"
+    },
+    {
+      "new": [
+        {
+          "sr": "mladenci",
+          "ru": "молодожёны"
+        },
+        {
+          "sr": "plesali su",
+          "ru": "они танцевали"
+        }
+      ],
+      "ru": "молодожёны танцевали",
+      "sr": "mladenci su plesali"
+    },
+    {
+      "new": [
+        {
+          "sr": "pod svetlom",
+          "ru": "под светом"
+        }
+      ],
+      "ru": "молодожёны танцевали под светом телефонов",
+      "sr": "mladenci su plesali pod svetlom telefona"
+    },
+    {
+      "ru": "через минуту пел весь зал, а молодожёны танцевали под светом телефонов",
+      "sr": "za minut je pevala cela sala, a mladenci su plesali pod svetlom telefona"
+    },
+    {
+      "new": [
+        {
+          "sr": "muzika",
+          "ru": "музыка"
+        },
+        {
+          "sr": "muziku",
+          "ru": "музыку"
+        },
+        {
+          "sr": "pusti",
+          "ru": "включит"
+        },
+        {
+          "sr": "želeo je",
+          "ru": "он хотел"
+        }
+      ],
+      "ru": "он хотел включить музыку",
+      "sr": "želeo je da pusti muziku"
+    },
+    {
+      "ru": "когда электричество дали, никто не хотел включать музыку",
+      "sr": "kad je struja došla, niko nije želeo da pusti muziku"
+    }
+  ]
+}

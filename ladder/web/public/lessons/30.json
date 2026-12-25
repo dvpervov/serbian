@@ -1,0 +1,162 @@
+{
+  "text": {
+    "ru": "Сосед над нами каждый вечер играет на пианино. Вначале он играл ужасно, всегда одну и ту же песню и всегда с одной и той же ошибкой. На прошлой неделе он впервые сыграл её до конца без ошибки. Весь дом аплодировал через стену.",
+    "sr": "Komšija iznad nas svako veče svira klavir. U početku je svirao užasno, uvek istu pesmu i uvek sa istom greškom. Prošle nedelje ju je prvi put odsvirao do kraja bez greške. Cela zgrada je aplaudirala kroz zid."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "svira",
+          "ru": "играет"
+        },
+        {
+          "sr": "klavir",
+          "ru": "пианино"
+        }
+      ],
+      "ru": "сосед играет на пианино",
+      "sr": "komšija svira klavir"
+    },
+    {
+      "new": [
+        {
+          "sr": "iznad nas",
+          "ru": "над нами"
+        },
+        {
+          "sr": "veče",
+          "ru": "вечер"
+        }
+      ],
+      "ru": "сосед над нами каждый вечер играет на пианино",
+      "sr": "komšija iznad nas svako veče svira klavir"
+    },
+    {
+      "new": [
+        {
+          "sr": "svirao je",
+          "ru": "он играл"
+        },
+        {
+          "sr": "užasno",
+          "ru": "ужасно"
+        }
+      ],
+      "ru": "он играл ужасно",
+      "sr": "svirao je užasno"
+    },
+    {
+      "new": [
+        {
+          "sr": "početak",
+          "ru": "начало"
+        },
+        {
+          "sr": "u početku",
+          "ru": "вначале"
+        }
+      ],
+      "ru": "вначале он играл ужасно",
+      "sr": "u početku je svirao užasno"
+    },
+    {
+      "new": [
+        {
+          "sr": "pesma",
+          "ru": "песня"
+        },
+        {
+          "sr": "pesmu",
+          "ru": "песню"
+        }
+      ],
+      "ru": "он всегда играет одну и ту же песню",
+      "sr": "uvek svira istu pesmu"
+    },
+    {
+      "new": [
+        {
+          "sr": "greška",
+          "ru": "ошибка"
+        },
+        {
+          "sr": "sa greškom",
+          "ru": "с ошибкой"
+        },
+        {
+          "sr": "istom",
+          "ru": "той же"
+        }
+      ],
+      "ru": "он играет с одной и той же ошибкой",
+      "sr": "svira sa istom greškom"
+    },
+    {
+      "ru": "вначале он играл ужасно, всегда одну и ту же песню и всегда с одной и той же ошибкой",
+      "sr": "u početku je svirao užasno, uvek istu pesmu i uvek sa istom greškom"
+    },
+    {
+      "new": [
+        {
+          "sr": "odsvirao je",
+          "ru": "он сыграл"
+        },
+        {
+          "sr": "do kraja",
+          "ru": "до конца"
+        }
+      ],
+      "ru": "он сыграл песню до конца",
+      "sr": "odsvirao je pesmu do kraja"
+    },
+    {
+      "new": [
+        {
+          "sr": "bez greške",
+          "ru": "без ошибки"
+        }
+      ],
+      "ru": "он впервые сыграл песню без ошибки",
+      "sr": "prvi put je odsvirao pesmu bez greške"
+    },
+    {
+      "new": [
+        {
+          "sr": "juče ju je čekao",
+          "ru": "вчера он её ждал"
+        },
+        {
+          "sr": "prošle nedelje",
+          "ru": "на прошлой неделе"
+        }
+      ],
+      "ru": "на прошлой неделе он впервые сыграл её до конца без ошибки",
+      "sr": "prošle nedelje ju je prvi put odsvirao do kraja bez greške"
+    },
+    {
+      "new": [
+        {
+          "sr": "cela",
+          "ru": "весь, вся"
+        },
+        {
+          "sr": "aplaudirala je",
+          "ru": "она аплодировала"
+        }
+      ],
+      "ru": "весь дом аплодировал",
+      "sr": "cela zgrada je aplaudirala"
+    },
+    {
+      "new": [
+        {
+          "sr": "zid",
+          "ru": "стена"
+        }
+      ],
+      "ru": "весь дом аплодировал через стену",
+      "sr": "cela zgrada je aplaudirala kroz zid"
+    }
+  ]
+}

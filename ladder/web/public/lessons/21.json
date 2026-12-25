@@ -1,0 +1,172 @@
+{
+  "text": {
+    "ru": "Каждое лето мы проводили у дедушки в деревне. Утром мы собирали черешню, а после обеда купались в реке. Не было ни интернета, ни телефона, а день всегда был слишком коротким. Сегодня у меня всё это есть, только времени нет.",
+    "sr": "Svako leto smo provodili kod dede na selu. Ujutru bismo brali trešnje, a po podne se kupali u reci. Nije bilo ni interneta ni telefona, a dan je uvek bio prekratak. Danas imam sve to, samo nemam vremena."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "deda",
+          "ru": "дедушка"
+        },
+        {
+          "sr": "kod dede",
+          "ru": "у дедушки"
+        },
+        {
+          "sr": "bili smo",
+          "ru": "мы были"
+        }
+      ],
+      "ru": "мы были у дедушки",
+      "sr": "bili smo kod dede"
+    },
+    {
+      "new": [
+        {
+          "sr": "na selu",
+          "ru": "в деревне"
+        },
+        {
+          "sr": "provodili smo leto",
+          "ru": "мы проводили лето"
+        }
+      ],
+      "ru": "мы проводили лето в деревне",
+      "sr": "provodili smo leto na selu"
+    },
+    {
+      "new": [
+        {
+          "sr": "svako leto",
+          "ru": "каждое лето"
+        }
+      ],
+      "ru": "каждое лето мы проводили у дедушки в деревне",
+      "sr": "svako leto smo provodili kod dede na selu"
+    },
+    {
+      "new": [
+        {
+          "sr": "trešnje",
+          "ru": "черешня"
+        },
+        {
+          "sr": "brali smo",
+          "ru": "мы собирали"
+        }
+      ],
+      "ru": "мы собирали черешню",
+      "sr": "brali smo trešnje"
+    },
+    {
+      "new": [
+        {
+          "sr": "ujutru",
+          "ru": "утром"
+        },
+        {
+          "sr": "ujutru bismo spavali",
+          "ru": "утром мы, бывало, спали"
+        }
+      ],
+      "ru": "утром мы, бывало, собирали черешню",
+      "sr": "ujutru bismo brali trešnje"
+    },
+    {
+      "new": [
+        {
+          "sr": "u reci",
+          "ru": "в реке"
+        },
+        {
+          "sr": "kupali smo se",
+          "ru": "мы купались"
+        }
+      ],
+      "ru": "мы купались в реке",
+      "sr": "kupali smo se u reci"
+    },
+    {
+      "new": [
+        {
+          "sr": "po podne",
+          "ru": "после обеда"
+        }
+      ],
+      "ru": "утром мы собирали черешню, а после обеда купались в реке",
+      "sr": "ujutru bismo brali trešnje, a po podne se kupali u reci"
+    },
+    {
+      "new": [
+        {
+          "sr": "interneta",
+          "ru": "интернета"
+        }
+      ],
+      "ru": "не было интернета",
+      "sr": "nije bilo interneta"
+    },
+    {
+      "new": [
+        {
+          "sr": "telefon",
+          "ru": "телефон"
+        },
+        {
+          "sr": "telefona",
+          "ru": "телефона"
+        },
+        {
+          "sr": "ni … ni …",
+          "ru": "ни … ни …"
+        },
+        {
+          "sr": "ni ja ni ti",
+          "ru": "ни я, ни ты"
+        }
+      ],
+      "ru": "не было ни интернета, ни телефона",
+      "sr": "nije bilo ni interneta ni telefona"
+    },
+    {
+      "new": [
+        {
+          "sr": "prekratak",
+          "ru": "слишком короткий"
+        },
+        {
+          "sr": "dan je bio dug",
+          "ru": "день был длинный"
+        }
+      ],
+      "ru": "день был слишком коротким",
+      "sr": "dan je bio prekratak"
+    },
+    {
+      "ru": "не было ни интернета, ни телефона, а день всегда был слишком коротким",
+      "sr": "nije bilo ni interneta ni telefona, a dan je uvek bio prekratak"
+    },
+    {
+      "new": [
+        {
+          "sr": "nemam",
+          "ru": "у меня нет"
+        }
+      ],
+      "ru": "у меня нет времени",
+      "sr": "nemam vremena"
+    },
+    {
+      "new": [
+        {
+          "sr": "danas",
+          "ru": "сегодня"
+        }
+      ],
+      "ru": "сегодня у меня всё это есть, только времени нет",
+      "sr": "danas imam sve to, samo nemam vremena"
+    }
+  ]
+}

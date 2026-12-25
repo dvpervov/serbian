@@ -1,0 +1,150 @@
+{
+  "text": {
+    "ru": "Таксист спросил меня, спешу ли я. Я сказал, что не спешу, впервые за долгое время. Тогда он выключил счётчик, свернул с главной дороги и показал мне свой любимый вид на город. Мы стояли там десять минут и молчали. Это была лучшая поездка в моей жизни.",
+    "sr": "Taksista me je pitao da li žurim. Rekao sam da ne žurim, prvi put posle dugo vremena. Onda je isključio taksimetar, skrenuo sa glavnog puta i pokazao mi svoj omiljeni pogled na grad. Stajali smo tamo deset minuta i ćutali. Bila je to najbolja vožnja u mom životu."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "taksista",
+          "ru": "таксист"
+        }
+      ],
+      "ru": "таксист спросил меня, спешу ли я",
+      "sr": "taksista me je pitao da li žurim"
+    },
+    {
+      "ru": "я сказал, что не спешу",
+      "sr": "rekao sam da ne žurim"
+    },
+    {
+      "ru": "я сказал, что не спешу, впервые за долгое время",
+      "sr": "rekao sam da ne žurim, prvi put posle dugo vremena"
+    },
+    {
+      "new": [
+        {
+          "sr": "taksimetar",
+          "ru": "счётчик"
+        },
+        {
+          "sr": "isključio je",
+          "ru": "он выключил"
+        }
+      ],
+      "ru": "тогда он выключил счётчик",
+      "sr": "onda je isključio taksimetar"
+    },
+    {
+      "new": [
+        {
+          "sr": "put",
+          "ru": "раз; дорога"
+        },
+        {
+          "sr": "skrenuo je",
+          "ru": "он свернул"
+        },
+        {
+          "sr": "glavnog",
+          "ru": "главного, главной"
+        }
+      ],
+      "ru": "он свернул с главной дороги",
+      "sr": "skrenuo je sa glavnog puta"
+    },
+    {
+      "new": [
+        {
+          "sr": "pokazao je",
+          "ru": "он показал"
+        },
+        {
+          "sr": "pogled na more",
+          "ru": "вид на море"
+        }
+      ],
+      "ru": "он показал мне вид на город",
+      "sr": "pokazao mi je pogled na grad"
+    },
+    {
+      "new": [
+        {
+          "sr": "omiljeni",
+          "ru": "любимый"
+        },
+        {
+          "sr": "svoj",
+          "ru": "свой"
+        }
+      ],
+      "ru": "он показал мне свой любимый вид",
+      "sr": "pokazao mi je svoj omiljeni pogled"
+    },
+    {
+      "ru": "тогда он выключил счётчик, свернул с главной дороги и показал мне свой любимый вид на город",
+      "sr": "onda je isključio taksimetar, skrenuo sa glavnog puta i pokazao mi svoj omiljeni pogled na grad"
+    },
+    {
+      "new": [
+        {
+          "sr": "stajali smo",
+          "ru": "мы стояли"
+        },
+        {
+          "sr": "tamo",
+          "ru": "там"
+        }
+      ],
+      "ru": "мы стояли там десять минут",
+      "sr": "stajali smo tamo deset minuta"
+    },
+    {
+      "new": [
+        {
+          "sr": "ćutali smo",
+          "ru": "мы молчали"
+        }
+      ],
+      "ru": "мы стояли там десять минут и молчали",
+      "sr": "stajali smo tamo deset minuta i ćutali"
+    },
+    {
+      "new": [
+        {
+          "sr": "vožnja",
+          "ru": "поездка"
+        },
+        {
+          "sr": "dobra",
+          "ru": "хорошая"
+        },
+        {
+          "sr": "najbolja",
+          "ru": "лучшая"
+        }
+      ],
+      "ru": "это была лучшая поездка",
+      "sr": "bila je to najbolja vožnja"
+    },
+    {
+      "new": [
+        {
+          "sr": "život",
+          "ru": "жизнь"
+        },
+        {
+          "sr": "u mom",
+          "ru": "в моём"
+        },
+        {
+          "sr": "životu",
+          "ru": "жизни"
+        }
+      ],
+      "ru": "это была лучшая поездка в моей жизни",
+      "sr": "bila je to najbolja vožnja u mom životu"
+    }
+  ]
+}

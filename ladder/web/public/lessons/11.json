@@ -1,0 +1,190 @@
+{
+  "text": {
+    "ru": "Лифт в нашем доме не работал две недели. Сначала все жаловались, а потом начали разговаривать на лестнице. Люди, которые годами только здоровались, вдруг знали всё друг о друге. Вчера его починили, и опять все молчат.",
+    "sr": "Lift u našoj zgradi nije radio dve nedelje. Prvo su se svi žalili, a onda su počeli da razgovaraju na stepenicama. Ljudi koji su se godinama samo pozdravljali odjednom su znali sve jedni o drugima. Juče su ga popravili i opet svi ćute."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "lift",
+          "ru": "лифт"
+        }
+      ],
+      "ru": "лифт не работал",
+      "sr": "lift nije radio"
+    },
+    {
+      "new": [
+        {
+          "sr": "zgrada",
+          "ru": "дом, здание"
+        },
+        {
+          "sr": "u našoj zgradi",
+          "ru": "в нашем доме"
+        }
+      ],
+      "ru": "лифт в нашем доме не работал",
+      "sr": "lift u našoj zgradi nije radio"
+    },
+    {
+      "new": [
+        {
+          "sr": "dve nedelje",
+          "ru": "две недели"
+        }
+      ],
+      "ru": "лифт в нашем доме не работал две недели",
+      "sr": "lift u našoj zgradi nije radio dve nedelje"
+    },
+    {
+      "new": [
+        {
+          "sr": "svi su se smejali",
+          "ru": "все смеялись"
+        },
+        {
+          "sr": "žalili su se",
+          "ru": "они жаловались"
+        }
+      ],
+      "ru": "все жаловались",
+      "sr": "svi su se žalili"
+    },
+    {
+      "new": [
+        {
+          "sr": "prvo",
+          "ru": "сначала"
+        }
+      ],
+      "ru": "сначала все жаловались",
+      "sr": "prvo su se svi žalili"
+    },
+    {
+      "new": [
+        {
+          "sr": "počeli su",
+          "ru": "они начали"
+        },
+        {
+          "sr": "razgovaraju",
+          "ru": "они разговаривают"
+        }
+      ],
+      "ru": "они начали разговаривать",
+      "sr": "počeli su da razgovaraju"
+    },
+    {
+      "new": [
+        {
+          "sr": "stepenice",
+          "ru": "лестница"
+        },
+        {
+          "sr": "na stepenicama",
+          "ru": "на лестнице"
+        }
+      ],
+      "ru": "они начали разговаривать на лестнице",
+      "sr": "počeli su da razgovaraju na stepenicama"
+    },
+    {
+      "new": [
+        {
+          "sr": "…, a onda …",
+          "ru": "…, а потом …"
+        }
+      ],
+      "ru": "все смеялись, а потом начали разговаривать",
+      "sr": "svi su se smejali, a onda su počeli da razgovaraju"
+    },
+    {
+      "ru": "сначала все жаловались, а потом начали разговаривать на лестнице",
+      "sr": "prvo su se svi žalili, a onda su počeli da razgovaraju na stepenicama"
+    },
+    {
+      "new": [
+        {
+          "sr": "pozdravljali su se",
+          "ru": "они здоровались"
+        }
+      ],
+      "ru": "они только здоровались",
+      "sr": "samo su se pozdravljali"
+    },
+    {
+      "new": [
+        {
+          "sr": "ljudi koji rade",
+          "ru": "люди, которые работают"
+        }
+      ],
+      "ru": "люди, которые только здоровались, начали разговаривать",
+      "sr": "ljudi koji su se samo pozdravljali počeli su da razgovaraju"
+    },
+    {
+      "new": [
+        {
+          "sr": "znali su",
+          "ru": "они знали"
+        },
+        {
+          "sr": "sve",
+          "ru": "всё"
+        },
+        {
+          "sr": "jedni o drugima",
+          "ru": "друг о друге"
+        }
+      ],
+      "ru": "они знали всё друг о друге",
+      "sr": "znali su sve jedni o drugima"
+    },
+    {
+      "new": [
+        {
+          "sr": "odjednom",
+          "ru": "вдруг"
+        }
+      ],
+      "ru": "вдруг они знали всё друг о друге",
+      "sr": "odjednom su znali sve jedni o drugima"
+    },
+    {
+      "new": [
+        {
+          "sr": "godinama",
+          "ru": "годами"
+        }
+      ],
+      "ru": "люди, которые годами только здоровались, вдруг знали всё друг о друге",
+      "sr": "ljudi koji su se godinama samo pozdravljali odjednom su znali sve jedni o drugima"
+    },
+    {
+      "new": [
+        {
+          "sr": "popravili su",
+          "ru": "они починили"
+        }
+      ],
+      "ru": "вчера его починили",
+      "sr": "juče su ga popravili"
+    },
+    {
+      "new": [
+        {
+          "sr": "ćute",
+          "ru": "молчат"
+        }
+      ],
+      "ru": "опять все молчат",
+      "sr": "opet svi ćute"
+    },
+    {
+      "ru": "вчера его починили, и опять все молчат",
+      "sr": "juče su ga popravili i opet svi ćute"
+    }
+  ]
+}

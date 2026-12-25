@@ -1,0 +1,160 @@
+{
+  "text": {
+    "ru": "Когда не можешь решить, подбрось монетку. Не потому, что монетка знает лучше тебя, а потому, что, пока она в воздухе, ты вдруг почувствуешь, на что надеешься. После этого уже не важно, какой стороной она упала.",
+    "sr": "Kad ne možeš da odlučiš, baci novčić. Ne zato što novčić zna bolje od tebe, nego zato što ćeš, dok je u vazduhu, odjednom osetiti čemu se nadaš. Posle toga više nije važno na koju je stranu pao."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "možeš",
+          "ru": "ты можешь"
+        },
+        {
+          "sr": "odlučiš",
+          "ru": "решишь"
+        }
+      ],
+      "ru": "ты не можешь решить",
+      "sr": "ne možeš da odlučiš"
+    },
+    {
+      "new": [
+        {
+          "sr": "novčić",
+          "ru": "монетка"
+        },
+        {
+          "sr": "baci",
+          "ru": "брось, подбрось"
+        },
+        {
+          "sr": "kad ne znaš, pitaj",
+          "ru": "когда не знаешь, спроси"
+        }
+      ],
+      "ru": "когда не можешь решить, подбрось монетку",
+      "sr": "kad ne možeš da odlučiš, baci novčić"
+    },
+    {
+      "new": [
+        {
+          "sr": "tebe",
+          "ru": "тебя"
+        }
+      ],
+      "ru": "монетка знает лучше тебя",
+      "sr": "novčić zna bolje od tebe"
+    },
+    {
+      "new": [
+        {
+          "sr": "nadaš se",
+          "ru": "ты надеешься"
+        },
+        {
+          "sr": "čemu",
+          "ru": "на что, чему"
+        }
+      ],
+      "ru": "на что ты надеешься?",
+      "sr": "čemu se nadaš?"
+    },
+    {
+      "new": [
+        {
+          "sr": "osetiti",
+          "ru": "почувствовать"
+        },
+        {
+          "sr": "odjednom ćeš zaspati",
+          "ru": "ты вдруг заснёшь"
+        }
+      ],
+      "ru": "ты вдруг почувствуешь, на что надеешься",
+      "sr": "odjednom ćeš osetiti čemu se nadaš"
+    },
+    {
+      "new": [
+        {
+          "sr": "u vazduhu",
+          "ru": "в воздухе"
+        },
+        {
+          "sr": "dok …, …",
+          "ru": "пока …, …"
+        },
+        {
+          "sr": "dok je tu, čekaj",
+          "ru": "пока она тут, жди"
+        }
+      ],
+      "ru": "пока она в воздухе, жди",
+      "sr": "dok je u vazduhu, čekaj"
+    },
+    {
+      "new": [
+        {
+          "sr": "zato što …",
+          "ru": "потому что …"
+        },
+        {
+          "sr": "ćutim, zato što ne znam",
+          "ru": "я молчу, потому что не знаю"
+        }
+      ],
+      "ru": "подбрось монетку, потому что она знает лучше тебя",
+      "sr": "baci novčić, zato što zna bolje od tebe"
+    },
+    {
+      "new": [
+        {
+          "sr": "ne …, nego …",
+          "ru": "не …, а …"
+        },
+        {
+          "sr": "ne danas, nego sutra",
+          "ru": "не сегодня, а завтра"
+        }
+      ],
+      "ru": "не потому, что ты не знаешь, а потому, что надеешься",
+      "sr": "ne zato što ne znaš, nego zato što se nadaš"
+    },
+    {
+      "ru": "не потому, что монетка знает лучше тебя, а потому, что, пока она в воздухе, ты вдруг почувствуешь, на что надеешься",
+      "sr": "ne zato što novčić zna bolje od tebe, nego zato što ćeš, dok je u vazduhu, odjednom osetiti čemu se nadaš"
+    },
+    {
+      "new": [
+        {
+          "sr": "važno je",
+          "ru": "важно"
+        },
+        {
+          "sr": "posle toga",
+          "ru": "после этого"
+        }
+      ],
+      "ru": "после этого уже не важно",
+      "sr": "posle toga više nije važno"
+    },
+    {
+      "new": [
+        {
+          "sr": "pao je",
+          "ru": "он упал"
+        },
+        {
+          "sr": "strana",
+          "ru": "сторона"
+        },
+        {
+          "sr": "na koju je stranu gledao?",
+          "ru": "в какую сторону он смотрел?"
+        }
+      ],
+      "ru": "после этого уже не важно, какой стороной она упала",
+      "sr": "posle toga više nije važno na koju je stranu pao"
+    }
+  ]
+}

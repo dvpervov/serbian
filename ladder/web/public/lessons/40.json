@@ -1,0 +1,170 @@
+{
+  "text": {
+    "ru": "Запах после дождя идёт не от дождя, а из земли. Его создают растения и крошечные бактерии, а капли поднимают его в воздух. Люди чувствуют его, даже когда его невероятно мало. Некоторые учёные думают, что нашим предкам он помогал найти воду.",
+    "sr": "Miris posle kiše ne dolazi od kiše, nego iz zemlje. Prave ga biljke i sitne bakterije, a kapi ga podižu u vazduh. Ljudi ga osećaju čak i kad ga ima neverovatno malo. Neki naučnici misle da je našim precima pomagao da nađu vodu."
+  },
+  "ladder": [
+    {
+      "new": [
+        {
+          "sr": "miris",
+          "ru": "запах"
+        },
+        {
+          "sr": "posle kiše",
+          "ru": "после дождя"
+        }
+      ],
+      "ru": "я люблю запах после дождя",
+      "sr": "volim miris posle kiše"
+    },
+    {
+      "new": [
+        {
+          "sr": "dolazi",
+          "ru": "приходит, идёт"
+        },
+        {
+          "sr": "iz zemlje",
+          "ru": "из земли"
+        }
+      ],
+      "ru": "запах идёт из земли",
+      "sr": "miris dolazi iz zemlje"
+    },
+    {
+      "ru": "запах после дождя идёт не от дождя, а из земли",
+      "sr": "miris posle kiše ne dolazi od kiše, nego iz zemlje"
+    },
+    {
+      "new": [
+        {
+          "sr": "biljke",
+          "ru": "растения"
+        },
+        {
+          "sr": "prave",
+          "ru": "делают, создают"
+        }
+      ],
+      "ru": "его создают растения",
+      "sr": "prave ga biljke"
+    },
+    {
+      "new": [
+        {
+          "sr": "sitne",
+          "ru": "крошечные"
+        },
+        {
+          "sr": "bakterije",
+          "ru": "бактерии"
+        }
+      ],
+      "ru": "его создают растения и крошечные бактерии",
+      "sr": "prave ga biljke i sitne bakterije"
+    },
+    {
+      "new": [
+        {
+          "sr": "kapi",
+          "ru": "капли"
+        },
+        {
+          "sr": "podižu",
+          "ru": "поднимают"
+        },
+        {
+          "sr": "u vazduh",
+          "ru": "в воздух"
+        }
+      ],
+      "ru": "капли поднимают его в воздух",
+      "sr": "kapi ga podižu u vazduh"
+    },
+    {
+      "ru": "его создают растения и крошечные бактерии, а капли поднимают его в воздух",
+      "sr": "prave ga biljke i sitne bakterije, a kapi ga podižu u vazduh"
+    },
+    {
+      "new": [
+        {
+          "sr": "osećaju",
+          "ru": "чувствуют"
+        }
+      ],
+      "ru": "люди его чувствуют",
+      "sr": "ljudi ga osećaju"
+    },
+    {
+      "new": [
+        {
+          "sr": "ima ga malo",
+          "ru": "его мало"
+        },
+        {
+          "sr": "neverovatno",
+          "ru": "невероятно"
+        }
+      ],
+      "ru": "его невероятно мало",
+      "sr": "ima ga neverovatno malo"
+    },
+    {
+      "new": [
+        {
+          "sr": "čak i kad",
+          "ru": "даже когда"
+        }
+      ],
+      "ru": "люди чувствуют его, даже когда его невероятно мало",
+      "sr": "ljudi ga osećaju čak i kad ga ima neverovatno malo"
+    },
+    {
+      "new": [
+        {
+          "sr": "naučnici",
+          "ru": "учёные"
+        },
+        {
+          "sr": "misle",
+          "ru": "они думают"
+        }
+      ],
+      "ru": "некоторые учёные думают, что он помогает",
+      "sr": "neki naučnici misle da pomaže"
+    },
+    {
+      "new": [
+        {
+          "sr": "nađu",
+          "ru": "найдут"
+        }
+      ],
+      "ru": "они пришли найти воду",
+      "sr": "došli su da nađu vodu"
+    },
+    {
+      "new": [
+        {
+          "sr": "naši preci",
+          "ru": "наши предки"
+        },
+        {
+          "sr": "našim precima",
+          "ru": "нашим предкам"
+        },
+        {
+          "sr": "pomagao je",
+          "ru": "он помогал"
+        }
+      ],
+      "ru": "он помогал нашим предкам",
+      "sr": "pomagao je našim precima"
+    },
+    {
+      "ru": "некоторые учёные думают, что нашим предкам он помогал найти воду",
+      "sr": "neki naučnici misle da je našim precima pomagao da nađu vodu"
+    }
+  ]
+}
